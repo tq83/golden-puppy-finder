@@ -3,7 +3,7 @@
 #   ./publish.sh ["commit message"]   full publish
 #   ./publish.sh --wait               only wait/verify that the live site matches local files
 # Exit: 0 live (or nothing to do) | 1 bad JSON | 2 pushed+deployed but not live after ~10 min
-#       3 pushed, but no deploy started: call Render MCP trigger_deploy(serviceId=RENDER_SERVICE_ID),
+#       3 pushed, but no deploy started: call Render MCP trigger_deploy(serviceId=srv-dcq2jo0u01pc73d266g0),
 #         then run ./publish.sh --wait
 set -euo pipefail
 cd "$(dirname "$0")"
@@ -47,10 +47,10 @@ echo "Pushed $(git rev-parse --short HEAD)."
 if [ -n "$HOOK" ]; then
   curl -fsS -m 30 -X POST "$HOOK" >/dev/null && echo "Deploy hook triggered."
   wait_live 40 && exit 0
-  echo "Not live after ~10 min. Check Render list_deploys for RENDER_SERVICE_ID." >&2; exit 2
+  echo "Not live after ~10 min. Check Render list_deploys for srv-dcq2jo0u01pc73d266g0." >&2; exit 2
 fi
 
 # No hook: auto-deploy may pick the push up (if the Render GitHub app has access to the repo).
 if wait_live 8; then exit 0; fi
-echo "DEPLOY_NEEDED: pushed but Render hasn't deployed it. Call Render MCP trigger_deploy(serviceId=\"RENDER_SERVICE_ID\"), then run ./publish.sh --wait" >&2
+echo "DEPLOY_NEEDED: pushed but Render hasn't deployed it. Call Render MCP trigger_deploy(serviceId=\"srv-dcq2jo0u01pc73d266g0\"), then run ./publish.sh --wait" >&2
 exit 3
