@@ -1,0 +1,860 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#fff8eb">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="A shortlist of English Cream Golden Retriever puppies and breeders, with photos, availability, and parent health records.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ctext y='52' font-size='52'%3E🐾%3C/text%3E%3C/svg%3E">
+<title>Golden Puppy Finder · English Cream Golden Retrievers</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Nunito+Sans:wght@400;600;700;800&display=swap">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+<style>
+:root{
+ --bg:#fff9ef;--panel:#fffdf8;--panel2:#fbf0dc;--line:#eadcc3;--text:#3e2d20;--muted:#75604d;
+ --gold:#d99b32;--gold2:#efc66f;--brown:#704719;--green:#286b46;--greenbg:#e8f3e8;
+ --radius:22px;--shadow:0 8px 28px rgba(112,77,30,.08);
+ --head:'Fraunces',Georgia,'Times New Roman',serif;
+ --body:'Nunito Sans',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+html,body{margin:0;max-width:100%}
+body{background:radial-gradient(1000px 480px at 0 0,#f9e8c4,transparent 70%),radial-gradient(900px 500px at 100% 0,#f8efd6,transparent 70%),var(--bg);color:var(--text);font:15px/1.5 var(--body)}
+button,input,select{font:inherit}
+button{color:inherit}
+a{color:#84500e;text-underline-offset:3px}
+a:hover{color:#4e2e06}
+.hidden{display:none!important}
+:focus-visible{outline:3px solid #9b6416;outline-offset:3px}
+h1,h2,h3,h4,p{margin-top:0}
+.wrap{width:100%;padding-left:40px;padding-right:40px}
+header.top{padding-top:30px;padding-bottom:24px}
+.hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:28px;align-items:stretch}
+.hero.solo{grid-template-columns:1fr}
+.intro{padding:12px 4px 0;display:flex;flex-direction:column;justify-content:center}
+.brand{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.logo{width:46px;height:46px;border-radius:16px;background:#704719;color:#fff5dc;display:grid;place-items:center;transform:rotate(-6deg)}
+.logo svg{width:28px;height:28px;fill:currentColor}
+.eyebrow{font-size:12px;font-weight:800;letter-spacing:.15em;text-transform:uppercase;color:#8b5b20}
+h1{font:600 clamp(42px,4vw,76px)/1.02 var(--head);letter-spacing:-.035em;margin:0 0 14px;color:#432d1c}
+h1 em{font-style:italic;color:#a96c16;font-weight:500}
+.sub{font-size:18px;color:var(--muted);margin-bottom:18px;max-width:850px}
+nav{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px}
+nav a{text-decoration:none;background:rgba(255,253,248,.75);border:1px solid var(--line);padding:7px 14px;border-radius:30px;font-weight:700;font-size:13px;color:var(--text)}
+nav a:hover{background:#f6e5c3}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.stat{background:rgba(255,253,248,.85);border:1px solid var(--line);border-radius:16px;padding:14px 18px}
+.stat .k{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:800}
+.stat .v{font:600 32px/1.15 var(--head);margin-top:3px;color:#593919}
+.stat .s{color:var(--muted);font-size:12px}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:22px;min-width:0}
+.panel h2,.section-title{font:600 28px/1.15 var(--head);letter-spacing:-.02em;margin:0;color:#432d1c}
+.panel .hd{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px;flex-wrap:wrap}
+.filters{padding:18px 22px;margin-bottom:28px}
+#fToggle{display:none;width:100%;background:none;border:0;padding:0;font-weight:800;text-align:left;align-items:center;justify-content:space-between;cursor:pointer}
+.fgrid{display:grid;grid-template-columns:1.25fr 1fr 1.1fr auto;gap:20px;align-items:end}
+.fgroup{min-width:0}
+.fgroup>.t{display:block;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:800;margin-bottom:8px}
+.seg{display:flex;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:4px;gap:3px}
+.seg button{flex:1;background:none;border:0;color:var(--muted);padding:8px 9px;white-space:nowrap;border-radius:9px;cursor:pointer;font-size:13px;font-weight:700}
+.seg button.on{background:#704719;color:#fffaf0;box-shadow:0 2px 5px rgba(70,40,10,.15)}
+input[type=number],input[type=search],select{width:100%;min-width:0;background:var(--bg);border:1px solid var(--line);color:var(--text);border-radius:12px;padding:10px 12px;font-size:14px;min-height:43px}
+.pricefilters{display:grid;grid-template-columns:1fr 1fr 1.3fr;gap:7px}
+.check{display:flex;align-items:center;gap:9px;cursor:pointer;font-weight:700;font-size:14px;min-height:43px}
+.check input{accent-color:#286b46;width:19px;height:19px;flex:none}
+.filterfoot{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:10px;color:var(--muted);font-size:12px}
+.linkbtn{background:none;border:0;color:#84500e;text-decoration:underline;text-underline-offset:3px;cursor:pointer;padding:4px 0;font-size:12px;font-weight:700;white-space:nowrap}
+.toolbar{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:16px;flex-wrap:wrap}
+.toolbar h2{font:600 30px/1.2 var(--head);margin:0;letter-spacing:-.02em}
+.toolbar .count{color:var(--muted);font-size:14px;margin-top:3px}
+.sort{display:flex;align-items:center;gap:10px;color:var(--muted);font-weight:700}
+.sort select{width:auto;min-width:210px;background:var(--panel)}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;align-items:stretch}
+.empty{grid-column:1/-1;padding:60px 20px;text-align:center;color:var(--muted);border:1px dashed #d8c29f;border-radius:var(--radius);background:var(--panel)}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow);min-width:0;scroll-margin-top:20px}
+.card.flash{animation:flash 1.6s}
+@keyframes flash{0%,100%{box-shadow:var(--shadow)}30%{box-shadow:0 0 0 4px #d99b32}}
+.car{position:relative;aspect-ratio:4/3;background:#efdfc1;overflow:hidden;cursor:zoom-in;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+.car .track{display:flex;height:100%;transition:transform .32s cubic-bezier(.2,.8,.2,1)}
+.car .slide{flex:0 0 100%;min-width:0;height:100%}
+.car img{width:100%;height:100%;object-fit:cover;display:block;pointer-events:none;-webkit-user-drag:none}
+.car .arrow{position:absolute;top:50%;transform:translateY(-50%);width:40px;height:40px;border-radius:50%;border:1px solid rgba(255,255,255,.7);background:rgba(255,253,246,.9);color:#432d1c;font-size:25px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 10px rgba(50,30,10,.15)}
+.car .arrow:hover{background:#fff}
+.car .arrow.prev{left:12px}.car .arrow.next{right:12px}
+.car .dots{position:absolute;bottom:13px;left:50%;transform:translateX(-50%);display:flex;justify-content:center;gap:5px;background:rgba(48,32,19,.55);padding:6px 9px;border-radius:20px}
+.car .dots b{width:6px;height:6px;border-radius:50%;background:rgba(255,255,255,.55)}
+.car .dots b.on{background:#fff;width:15px;border-radius:4px}
+.car .pc{position:absolute;bottom:12px;right:12px;background:rgba(48,32,19,.75);color:#fff;font-size:11px;font-weight:700;padding:4px 8px;border-radius:20px}
+.rank{position:absolute;top:12px;left:12px;background:rgba(255,253,246,.94);color:#52351b;font-size:12px;font-weight:800;padding:5px 11px;border-radius:20px;box-shadow:0 2px 8px rgba(0,0,0,.08)}
+.expand{position:absolute;top:12px;right:12px;background:rgba(48,32,19,.72);color:#fff;border:0;border-radius:20px;padding:5px 10px;font-size:11px;font-weight:700;cursor:pointer}
+.ph{width:100%;height:100%;display:flex;align-items:center;justify-content:center;color:#806447;background:#f1e3c9}
+.photocredit{display:flex;justify-content:space-between;gap:10px;padding:8px 20px;background:#faf0de;font-size:12px;color:var(--muted)}
+.photocredit span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.photocredit a{flex:none;font-weight:700}
+.cbody{padding:20px;display:flex;flex-direction:column;gap:15px;flex:1;min-width:0}
+.titleline{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}
+.ttl{font:600 27px/1.12 var(--head);letter-spacing:-.02em;margin:0 0 7px;color:#432d1c;overflow-wrap:anywhere}
+.loc{font-size:14px;color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{display:inline-flex;align-items:center;font-size:12px;font-weight:700;padding:3px 10px;border-radius:20px;border:1px solid var(--line);background:#fff8e9;color:#6d5134}
+.health{display:inline-flex;align-self:flex-start;align-items:center;gap:7px;font-size:13px;font-weight:800;padding:7px 12px;border-radius:10px;border:1px solid}
+.health.verified{background:var(--greenbg);color:#205e3b;border-color:#bddcc4}
+.health.partial{background:#fff1ce;color:#81530b;border-color:#ebcf91}
+.health.claimed{background:#fce9dc;color:#98451f;border-color:#edc6ad}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.fact{background:#fff9ed;padding:12px 13px;min-width:0}
+.fact .k{display:block;font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:800;margin-bottom:3px}
+.fact .v{font-size:15px;font-weight:800;line-height:1.35;overflow-wrap:anywhere}
+.fact.price .v{font:600 23px/1.2 var(--head);color:#8a5410}
+.fact.wide{grid-column:1/-1}
+.summary{margin:0;font-size:15px}
+.small,.notes{font-size:12.5px;color:var(--muted);line-height:1.5}
+.block{border-top:1px solid #f0e5d2;padding-top:13px;min-width:0}
+.block h4,.lbl{font-size:12px;text-transform:uppercase;letter-spacing:.09em;font-weight:800;margin:0 0 6px;color:#654729}
+.block p{margin:0}
+ul{margin:0;padding-left:19px}
+li+li{margin-top:5px}
+.block li{font-size:13.5px;line-height:1.45;overflow-wrap:anywhere}
+.flags{background:#fff0e9;border:1px solid #f0cbb9;border-radius:13px;padding:12px 14px;color:#883d27}
+.flags h4{color:#963e24}
+.travel{display:flex;flex-direction:column;gap:4px;font-size:13.5px}
+.travel b{font-size:14px}
+details{border:1px solid var(--line);border-radius:12px;background:#fffaf0;min-width:0}
+summary{cursor:pointer;padding:11px 14px;font-weight:800;font-size:13.5px;color:#5c3e21;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:8px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";font-size:19px;line-height:1;font-weight:500;flex:none}
+details[open]>summary:after{content:"−"}
+.detailbody{padding:0 14px 14px;font-size:13.5px;display:flex;flex-direction:column;gap:12px}
+.detailbody p{margin:0}
+.item{background:var(--panel);border:1px solid #eee1cb;border-radius:10px;padding:12px;min-width:0;overflow-wrap:anywhere}
+.item h5{font-size:15px;margin:0 0 5px}
+.item p+p{margin-top:5px}
+.dl{display:grid;grid-template-columns:85px minmax(0,1fr);gap:5px 10px;margin:8px 0 0;font-size:13px}
+.dl dt{color:var(--muted)}
+.dl dd{margin:0;white-space:pre-line;overflow-wrap:anywhere}
+.warn{color:#98451f;font-weight:700}
+.ofa{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:9px}
+.ofa a{font-size:12px;font-weight:700;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:4px 8px;text-decoration:none}
+.ofa a:hover{border-color:#a96c16}
+.stack{display:flex;flex-direction:column;gap:8px}
+.contact{font-size:14px;display:flex;flex-direction:column;gap:3px;overflow-wrap:anywhere}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;border-radius:12px;padding:10px 14px;font-weight:800;font-size:13px;cursor:pointer;text-decoration:none;border:1px solid transparent;line-height:1.3;text-align:center}
+.btn-primary{background:#704719;color:#fffaf0}
+.btn-primary:hover{background:#54330f;color:#fff}
+.btn-ghost{background:var(--panel);border-color:#dfccad;color:var(--text)}
+.btn-ghost:hover{border-color:#a96c16;background:#fff5e2}
+.cfoot{margin-top:auto;display:flex;gap:8px;padding-top:4px;flex-wrap:wrap}
+.cfoot .btn{flex:1}
+.lower{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;margin-top:32px;align-items:start}
+.lower.nomap{grid-template-columns:minmax(0,1fr)}
+#mapPanel{display:flex;flex-direction:column;padding:14px}
+#mapPanel .hd{margin:2px 4px 12px}
+#mapPanel h2{font-size:22px}
+#map{flex:1;min-height:310px;height:340px;border-radius:14px;overflow:hidden;background:#f1e8d6;z-index:0}
+.lower #map{height:440px}
+.fallback{height:100%;min-height:200px;display:flex;align-items:center;justify-content:center;text-align:center;color:var(--muted);padding:20px}
+.legend{display:flex;flex-wrap:wrap;gap:8px 16px;font-size:12px;color:var(--muted);margin:10px 4px 0;align-items:center}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:-1px}
+.pin{display:flex;align-items:center;justify-content:center;border:2px solid #fff;border-radius:50%;color:white;font:800 12px var(--body);box-shadow:0 2px 6px rgba(50,30,10,.35)}
+.home-pin{background:#30251d;border:3px solid #fff2cc;border-radius:50%;box-shadow:0 0 0 3px #704719,0 2px 8px rgba(0,0,0,.3);color:#fff;font-size:12px;display:flex;align-items:center;justify-content:center}
+.leaflet-popup-content-wrapper,.leaflet-popup-tip{background:#fffdf8;color:var(--text)}
+.leaflet-popup-content{margin:12px 14px;font:13px/1.5 var(--body)}
+.leaflet-popup-content b{font:600 16px var(--head)}
+.leaflet-tooltip{font:700 12px var(--body);color:#3e2d20;border:1px solid #dfccad;border-radius:8px}
+.checklist{list-style:none;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 24px;margin-top:18px}
+.checklist label{display:flex;gap:12px;align-items:flex-start;padding:13px 15px;background:#fff9ed;border:1px solid #f0e3cc;border-radius:12px;cursor:pointer;height:100%}
+.checklist input{width:19px;height:19px;accent-color:#286b46;flex:none;margin-top:2px}
+.checklist input:checked+span{text-decoration:line-through;color:var(--muted)}
+.lower:not(.nomap) .checklist{grid-template-columns:1fr}
+.excluded{margin-top:24px;background:var(--panel);border-radius:var(--radius)}
+.excluded>summary{padding:20px 22px;font:600 23px/1.2 var(--head)}
+.excludedbody{padding:0 22px 22px}
+.exgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:12px 0 22px}
+.item .reason{font-size:13.5px}
+.market{margin-top:18px}
+.market h3,.excluded h3{font:600 20px var(--head);margin:18px 0 10px}
+footer{padding-top:24px;padding-bottom:36px;color:var(--muted);font-size:13px}
+footer p{margin:0 0 6px}
+.lb{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:0;border:0;z-index:9999;background:#211a13;color:#fff7e8}
+.lb[open]{display:flex;flex-direction:column}
+.lb::backdrop{background:#211a13}
+.lb-top{display:flex;align-items:center;gap:14px;padding:14px 20px;border-bottom:1px solid #443628}
+.lb-top .lt{font:600 21px/1.2 var(--head);min-width:0}
+.lb-top .lp{color:#f0c875;font-weight:700}
+.lb-top .sp{margin-left:auto;display:flex;gap:12px;align-items:center}
+.lb-top .ctr{color:#e5d6c1;font-size:13px;white-space:nowrap}
+.lb-close{background:none;border:1px solid #6d5943;color:#fff;width:42px;height:42px;border-radius:50%;font-size:24px;cursor:pointer;flex:none}
+.lb-stage{flex:1;position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden;touch-action:pan-y;user-select:none;min-height:0;padding:12px 80px}
+.lb-stage img{max-width:100%;max-height:100%;object-fit:contain;border-radius:8px;-webkit-user-drag:none}
+.lb-nav{position:absolute;top:50%;transform:translateY(-50%);width:52px;height:52px;border-radius:50%;border:1px solid #6d5943;background:rgba(48,35,23,.85);color:#fff;font-size:30px;cursor:pointer;display:flex;align-items:center;justify-content:center;z-index:2}
+.lb-nav:hover{background:#704719}
+.lb-nav.prev{left:20px}.lb-nav.next{right:20px}
+.lb-caption{text-align:center;padding:8px 20px;color:#f4e8d5;font-size:14px}
+.lb-caption a{color:#f0c875;margin-left:8px}
+.lb-thumbs{display:flex;gap:8px;padding:10px 20px calc(16px + env(safe-area-inset-bottom));overflow-x:auto;justify-content:flex-start;border-top:1px solid #443628;flex:none}
+.lb-thumbs button{flex:none;width:88px;height:64px;border-radius:8px;overflow:hidden;border:2px solid transparent;padding:0;background:#33271b;cursor:pointer;opacity:.55}
+.lb-thumbs button:first-child{margin-left:auto}
+.lb-thumbs button:last-child{margin-right:auto}
+.lb-thumbs button.on{border-color:#efc66f;opacity:1}
+.lb-thumbs img{width:100%;height:100%;object-fit:cover;display:block}
+.lb .fallback{height:100%}
+@media(max-width:1999px){
+ .grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .fgrid{grid-template-columns:1.3fr 1fr 1fr auto}
+}
+@media(max-width:1599px){
+ .fgrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .factions{display:flex;align-items:center}
+}
+@media(min-width:2200px){
+ .wrap{padding-left:48px;padding-right:48px}
+ .grid{gap:28px}
+ #map{height:390px}
+ .exgrid{grid-template-columns:repeat(4,minmax(0,1fr))}
+}
+@media(max-width:1199px){
+ .wrap{padding-left:24px;padding-right:24px}
+ .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+ .hero{grid-template-columns:1fr}
+ .exgrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .lower{grid-template-columns:1fr}
+ .lower:not(.nomap) .checklist{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:760px){
+ .wrap{padding-left:14px;padding-right:14px}
+ header.top{padding-top:20px;padding-bottom:16px}
+ .intro{padding:0}
+ .brand{margin-bottom:10px}
+ .logo{width:36px;height:36px;border-radius:12px}
+ .logo svg{width:23px;height:23px}
+ .eyebrow{font-size:10px;letter-spacing:.1em}
+ h1{font-size:43px;margin-bottom:10px}
+ .sub{font-size:15px;margin-bottom:14px}
+ nav{margin-bottom:16px;gap:6px}
+ nav a{padding:6px 10px;font-size:12px}
+ .stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ .stat{padding:10px 12px;border-radius:12px}
+ .stat .v{font-size:25px}
+ .filters{padding:14px;margin-bottom:20px;border-radius:16px}
+ #fToggle{display:flex}
+ .fgrid{display:none;grid-template-columns:minmax(0,1fr);gap:16px;margin-top:16px}
+ .filters.open .fgrid{display:grid}
+ .filterfoot{display:none}
+ .filters.open .filterfoot{display:flex;align-items:flex-start;flex-direction:column;gap:4px}
+ #fToggle:after{content:"Show filters";color:#84500e;font-size:13px}
+ .filters.open #fToggle:after{content:"Hide filters"}
+ input[type=number],input[type=search],select{font-size:16px}
+ .seg button{padding:8px 4px;font-size:12px;white-space:normal}
+ .grid{grid-template-columns:minmax(0,1fr)}
+ .toolbar h2{font-size:25px}
+ .sort{width:100%;justify-content:space-between;font-size:14px}
+ .sort select{width:auto;flex:1;max-width:75%;min-width:0}
+ .cbody{padding:16px}
+ .ttl{font-size:26px}
+ .photocredit{padding:8px 16px}
+ .car .dots{bottom:10px}
+ .car .pc{top:12px;bottom:auto;right:auto;left:auto;display:none}
+ .exgrid,.checklist,.lower:not(.nomap) .checklist{grid-template-columns:minmax(0,1fr)}
+ .panel{padding:16px;border-radius:16px}
+ #mapPanel{padding:10px}
+ #map,#mapPanel #map,.lower #map{height:300px;min-height:300px;flex:none}
+ .lower{margin-top:22px}
+ .excluded>summary{padding:16px;font-size:20px}
+ .excludedbody{padding:0 14px 16px}
+ .lb-top{padding:calc(10px + env(safe-area-inset-top)) 12px 10px;gap:8px;flex-wrap:wrap}
+ .lb-top .lt{font-size:17px;flex:1}
+ .lb-top .lp{display:none}
+ .lb-stage{padding:8px 0}
+ .lb-nav{top:auto;bottom:12px;transform:none;width:44px;height:44px;font-size:26px}
+ .lb-nav.prev{left:12px}.lb-nav.next{right:12px}
+ .lb-stage img{max-height:calc(100% - 60px)}
+ .lb-thumbs button{width:64px;height:49px}
+ .lb-thumbs{padding-left:10px;padding-right:10px}
+ .lb-caption{font-size:13px;padding:6px 12px}
+ .fact{padding:10px}
+ .cfoot .btn{padding:10px 8px}
+}
+@media(max-width:360px){
+ .pricefilters{grid-template-columns:1fr 1fr}
+ .pricefilters select{grid-column:1/-1}
+ .facts{grid-template-columns:1fr}
+ .fact.wide{grid-column:auto}
+}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
+/* Compact phone header so puppy photos appear sooner. */
+@media(max-width:760px){
+ header.top{padding-top:14px;padding-bottom:12px}
+ .brand{margin-bottom:7px}
+ .logo{width:30px;height:30px;border-radius:10px}
+ h1{font-size:34px}
+ .sub{display:none}
+ nav{flex-wrap:nowrap;overflow-x:auto;margin-bottom:10px;padding-bottom:2px;scrollbar-width:none}
+ nav a{white-space:nowrap;flex:none}
+ .stats{display:grid;grid-template-columns:1fr 1fr;gap:0;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+ .stat{border:0;border-radius:0;padding:7px 11px;display:grid;grid-template-columns:auto 1fr;gap:2px 7px;align-items:center}
+ .stat .k{font-size:9.5px;letter-spacing:.04em}
+ .stat .v{font-size:17px;margin:0;text-align:right}
+ .stat .s{display:none}
+ .filters{margin-bottom:14px}
+ .toolbar{margin-bottom:10px;gap:8px}
+ .toolbar h2{font-size:23px}
+ #mapPanel .hd{flex-wrap:nowrap}
+}
+.pricefilters{grid-template-columns:minmax(0,.8fr) minmax(0,.8fr) minmax(0,1.15fr)}
+@media(max-width:360px){.pricefilters{grid-template-columns:1fr 1fr}}
+.home-pin{width:86px!important;height:42px!important;background:none;border:0;border-radius:0;box-shadow:none;display:flex;flex-direction:column;align-items:center;pointer-events:auto}
+.home-pin:before{content:"";width:7px;height:12px;border-left:2px solid #30251d;width:2px}
+.home-pin span{background:#30251d;color:#fff6df;border:2px solid #fff;border-radius:20px;padding:2px 9px;font:800 11px/1.4 var(--body);white-space:nowrap;box-shadow:0 2px 6px rgba(0,0,0,.3)}
+</style>
+</head>
+<body>
+<header class="top wrap">
+ <div class="hero" id="hero">
+  <div class="intro">
+   <div class="brand"><div class="logo" aria-hidden="true"><svg viewBox="0 0 64 64"><ellipse cx="32" cy="42" rx="14" ry="12"/><ellipse cx="13" cy="27" rx="6" ry="8" transform="rotate(-25 13 27)"/><ellipse cx="25" cy="16" rx="6" ry="8"/><ellipse cx="40" cy="16" rx="6" ry="8"/><ellipse cx="52" cy="27" rx="6" ry="8" transform="rotate(25 52 27)"/></svg></div><div class="eyebrow">English Cream Golden Retrievers</div></div>
+   <h1>Golden Puppy <em>Finder</em></h1>
+   <p class="sub">Meet the puppies, compare their breeders, and find a new companion to welcome home near Phoenix.</p>
+   <nav aria-label="Page sections"><a href="#breeders">Puppies &amp; breeders</a><a href="#mapPanel">Breeder map</a><a href="#checklist">Before a deposit</a><a href="#excluded">Other breeders considered</a></nav>
+   <div class="stats" id="stats"></div>
+  </div>
+ </div>
+</header>
+<main class="wrap">
+ <section class="panel filters" id="filters" aria-label="Filter breeders">
+  <button type="button" id="fToggle" aria-expanded="false" aria-controls="fgrid">Filter breeders</button>
+  <div class="fgrid" id="fgrid">
+   <div class="fgroup"><span class="t" id="availLabel">Go-home window</span>
+    <div class="seg" id="fAvail" role="group" aria-labelledby="availLabel">
+     <button type="button" data-v="all" class="on" aria-pressed="true">All</button>
+     <button type="button" data-v="now" aria-pressed="false">Available now</button>
+     <button type="button" data-v="jan" aria-pressed="false">January</button>
+     <button type="button" data-v="feb" aria-pressed="false">February</button>
+    </div>
+   </div>
+   <div class="fgroup"><span class="t">Price (USD)</span>
+    <div class="pricefilters">
+     <input type="number" id="fMin" min="0" step="100" placeholder="Min $" aria-label="Minimum price">
+     <input type="number" id="fMax" min="0" step="100" placeholder="Max $" aria-label="Maximum price">
+     <select id="fPrice" aria-label="Price range"><option value="">Any price</option></select>
+    </div>
+   </div>
+   <div class="fgroup"><label class="t" for="fLocation">Getting your puppy</label>
+    <select id="fLocation">
+     <option value="all">All locations</option>
+     <option value="az">Arizona only</option>
+     <option value="drive">Arizona &amp; Southwest (possible drive)</option>
+     <option value="ship">Outside the Southwest (ship or fly)</option>
+     <option value="delivery">Breeder offers delivery</option>
+    </select>
+   </div>
+   <div class="fgroup factions"><label class="check"><input type="checkbox" id="fHealth"> OFA verified only</label></div>
+  </div>
+  <div class="filterfoot"><span>January and February refer to 2027 and include additional litters listed by each breeder. Price filters use the starting price and leave out unlisted prices.</span><button type="button" class="linkbtn" id="fReset">Reset filters</button></div>
+ </section>
+
+ <section id="breeders" aria-labelledby="listTitle">
+  <div class="toolbar">
+   <div><h2 id="listTitle">Your puppy shortlist</h2><div class="count" id="count" aria-live="polite"></div></div>
+   <label class="sort">Sort by <select id="sort">
+    <option value="rank">Recommended rank</option>
+    <option value="price-asc">Price: low to high</option>
+    <option value="price-desc">Price: high to low</option>
+    <option value="date">Go-home date: earliest first</option>
+    <option value="date-desc">Go-home date: latest first</option>
+    <option value="distance">Distance from Mesa</option>
+   </select></label>
+  </div>
+  <p class="small" id="availNote" hidden></p>
+  <div class="grid" id="grid"><div class="empty">Loading puppies…</div></div>
+ </section>
+
+ <div class="lower" id="lower">
+  <section class="panel" id="mapPanel">
+   <div class="hd"><h2>Breeders relative to Mesa, AZ</h2><button type="button" class="linkbtn" id="mapReset">Fit all shown</button></div>
+   <div id="map" role="region" aria-label="Map of breeder locations relative to Mesa, Arizona"></div>
+   <div class="legend"><span><i style="background:#30251d"></i>Mesa, AZ</span><span><i style="background:#286b46"></i>OFA verified</span><span><i style="background:#b17b16"></i>Partially verified</span><span><i style="background:#b45432"></i>Claimed only</span><span>Approximate locations · numbered by rank</span></div>
+  </section>
+  <section class="panel" id="checklist">
+   <div class="hd"><h2>Before you pay a deposit</h2><span class="small" id="checkCount"></span></div>
+   <p class="small" style="margin:0">A checklist to work through with any breeder before reserving a puppy.</p>
+   <ol class="checklist" id="checkList"></ol>
+  </section>
+ </div>
+
+ <details class="excluded" id="excluded"><summary id="excludedTitle">Excluded and unavailable breeders</summary><div class="excludedbody" id="excludedBody"></div></details>
+</main>
+<footer class="wrap">
+ <p><strong>Availability comes from breeder websites as of Dec 29, 2026 and should be confirmed directly with each breeder before making plans or paying a deposit.</strong></p>
+ <p id="photoNote"></p>
+ <p id="rankNote"></p>
+</footer>
+
+<dialog class="lb" id="lb" aria-label="Photo slideshow" aria-labelledby="lbTitle">
+ <div class="lb-top"><div class="lt" id="lbTitle"></div><div class="lp" id="lbPrice"></div><div class="sp"><span class="ctr" id="lbCtr" aria-live="polite"></span><button class="lb-close" id="lbClose" type="button" aria-label="Close slideshow">×</button></div></div>
+ <div class="lb-stage" id="lbStage">
+  <img id="lbImg" alt="">
+  <button class="lb-nav prev" id="lbPrev" type="button" aria-label="Previous photo">‹</button>
+  <button class="lb-nav next" id="lbNext" type="button" aria-label="Next photo">›</button>
+ </div>
+ <div class="lb-caption" id="lbCaption"></div>
+ <div class="lb-thumbs" id="lbThumbs"></div>
+</dialog>
+<script id="no-js"></script>
+<!--PUPPY-DATA-START-->
+<script id="puppy-data" type="application/json">{"updated":"2026-12-29","title":"English Cream Golden Retriever puppies","criteria":{"buyerLocation":"Mesa, AZ","goHomeFrom":"2026-12-29","goHomeThrough":"2027-02-23","priorities":["Health-cleared parents","Arizona and the Southwest","Earlier availability"],"note":"Availability is based on breeder websites checked December 29, 2026 and was not confirmed by contacting breeders. Null means unknown or not published."},"rankingBasis":"Verified parental health, match to English Cream coloring, proximity to Arizona, earlier availability, and signs of a responsible breeding program.","photoCopyrightNote":"Photos were downloaded from the breeders' websites for this research; copyright remains with the original owners.","listings":[{"slug":"saddle-creek-farms","breeder":"Saddle Creek Farms","city":null,"state":"CA","location":"Ventura County, CA","lat":34.27834,"lng":-119.29317,"southwest":true,"colorMatch":"English Cream","summary":"Closest Southwest breeder with OFA-verified hips, elbows, heart and eyes for all four parents; ready late January.","links":{"website":"https://saddlecreekfarms.net/","litter":"https://saddlecreekfarms.net/available-puppies-2026-2/","apply":"https://saddlecreekfarms.net/apply-for-a-puppy-2026/","process":"https://saddlecreekfarms.net/our-process-2026/","contact":"https://saddlecreekfarms.net/contact-2026/","gene":"https://saddlecreekfarms.net/gene-2026/","judy":"https://saddlecreekfarms.net/judy-2026/","jolene":"https://saddlecreekfarms.net/jolene-2026-new/","willie":"https://saddlecreekfarms.net/willie-2026/"},"registration":{"akc":"Parents have AKC numbers on OFA; puppy registration type not stated on reviewed pages","kcFci":null,"lineage":"Breeder says it brought in Goldens from the UK, Canada, Romania and beyond"},"litters":[{"id":"sc-judy","sire":"Gene","dam":"Judy","birthDate":"2026-12-01","birthStatus":"born","goHomeDate":"2027-01-26","eightWeeksDate":"2027-01-26","availability":"Accepting reservations for select males and females","color":"English Cream","puppyCount":8,"maleCount":6,"femaleCount":2,"puppies":[],"notes":"Breeder gives late January to early February 2027; exact go-home date is calculated as eight weeks."},{"id":"sc-jolene","sire":"Gene","dam":"Jolene","birthDate":"2026-12-03","birthStatus":"born","goHomeDate":"2027-01-28","eightWeeksDate":"2027-01-28","availability":"Accepting reservations for select males and females","color":"English Cream to light golden (expected)","puppyCount":10,"maleCount":5,"femaleCount":5,"puppies":[],"notes":"Exact go-home date is calculated as eight weeks."},{"id":"sc-willie","sire":"Gene","dam":"Willie","birthDate":"2026-12-07","birthStatus":"born","goHomeDate":"2027-02-01","eightWeeksDate":"2027-02-01","availability":"Accepting reservations for select males and females","color":"Not specified","puppyCount":7,"maleCount":4,"femaleCount":3,"puppies":[],"notes":"Exact go-home date is calculated as eight weeks."}],"availability":{"status":"accepting reservations","display":"Three born litters; accepting reservations for select male and female puppies","goHomeDate":"2027-01-26","goHomeDisplay":"Late January to early February 2027"},"price":{"amount":4000,"min":4000,"max":4000,"currency":"USD","display":"$4,000","options":[]},"deposit":{"amount":500,"currency":"USD","display":"$500, applied to the purchase price; sets selection order","refundable":null},"parents":[{"role":"sire","name":"Gene","registeredName":"HILLSONG GOLDENS LEVI OF SADDLE CREEK FARMS","akcNumber":"SS50447305","birthDate":"2024-10-28","ofaUrl":"https://ofa.org/advanced-search/?appnum=2693921","ofaSearchUrl":null,"verificationStatus":"verified_on_ofa","verified":{"hips":{"test":"HIPS","testDate":"2026-10-28","result":"EXCELLENT","ageMonths":24,"ofaNumber":"GR-154431E24M-P-VPI","status":"verified"},"elbows":{"test":"ELBOW","testDate":"2026-10-28","result":"NORMAL","ageMonths":24,"ofaNumber":"GR-EL74504M24-P-VPI","status":"verified"},"eyes":{"test":"EYES","testDate":"2026-03-30","result":"NORMAL","ageMonths":17,"ofaNumber":"GR-EYE40265/17M-VPI","status":"verified","expires":"2027-03-30","currentAsOfResearch":true},"heart":{"test":"BASIC CARDIAC","testDate":"2026-02-20","result":"NORMAL-CARDIOLOGIST","ageMonths":15,"ofaNumber":"GR-BCA13942/15M/C-VPI","status":"verified"},"dna":{},"chic":"225628","tests":[{"test":"BASIC CARDIAC","testDate":"2026-02-20","result":"NORMAL-CARDIOLOGIST","ageMonths":15,"ofaNumber":"GR-BCA13942/15M/C-VPI","status":"verified"},{"test":"EYES","testDate":"2026-03-30","result":"NORMAL","ageMonths":17,"ofaNumber":"GR-EYE40265/17M-VPI","status":"verified"},{"test":"ELBOW","testDate":"2026-10-28","result":"NORMAL","ageMonths":24,"ofaNumber":"GR-EL74504M24-P-VPI","status":"verified"},{"test":"HIPS","testDate":"2026-10-28","result":"EXCELLENT","ageMonths":24,"ofaNumber":"GR-154431E24M-P-VPI","status":"verified"}]},"claimed":[]},{"role":"dam","name":"Judy","registeredName":"SADDLECREEK FARM'S JUDY","akcNumber":"SS48973901","birthDate":"2024-08-26","ofaUrl":"https://ofa.org/advanced-search/?appnum=2693915","ofaSearchUrl":null,"verificationStatus":"verified_on_ofa","verified":{"hips":{"test":"HIPS","testDate":"2026-09-03","result":"GOOD","ageMonths":24,"ofaNumber":"GR-153910G24F-P-VPI","status":"verified"},"elbows":{"test":"ELBOW","testDate":"2026-09-03","result":"NORMAL","ageMonths":24,"ofaNumber":"GR-EL73954F24-P-VPI","status":"verified"},"eyes":{"test":"EYES","testDate":"2026-03-30","result":"NORMAL","ageMonths":19,"ofaNumber":"GR-EYE40263/19F-VPI","status":"verified","expires":"2027-03-30","currentAsOfResearch":true},"heart":{"test":"BASIC CARDIAC","testDate":"2026-02-20","result":"NORMAL-CARDIOLOGIST","ageMonths":17,"ofaNumber":"GR-BCA13938/17F/C-VPI","status":"verified"},"dna":{},"chic":"223706","tests":[{"test":"BASIC CARDIAC","testDate":"2026-02-20","result":"NORMAL-CARDIOLOGIST","ageMonths":17,"ofaNumber":"GR-BCA13938/17F/C-VPI","status":"verified"},{"test":"EYES","testDate":"2026-03-30","result":"NORMAL","ageMonths":19,"ofaNumber":"GR-EYE40263/19F-VPI","status":"verified"},{"test":"ELBOW","testDate":"2026-09-03","result":"NORMAL","ageMonths":24,"ofaNumber":"GR-EL73954F24-P-VPI","status":"verified"},{"test":"HIPS","testDate":"2026-09-03","result":"GOOD","ageMonths":24,"ofaNumber":"GR-153910G24F-P-VPI","status":"verified"}]},"claimed":[],"notes":"Breeder's profile image lists AKC SS35228904; OFA lists SS48973901. Name, birth date, test numbers and CHIC number match."},{"role":"dam","name":"Jolene","registeredName":"SADDLECREEK FARM'S JOLENE","akcNumber":"SS31758401","birthDate":"2021-12-30","ofaUrl":"https://ofa.org/advanced-search/?appnum=2435041","ofaSearchUrl":null,"verificationStatus":"verified_on_ofa","verified":{"hips":{"test":"HIPS","testDate":"2024-02-01","result":"EXCELLENT","ageMonths":25,"ofaNumber":"GR-144900E25F-P-VPI","status":"verified"},"elbows":{"test":"ELBOW","testDate":"2024-02-01","result":"NORMAL","ageMonths":25,"ofaNumber":"GR-EL64642F25-P-VPI","status":"verified"},"eyes":{"test":"EYES","testDate":"2026-07-01","result":"NORMAL","ageMonths":54,"ofaNumber":"GR-EYE33828/54F-VPI","status":"verified","expires":"2027-07-01","currentAsOfResearch":true},"heart":{"test":"BASIC CARDIAC","testDate":"2023-02-17","result":"NORMAL-CARDIOLOGIST","ageMonths":13,"ofaNumber":"GR-BCA6559/13F/C-VPI","status":"verified"},"dna":{},"chic":"193537","tests":[{"test":"BASIC CARDIAC","testDate":"2023-02-17","result":"NORMAL-CARDIOLOGIST","ageMonths":13,"ofaNumber":"GR-BCA6559/13F/C-VPI","status":"verified"},{"test":"ELBOW","testDate":"2024-02-01","result":"NORMAL","ageMonths":25,"ofaNumber":"GR-EL64642F25-P-VPI","status":"verified"},{"test":"HIPS","testDate":"2024-02-01","result":"EXCELLENT","ageMonths":25,"ofaNumber":"GR-144900E25F-P-VPI","status":"verified"},{"test":"EYES","testDate":"2024-03-12","result":"NORMAL","ageMonths":26,"ofaNumber":"GR-EYE33828/26F-VPI","status":"verified"},{"test":"EYES","testDate":"2026-07-01","result":"NORMAL","ageMonths":54,"ofaNumber":"GR-EYE33828/54F-VPI","status":"verified"}]},"claimed":[]},{"role":"dam","name":"Willie","registeredName":"SADDLECREEK FARM'S WIHELMYNA","akcNumber":"SS49196204","birthDate":"2024-09-12","ofaUrl":"https://ofa.org/advanced-search/?appnum=2693945","ofaSearchUrl":null,"verificationStatus":"verified_on_ofa","verified":{"hips":{"test":"HIPS","testDate":"2026-09-14","result":"EXCELLENT","ageMonths":24,"ofaNumber":"GR-153995E24F-P-VPI","status":"verified"},"elbows":{"test":"ELBOW","testDate":"2026-09-14","result":"NORMAL","ageMonths":24,"ofaNumber":"GR-EL74051F24-P-VPI","status":"verified"},"eyes":{"test":"EYES","testDate":"2026-05-04","result":"NORMAL","ageMonths":19,"ofaNumber":"GR-EYE41181/19F-VPI","status":"verified","expires":"2027-05-04","currentAsOfResearch":true},"heart":{"test":"BASIC CARDIAC","testDate":"2026-02-27","result":"NORMAL-CARDIOLOGIST","ageMonths":17,"ofaNumber":"GR-BCA13943/17F/C-VPI","status":"verified"},"dna":{},"chic":"224015","tests":[{"test":"BASIC CARDIAC","testDate":"2026-02-27","result":"NORMAL-CARDIOLOGIST","ageMonths":17,"ofaNumber":"GR-BCA13943/17F/C-VPI","status":"verified"},{"test":"EYES","testDate":"2026-05-04","result":"NORMAL","ageMonths":19,"ofaNumber":"GR-EYE41181/19F-VPI","status":"verified"},{"test":"ELBOW","testDate":"2026-09-14","result":"NORMAL","ageMonths":24,"ofaNumber":"GR-EL74051F24-P-VPI","status":"verified"},{"test":"HIPS","testDate":"2026-09-14","result":"EXCELLENT","ageMonths":24,"ofaNumber":"GR-153995E24F-P-VPI","status":"verified"}]},"claimed":[]}],"health":{"summary":"All four parents are OFA CHIC dogs with final passing hip and elbow results and cardiologist heart exams.","verification":"verified_all_parents","claimed":["Breeder publishes health clearance profiles for each parent.","Breeder says every puppy receives an individual examination by a board-certified veterinary cardiologist."],"notes":["No DNA test results are listed on OFA for these four dogs; request the genetic panel.","Gene's final hip and elbow evaluations were done October 28, 2026, after the estimated conception dates of these litters."]},"reputation":{"notes":["Describes itself as a three-generation family farm; founder Diane and daughter Jennifer.","Invites ranch visits by appointment.","Offers lifetime support; deposit is applied to the price.","No independent complaints found in web searches; independent reviews were limited."],"healthGuarantee":null,"earlyRaising":null,"littersPerYear":null,"memberships":[]},"redFlags":["High short-term volume: 25 puppies from three dams within one week, all by the same sire.","Gene, Judy and Willie were under two years old when these litters were conceived, although all three now have final OFA hip and elbow clearances.","The AKC number printed on Judy's profile image differs from the AKC number on her OFA record.","Judy's OFA button on the breeder site opens only the generic OFA search.","Health guarantee terms were not found on the reviewed pages."],"shipping":{"display":"No shipping or delivery policy found. Possible to drive from Southern California; ask the breeder.","offered":null,"phoenixConfirmed":false,"cost":null},"contact":{"name":"Jennifer","email":"saddlecreekfarmsca@gmail.com","phone":null,"url":"https://saddlecreekfarms.net/contact-2026/","notes":"Email preferred"},"photoNotes":"Includes newborn and older photos of all three litters, the sire and all three dams.","rank":1,"id":"saddle-creek-farms","coordinatePrecision":"Approximate: center of Ventura, CA, within Ventura County. Breeder only publishes the county.","distanceMilesFromMesa":432,"distanceNote":"Approximate straight-line distance from Mesa, Arizona","url":"https://saddlecreekfarms.net/available-puppies-2026-2/","ofaLinks":[{"dog":"Gene","role":"sire","url":"https://ofa.org/advanced-search/?appnum=2693921"},{"dog":"Judy","role":"dam","url":"https://ofa.org/advanced-search/?appnum=2693915"},{"dog":"Jolene","role":"dam","url":"https://ofa.org/advanced-search/?appnum=2435041"},{"dog":"Willie","role":"dam","url":"https://ofa.org/advanced-search/?appnum=2693945"}],"photos":[{"path":"photos/saddle-creek-farms/01-puppy.jpg","subject":"puppy","caption":"Judy and Gene's newborn puppies","sourcePageUrl":"https://saddlecreekfarms.net/available-puppies-2026-2/","imageUrl":"https://saddlecreekfarms.net/wp-content/uploads/2026/12/Judy_puppies_cropped.png","width":765,"height":815},{"path":"photos/saddle-creek-farms/02-puppy.jpg","subject":"puppy","caption":"Judy and Gene's puppies","sourcePageUrl":"https://saddlecreekfarms.net/available-puppies-2026-2/","imageUrl":"https://saddlecreekfarms.net/wp-content/uploads/2026/12/4FB1CCFB-5F91-4A5B-9701-1E83BBEFE01E-1.png","width":1400,"height":933},{"path":"photos/saddle-creek-farms/03-puppy.jpg","subject":"puppy","caption":"Jolene and Gene's newborn puppies","sourcePageUrl":"https://saddlecreekfarms.net/available-puppies-2026-2/","imageUrl":"https://saddlecreekfarms.net/wp-content/uploads/2026/12/Jolene_puppies.png","width":1215,"height":910},{"path":"photos/saddle-creek-farms/04-puppy.jpg","subject":"puppy","caption":"Jolene and Gene's puppies","sourcePageUrl":"https://saddlecreekfarms.net/available-puppies-2026-2/","imageUrl":"https://saddlecreekfarms.net/wp-content/uploads/2026/12/E425AC45-9DD3-4FCE-BA86-A888FAEB5394.png","width":1400,"height":933},{"path":"photos/saddle-creek-farms/05-dam-and-puppies.jpg","subject":"dam and puppies","caption":"Willie nursing her puppies","sourcePageUrl":"https://saddlecreekfarms.net/available-puppies-2026-2/","imageUrl":"https://saddlecreekfarms.net/wp-content/uploads/2026/12/Willie_puppies_rotated.png","width":1350,"height":1012},{"path":"photos/saddle-creek-farms/06-puppy.jpg","subject":"puppy","caption":"Willie and Gene's puppies","sourcePageUrl":"https://saddlecreekfarms.net/available-puppies-2026-2/","imageUrl":"https://saddlecreekfarms.net/wp-content/uploads/2026/12/1BD9A771-51FD-4DE1-BC74-ADAF0F05E8C3-1.png","width":1400,"height":933},{"path":"photos/saddle-creek-farms/07-sire.jpg","subject":"sire","caption":"Gene - sire","sourcePageUrl":"https://saddlecreekfarms.net/available-puppies-2026-2/","imageUrl":"https://saddlecreekfarms.net/wp-content/uploads/2026/10/SCF_Gene_Portrait_Dropdown.png","width":650,"height":650},{"path":"photos/saddle-creek-farms/08-dam.jpg","subject":"dam","caption":"Judy - dam","sourcePageUrl":"https://saddlecreekfarms.net/available-puppies-2026-2/","imageUrl":"https://saddlecreekfarms.net/wp-content/uploads/2026/10/SCF_Judy_Portrait_Gallery.png","width":800,"height":800},{"path":"photos/saddle-creek-farms/09-dam.jpg","subject":"dam","caption":"Jolene - dam","sourcePageUrl":"https://saddlecreekfarms.net/available-puppies-2026-2/","imageUrl":"https://saddlecreekfarms.net/wp-content/uploads/2026/10/SCF_Jolene_Portrait_Dropdown.png","width":650,"height":650},{"path":"photos/saddle-creek-farms/10-dam.jpg","subject":"dam","caption":"Willie - dam","sourcePageUrl":"https://saddlecreekfarms.net/available-puppies-2026-2/","imageUrl":"https://saddlecreekfarms.net/wp-content/uploads/2026/10/SCF_Willie_Portrait_Gallery.png","width":800,"height":800}],"photoPaths":["photos/saddle-creek-farms/01-puppy.jpg","photos/saddle-creek-farms/02-puppy.jpg","photos/saddle-creek-farms/03-puppy.jpg","photos/saddle-creek-farms/04-puppy.jpg","photos/saddle-creek-farms/05-dam-and-puppies.jpg","photos/saddle-creek-farms/06-puppy.jpg","photos/saddle-creek-farms/07-sire.jpg","photos/saddle-creek-farms/08-dam.jpg","photos/saddle-creek-farms/09-dam.jpg","photos/saddle-creek-farms/10-dam.jpg"],"photoCount":10,"source":"Breeder website","checkedDate":"2026-12-29","litter":{"id":"sc-judy","sire":"Gene","dam":"Judy","birthDate":"2026-12-01","birthStatus":"born","goHomeDate":"2027-01-26","eightWeeksDate":"2027-01-26","availability":"Accepting reservations for select males and females","color":"English Cream","puppyCount":8,"maleCount":6,"femaleCount":2,"puppies":[],"notes":"Breeder gives late January to early February 2027; exact go-home date is calculated as eight weeks."},"coverPhoto":"photos/saddle-creek-farms/02-puppy.jpg"},{"slug":"michael-creek-goldens","breeder":"Michael Creek Goldens","city":"Michael","state":"IL","lat":39.23533,"lng":-90.62346,"southwest":false,"colorMatch":"English Cream","summary":"Small home breeder with two OFA CHIC parents and the lowest listed price; ready mid-February.","links":{"website":"https://www.michaelcreekgoldens.com/","litter":"https://www.michaelcreekgoldens.com/layla-december-2026-litter","about":"https://www.michaelcreekgoldens.com/about","contract":"https://www.michaelcreekgoldens.com/s/MCG-Purchase-Agreement-and-Warranty-10-19-26.pdf","sire":"https://www.michaelcreekgoldens.com/our-dogs/gus","dam":"https://www.michaelcreekgoldens.com/our-dogs/laylapearl","apply":"https://www.michaelcreekgoldens.com/questionnaire"},"registration":{"akc":"Limited AKC registration","kcFci":null,"lineage":"European lineage, per breeder"},"litters":[{"id":"mc-christmas","sire":"Gus","dam":"Layla Pearl","birthDate":"2026-12-24","birthStatus":"born","goHomeDate":"2027-02-18","eightWeeksDate":"2027-02-18","availability":"3 male reservation spots remaining","color":"English Cream","puppyCount":8,"maleCount":5,"femaleCount":3,"puppies":[{"name":"Olaf","sex":"male","color":"English Cream","availability":"unknown"},{"name":"Clause","sex":"male","color":"English Cream","availability":"unknown"},{"name":"Frosty","sex":"male","color":"English Cream","availability":"unknown"},{"name":"Rudolph","sex":"male","color":"English Cream","availability":"unknown"},{"name":"Ralphie","sex":"male","color":"English Cream","availability":"unknown"},{"name":"Noel","sex":"female","color":"English Cream","availability":"unknown"},{"name":"Snowflake","sex":"female","color":"English Cream","availability":"unknown"},{"name":"Christmas Snow","sex":"female","color":"English Cream","availability":"unknown"}],"notes":"Breeder says ready February 2027; February 18 is the calculated eight-week date. The page does not identify which individual puppies remain."}],"availability":{"status":"available","display":"3 male reservation spots remaining","goHomeDate":"2027-02-18","goHomeDisplay":"February 2027 (8 weeks on February 18, 2027)"},"price":{"amount":2500,"min":2500,"max":2500,"currency":"USD","display":"$2,500 plus tax","options":[],"notes":"Contract sample lists $156.25 tax."},"deposit":{"amount":500,"currency":"USD","display":"$500 deposit; contract lists check/cash","refundable":null},"parents":[{"role":"sire","name":"Gus","registeredName":"SWANAVLY EMERALD GREEN","akcNumber":"SS09890201","birthDate":"2018-04-10","ofaUrl":"https://ofa.org/advanced-search/?appnum=2036580","ofaSearchUrl":null,"verificationStatus":"verified_on_ofa","verified":{"hips":{"test":"HIPS","testDate":"2021-11-05","result":"GOOD","ageMonths":42,"ofaNumber":"GR-129436G42M-C-VPI","status":"verified"},"elbows":{"test":"ELBOW","testDate":"2020-06-09","result":"NORMAL","ageMonths":25,"ofaNumber":"GR-EL49017M25-VPI","status":"verified"},"eyes":{"test":"EYES","testDate":"2023-03-04","result":"NORMAL","ageMonths":58,"ofaNumber":"GR-EYE16924/58M-VPI","status":"verified","expires":"2024-03-04","currentAsOfResearch":false},"heart":{"test":"ADVANCED CARDIAC","testDate":"2020-12-11","result":"NORMAL AUSC+ECHO","ageMonths":32,"ofaNumber":"GR-ACA6428/32M-VPI","status":"verified"},"dna":{"DEGENERATIVE MYELOPATHY":{"test":"DEGENERATIVE MYELOPATHY","testDate":"2020-10-15","result":"CLEAR/NORMAL","ageMonths":30,"ofaNumber":"GR-DM1322/30M-PI","status":"verified"},"GR1 PROGRESSIVE RETINAL ATROPHY":{"test":"GR1 PROGRESSIVE RETINAL ATROPHY","testDate":"2020-10-15","result":"CLEAR/NORMAL","ageMonths":30,"ofaNumber":"GR-GR1-1588/30M-PI","status":"verified"},"GR2 PROGRESSIVE RETINAL ATROPHY":{"test":"GR2 PROGRESSIVE RETINAL ATROPHY","testDate":"2020-10-15","result":"CLEAR/NORMAL","ageMonths":30,"ofaNumber":"GR-GR2-1420/30M-PI","status":"verified"},"ICHTHYOSIS":{"test":"ICHTHYOSIS","testDate":"2020-10-15","result":"CLEAR/NORMAL","ageMonths":30,"ofaNumber":"GR-ICH1684/30M-PI","status":"verified"},"PROGRESSIVE RETINAL ATROPHY":{"test":"PROGRESSIVE RETINAL ATROPHY","testDate":"2020-10-15","result":"prcd-PRA CLEAR/NORMAL","ageMonths":30,"ofaNumber":"GR-PRA1610/30M-PI","status":"verified"}},"chic":"155185","tests":[{"test":"EYES","testDate":"2019-02-17","result":"NORMAL","ageMonths":10,"ofaNumber":"GR-EYE16924/10M-VPI","status":"verified"},{"test":"ELBOW","testDate":"2020-06-09","result":"NORMAL","ageMonths":25,"ofaNumber":"GR-EL49017M25-VPI","status":"verified"},{"test":"DEGENERATIVE MYELOPATHY","testDate":"2020-10-15","result":"CLEAR/NORMAL","ageMonths":30,"ofaNumber":"GR-DM1322/30M-PI","status":"verified"},{"test":"GR1 PROGRESSIVE RETINAL ATROPHY","testDate":"2020-10-15","result":"CLEAR/NORMAL","ageMonths":30,"ofaNumber":"GR-GR1-1588/30M-PI","status":"verified"},{"test":"GR2 PROGRESSIVE RETINAL ATROPHY","testDate":"2020-10-15","result":"CLEAR/NORMAL","ageMonths":30,"ofaNumber":"GR-GR2-1420/30M-PI","status":"verified"},{"test":"ICHTHYOSIS","testDate":"2020-10-15","result":"CLEAR/NORMAL","ageMonths":30,"ofaNumber":"GR-ICH1684/30M-PI","status":"verified"},{"test":"PROGRESSIVE RETINAL ATROPHY","testDate":"2020-10-15","result":"prcd-PRA CLEAR/NORMAL","ageMonths":30,"ofaNumber":"GR-PRA1610/30M-PI","status":"verified"},{"test":"ADVANCED CARDIAC","testDate":"2020-12-11","result":"NORMAL AUSC+ECHO","ageMonths":32,"ofaNumber":"GR-ACA6428/32M-VPI","status":"verified"},{"test":"EYES","testDate":"2021-04-18","result":"NORMAL","ageMonths":36,"ofaNumber":"GR-EYE16924/36M-VPI","status":"verified"},{"test":"HIPS","testDate":"2021-11-05","result":"GOOD","ageMonths":42,"ofaNumber":"GR-129436G42M-C-VPI","status":"verified"},{"test":"EYES","testDate":"2022-02-27","result":"NORMAL","ageMonths":46,"ofaNumber":"GR-EYE16924/46M-PI","status":"verified"},{"test":"EYES","testDate":"2023-03-04","result":"NORMAL","ageMonths":58,"ofaNumber":"GR-EYE16924/58M-VPI","status":"verified"}]},"claimed":[],"notes":"Outside stud in New London, Missouri. No NCL result listed on OFA."},{"role":"dam","name":"Layla Pearl","registeredName":"LAYLA PEARL 11","akcNumber":"SS38014307","birthDate":"2022-10-30","ofaUrl":"https://ofa.org/advanced-search/?appnum=2593974","ofaSearchUrl":null,"verificationStatus":"verified_on_ofa","verified":{"hips":{"test":"HIPS","testDate":"2024-11-26","result":"GOOD","ageMonths":24,"ofaNumber":"GR-147909G24F-C-VPI","status":"verified"},"elbows":{"test":"ELBOW","testDate":"2024-11-26","result":"NORMAL","ageMonths":24,"ofaNumber":"GR-EL67698F24-C-VPI","status":"verified"},"eyes":{"test":"EYES","testDate":"2025-08-08","result":"NORMAL","ageMonths":33,"ofaNumber":"GR-EYE38285/33F-VPI","status":"verified","expires":"2026-08-08","currentAsOfResearch":false},"heart":{"test":"ADVANCED CARDIAC","testDate":"2025-10-03","result":"NORMAL AUSC + ECG + ECHO","ageMonths":35,"ofaNumber":"GR-ACA12390/35F-VPI","status":"verified"},"dna":{},"chic":"211995","tests":[{"test":"ELBOW","testDate":"2024-11-26","result":"NORMAL","ageMonths":24,"ofaNumber":"GR-EL67698F24-C-VPI","status":"verified"},{"test":"HIPS","testDate":"2024-11-26","result":"GOOD","ageMonths":24,"ofaNumber":"GR-147909G24F-C-VPI","status":"verified"},{"test":"EYES","testDate":"2025-08-08","result":"NORMAL","ageMonths":33,"ofaNumber":"GR-EYE38285/33F-VPI","status":"verified"},{"test":"ADVANCED CARDIAC","testDate":"2025-10-03","result":"NORMAL AUSC + ECG + ECHO","ageMonths":35,"ofaNumber":"GR-ACA12390/35F-VPI","status":"verified"}]},"claimed":["Breeder says Layla has been DNA tested for genetic health and breed ancestry; no DNA results are listed on OFA."]}],"health":{"summary":"Both parents are OFA CHIC dogs with Good hips, normal elbows and advanced cardiac clearances.","verification":"verified_all_parents","claimed":["Layla is DNA tested for genetic health and breed ancestry."],"notes":["Latest OFA eye exams are more than one year old: Gus March 4, 2023; Layla August 8, 2025. OFA eye certification is valid for one year.","Gus is clear for DM, GR1, GR2, ichthyosis and prcd-PRA; NCL is not listed."]},"reputation":{"notes":["Small family-run breeder; pups raised in the home on 11 acres.","Past-litters page lists one previous litter, June 2025.","Positive testimonials are posted on the breeder's own website; independent reviews were limited.","Written purchase agreement is published online."],"healthGuarantee":"Hip and elbow dysplasia and heart and eye genetic defects until 12 months; optional addendum extends to 26 months. Remedy is generally a replacement puppy.","earlyRaising":"Raised indoors; crate training and potty training started early. ENS or Puppy Culture not stated on reviewed pages.","littersPerYear":null,"memberships":[]},"redFlags":["Sire lives elsewhere, so both parents may not be viewable together.","Eye exams on OFA are outdated for both parents.","Standard health warranty is shorter than some other breeders' two-year guarantees."],"shipping":{"display":"Contract refers to puppies being flown, shipped or delivered, but no specific service or Phoenix price is published.","offered":null,"phoenixConfirmed":false,"cost":null},"contact":{"name":"Mike & Anita","email":"cooper1194@aol.com","phone":"(972) 834-8734","url":"https://www.michaelcreekgoldens.com/contact","notes":null},"rank":2,"id":"michael-creek-goldens","location":"Michael, IL","coordinatePrecision":"approximate city/area center; not the breeder's address","distanceMilesFromMesa":1244,"distanceNote":"Approximate straight-line distance from Mesa, Arizona","url":"https://www.michaelcreekgoldens.com/layla-december-2026-litter","ofaLinks":[{"dog":"Gus","role":"sire","url":"https://ofa.org/advanced-search/?appnum=2036580"},{"dog":"Layla Pearl","role":"dam","url":"https://ofa.org/advanced-search/?appnum=2593974"}],"photos":[{"path":"photos/michael-creek-goldens/01-puppy.jpg","subject":"puppy","caption":"Olaf - male puppy, December 2026 litter","sourcePageUrl":"https://www.michaelcreekgoldens.com/layla-december-2026-litter","imageUrl":"https://images.squarespace-cdn.com/content/v1/6889475b8fbfb83512bb9435/fd2ec5b2-0875-4855-ba6e-0d983a434c81/olaf_20261225.jpg?format=1500w","width":1400,"height":1051},{"path":"photos/michael-creek-goldens/02-puppy.jpg","subject":"puppy","caption":"Clause - male puppy, December 2026 litter","sourcePageUrl":"https://www.michaelcreekgoldens.com/layla-december-2026-litter","imageUrl":"https://images.squarespace-cdn.com/content/v1/6889475b8fbfb83512bb9435/c5e587b3-8597-4f1c-932d-4c77586570d3/Clause_20261225.jpg?format=1500w","width":1400,"height":1192},{"path":"photos/michael-creek-goldens/03-puppy.jpg","subject":"puppy","caption":"Rudolph - male puppy, December 2026 litter","sourcePageUrl":"https://www.michaelcreekgoldens.com/layla-december-2026-litter","imageUrl":"https://images.squarespace-cdn.com/content/v1/6889475b8fbfb83512bb9435/d6c1dc81-74d1-4d49-a34a-afdd08d46fce/Rudolph_20261225.jpg?format=1500w","width":1050,"height":1400},{"path":"photos/michael-creek-goldens/04-puppy.jpg","subject":"puppy","caption":"Noel - female puppy, December 2026 litter","sourcePageUrl":"https://www.michaelcreekgoldens.com/layla-december-2026-litter","imageUrl":"https://images.squarespace-cdn.com/content/v1/6889475b8fbfb83512bb9435/ce4257bc-e437-49e4-bf67-8d43529db0cf/Noel_20261225.jpg?format=1500w","width":1400,"height":1051},{"path":"photos/michael-creek-goldens/05-sire.jpg","subject":"sire","caption":"Gus - sire","sourcePageUrl":"https://www.michaelcreekgoldens.com/our-dogs/gus","imageUrl":"https://images.squarespace-cdn.com/content/v1/6889475b8fbfb83512bb9435/18348e35-430a-48fd-9609-b813e0e5af4e/Gus.jpg?format=1500w","width":1050,"height":1400},{"path":"photos/michael-creek-goldens/06-dam.jpg","subject":"dam","caption":"Layla Pearl - dam","sourcePageUrl":"https://www.michaelcreekgoldens.com/our-dogs/laylapearl","imageUrl":"https://images.squarespace-cdn.com/content/v1/6889475b8fbfb83512bb9435/1754104721200-ZF6ZMYH2IWN8DN2YLBWI/Layla%25252B6-5-25%25252B2.png?format=1500w","width":1400,"height":630},{"path":"photos/michael-creek-goldens/07-sire-and-dam.jpg","subject":"sire and dam","caption":"Gus and Layla","sourcePageUrl":"https://www.michaelcreekgoldens.com/our-dogs/gus","imageUrl":"https://images.squarespace-cdn.com/content/v1/6889475b8fbfb83512bb9435/50d3063f-a5d3-41b9-ba63-0059b90744b9/Gus+and+Layla.jpg?format=1500w","width":1050,"height":1400}],"photoPaths":["photos/michael-creek-goldens/01-puppy.jpg","photos/michael-creek-goldens/02-puppy.jpg","photos/michael-creek-goldens/03-puppy.jpg","photos/michael-creek-goldens/04-puppy.jpg","photos/michael-creek-goldens/05-sire.jpg","photos/michael-creek-goldens/06-dam.jpg","photos/michael-creek-goldens/07-sire-and-dam.jpg"],"photoCount":7,"source":"Breeder website","checkedDate":"2026-12-29","litter":{"id":"mc-christmas","sire":"Gus","dam":"Layla Pearl","birthDate":"2026-12-24","birthStatus":"born","goHomeDate":"2027-02-18","eightWeeksDate":"2027-02-18","availability":"3 male reservation spots remaining","color":"English Cream","puppyCount":8,"maleCount":5,"femaleCount":3,"puppies":[{"name":"Olaf","sex":"male","color":"English Cream","availability":"unknown"},{"name":"Clause","sex":"male","color":"English Cream","availability":"unknown"},{"name":"Frosty","sex":"male","color":"English Cream","availability":"unknown"},{"name":"Rudolph","sex":"male","color":"English Cream","availability":"unknown"},{"name":"Ralphie","sex":"male","color":"English Cream","availability":"unknown"},{"name":"Noel","sex":"female","color":"English Cream","availability":"unknown"},{"name":"Snowflake","sex":"female","color":"English Cream","availability":"unknown"},{"name":"Christmas Snow","sex":"female","color":"English Cream","availability":"unknown"}],"notes":"Breeder says ready February 2027; February 18 is the calculated eight-week date. The page does not identify which individual puppies remain."},"coverPhoto":"photos/michael-creek-goldens/01-puppy.jpg","photoNotes":"Includes puppies, sire and dam."},{"slug":"heaven-scent-golden-retrievers","breeder":"Heaven Scent Golden Retrievers","city":"Molalla","state":"OR","lat":45.14734,"lng":-122.57703,"southwest":false,"colorMatch":"Light golden (not advertised as English Cream)","summary":"Earliest option with both parents verified on OFA, with one light-golden puppy listed; not an English Cream specialist.","links":{"website":"https://www.heavenscentgoldenretrievers.com/","litter":"https://www.heavenscentgoldenretrievers.com/upcoming-and-available-litters/","about":"https://www.heavenscentgoldenretrievers.com/about-us/","contact":"https://www.heavenscentgoldenretrievers.com/contact-us/"},"registration":{"akc":"AKC puppy packet mentioned; parents have AKC numbers on OFA","kcFci":null,"lineage":null},"litters":[{"id":"hs-nellie","sire":"Ollie","dam":"Nellie","birthDate":"2026-11-08","birthStatus":"born","goHomeDate":"2027-01-02","eightWeeksDate":"2027-01-03","availability":"1 puppy available","color":"Light golden parents","puppyCount":9,"maleCount":5,"femaleCount":4,"puppies":[],"notes":"Sex and color of the remaining puppy are not listed."},{"id":"hs-trudy","sire":"Harvey","dam":"Trudy","birthDate":null,"birthStatus":"anticipated","goHomeDate":"2027-02-22","eightWeeksDate":null,"availability":"Waiting list open; 5 puppies reserved","color":"Medium golden parents","puppyCount":null,"maleCount":null,"femaleCount":null,"puppies":[],"notes":null,"dueDate":"2026-12-28"},{"id":"hs-esther","sire":"Calvin","dam":"Esther","birthDate":null,"birthStatus":"anticipated","goHomeDate":"2027-02-23","eightWeeksDate":null,"availability":"Waiting list open; 4 puppies reserved","color":"Dam dark golden; sire light coat","puppyCount":null,"maleCount":null,"femaleCount":null,"puppies":[],"notes":null,"dueDate":"2026-12-29"}],"availability":{"status":"available","display":"1 puppy available from Nellie x Ollie","goHomeDate":"2027-01-02","goHomeDisplay":"Approximately January 2, 2027"},"price":{"amount":null,"min":null,"max":null,"currency":"USD","display":null,"options":[]},"deposit":{"amount":null,"currency":"USD","display":"Commitment deposit required; amount not listed","refundable":null},"parents":[{"role":"sire","name":"Ollie","registeredName":"OLIVER GOLDEN PENNEY","akcNumber":"SS40132403","birthDate":"2023-03-08","ofaUrl":"https://ofa.org/advanced-search/?appnum=2706261","ofaSearchUrl":null,"verificationStatus":"verified_on_ofa","verified":{"hips":{"test":"HIPS","testDate":"2026-05-04","result":"GOOD","ageMonths":37,"ofaNumber":"GR-152829G37M-C-VPI","status":"verified"},"elbows":{"test":"ELBOW","testDate":"2026-05-04","result":"NORMAL","ageMonths":37,"ofaNumber":"GR-EL72765M37-C-VPI","status":"verified"},"eyes":{"test":"EYES","testDate":"2026-03-07","result":"NORMAL","ageMonths":35,"ofaNumber":"GR-EYE40736/35M-PI","status":"verified","expires":"2027-03-07","currentAsOfResearch":true},"heart":{"test":"BASIC CARDIAC","testDate":"2026-05-12","result":"NORMAL-CARDIOLOGIST","ageMonths":38,"ofaNumber":"GR-BCA14545/38M/C-VPI","status":"verified"},"dna":{},"chic":"219564","tests":[{"test":"EYES","testDate":"2026-03-07","result":"NORMAL","ageMonths":35,"ofaNumber":"GR-EYE40736/35M-PI","status":"verified"},{"test":"ELBOW","testDate":"2026-05-04","result":"NORMAL","ageMonths":37,"ofaNumber":"GR-EL72765M37-C-VPI","status":"verified"},{"test":"HIPS","testDate":"2026-05-04","result":"GOOD","ageMonths":37,"ofaNumber":"GR-152829G37M-C-VPI","status":"verified"},{"test":"BASIC CARDIAC","testDate":"2026-05-12","result":"NORMAL-CARDIOLOGIST","ageMonths":38,"ofaNumber":"GR-BCA14545/38M/C-VPI","status":"verified"}]},"claimed":[]},{"role":"dam","name":"Nellie","registeredName":"HEAVENSCENT SECOND STAR PRAIRIE GIRL","akcNumber":"SS41389604","birthDate":"2023-04-23","ofaUrl":"https://ofa.org/advanced-search/?appnum=2522029","ofaSearchUrl":null,"verificationStatus":"verified_on_ofa","verified":{"hips":{"test":"HIPS","testDate":"2025-07-02","result":"FAIR","ageMonths":26,"ofaNumber":"GR-150022F26F-C-VPI","status":"verified"},"elbows":{"test":"ELBOW","testDate":"2025-07-02","result":"NORMAL","ageMonths":26,"ofaNumber":"GR-EL69890F26-C-VPI","status":"verified"},"eyes":{"test":"EYES","testDate":"2026-08-02","result":"NORMAL W/BO\nA3: Distichiasis","ageMonths":39,"ofaNumber":"GR-EYE34383/39F-VPI","status":"verified","expires":"2027-08-02","currentAsOfResearch":true},"heart":{"test":"BASIC CARDIAC","testDate":"2024-11-21","result":"NORMAL-CARDIOLOGIST","ageMonths":18,"ofaNumber":"GR-BCA11376/18F/C-VPI","status":"verified"},"dna":{},"chic":"209118","tests":[{"test":"EYES","testDate":"2023-11-26","result":"NORMAL","ageMonths":7,"ofaNumber":"GR-EYE34383/7F-NOPI","status":"verified"},{"test":"EYES","testDate":"2024-08-25","result":"NORMAL","ageMonths":16,"ofaNumber":"GR-EYE34383/16F-VPI","status":"verified"},{"test":"BASIC CARDIAC","testDate":"2024-11-21","result":"NORMAL-CARDIOLOGIST","ageMonths":18,"ofaNumber":"GR-BCA11376/18F/C-VPI","status":"verified"},{"test":"ELBOW","testDate":"2025-07-02","result":"NORMAL","ageMonths":26,"ofaNumber":"GR-EL69890F26-C-VPI","status":"verified"},{"test":"HIPS","testDate":"2025-07-02","result":"FAIR","ageMonths":26,"ofaNumber":"GR-150022F26F-C-VPI","status":"verified"},{"test":"EYES","testDate":"2025-08-24","result":"NORMAL","ageMonths":28,"ofaNumber":"GR-EYE34383/28F-VPI","status":"verified"},{"test":"EYES","testDate":"2026-08-02","result":"NORMAL W/BO\nA3: Distichiasis","ageMonths":39,"ofaNumber":"GR-EYE34383/39F-VPI","status":"verified"}]},"claimed":[]}],"health":{"summary":"Nellie and Ollie are both OFA CHIC dogs. Nellie's latest eye exam is current through August 2027.","verification":"verified_all_parents","claimed":["Breeder emphasizes OFA hips, elbows, heart and eyes."],"notes":["Nellie: Fair hips; August 2026 eye exam recorded as normal with breeder option because of distichiasis.","No DNA results for Nellie or Ollie are listed on OFA.","Parents of the secondary litters were not verified."]},"reputation":{"notes":["Footer shows the Pacific Rim Golden Retriever Club of Oregon logo beside 'Member in good standing'.","Says it does not use guardianships; dogs live in cottages and have time with the family.","No independent complaints found beyond a 2024 forum discussion."],"healthGuarantee":null,"earlyRaising":null,"littersPerYear":null,"memberships":["Pacific Rim Golden Retriever Club of Oregon (indicated by website footer)"]},"redFlags":["Not advertised as English Cream.","Four litters listed as born or expected within about eight weeks.","Some other images on the breeder's page have filenames indicating ChatGPT screenshots; those were not downloaded.","A 2024 forum discussion criticized limited pedigree information and suggested asking about NCL5.","Another page on the site still asks for deposits for older litters, so confirm the latest listing."],"shipping":{"display":"No shipping or delivery policy found on reviewed pages.","offered":null,"phoenixConfirmed":false,"cost":null},"contact":{"name":null,"email":null,"phone":null,"url":"https://www.heavenscentgoldenretrievers.com/contact-us/","notes":"Contact form"},"rank":3,"id":"heaven-scent-golden-retrievers","location":"Molalla, OR","coordinatePrecision":"approximate city/area center; not the breeder's address","distanceMilesFromMesa":992,"distanceNote":"Approximate straight-line distance from Mesa, Arizona","url":"https://www.heavenscentgoldenretrievers.com/upcoming-and-available-litters/","ofaLinks":[{"dog":"Ollie","role":"sire","url":"https://ofa.org/advanced-search/?appnum=2706261"},{"dog":"Nellie","role":"dam","url":"https://ofa.org/advanced-search/?appnum=2522029"}],"photos":[{"path":"photos/heaven-scent-golden-retrievers/01-dam.jpg","subject":"dam","caption":"Nellie - dam","sourcePageUrl":"https://www.heavenscentgoldenretrievers.com/upcoming-and-available-litters/","imageUrl":"https://www.heavenscentgoldenretrievers.com/wp-content/uploads/2025/05/Nellie.jpg","width":400,"height":400},{"path":"photos/heaven-scent-golden-retrievers/02-sire.jpg","subject":"sire","caption":"Ollie - sire","sourcePageUrl":"https://www.heavenscentgoldenretrievers.com/upcoming-and-available-litters/","imageUrl":"https://www.heavenscentgoldenretrievers.com/wp-content/uploads/2026/11/IMG_20261109_164133.jpg","width":1050,"height":1400},{"path":"photos/heaven-scent-golden-retrievers/03-dam.jpg","subject":"dam","caption":"Trudy - dam","sourcePageUrl":"https://www.heavenscentgoldenretrievers.com/upcoming-and-available-litters/","imageUrl":"https://www.heavenscentgoldenretrievers.com/wp-content/uploads/2026/01/Trudy1.jpg","width":646,"height":1400},{"path":"photos/heaven-scent-golden-retrievers/04-adult-dog.jpg","subject":"adult dog","caption":"Golden Retriever shown on Heaven Scent nursery updates page; individual not identified","sourcePageUrl":"https://www.heavenscentgoldenretrievers.com/nusery-pupdates/","imageUrl":"https://www.heavenscentgoldenretrievers.com/wp-content/uploads/bb-plugin/cache/90a441_7b1ca5e675944417ad0690f57d1faaccmv2-square-4ce0500183d930135800d443340c3907-3j7qxufydimn.jpg","width":399,"height":399},{"path":"photos/heaven-scent-golden-retrievers/05-adult-dog.jpg","subject":"adult dog","caption":"Golden Retriever shown on Heaven Scent nursery updates page; individual not identified","sourcePageUrl":"https://www.heavenscentgoldenretrievers.com/nusery-pupdates/","imageUrl":"https://www.heavenscentgoldenretrievers.com/wp-content/uploads/2025/03/20250220_141838-225x300.jpg","width":225,"height":300}],"photoPaths":["photos/heaven-scent-golden-retrievers/01-dam.jpg","photos/heaven-scent-golden-retrievers/02-sire.jpg","photos/heaven-scent-golden-retrievers/03-dam.jpg","photos/heaven-scent-golden-retrievers/04-adult-dog.jpg","photos/heaven-scent-golden-retrievers/05-adult-dog.jpg"],"photoCount":5,"source":"Breeder website","checkedDate":"2026-12-29","litter":{"id":"hs-nellie","sire":"Ollie","dam":"Nellie","birthDate":"2026-11-08","birthStatus":"born","goHomeDate":"2027-01-02","eightWeeksDate":"2027-01-03","availability":"1 puppy available","color":"Light golden parents","puppyCount":9,"maleCount":5,"femaleCount":4,"puppies":[],"notes":"Sex and color of the remaining puppy are not listed."},"coverPhoto":"photos/heaven-scent-golden-retrievers/01-dam.jpg","photoNotes":"Adult dogs only; no photos of the current litter were found."},{"slug":"sunshine-mountain-retrievers","breeder":"Sunshine Mountain Retrievers","city":"Waddell","state":"AZ","lat":33.61143,"lng":-112.42711,"southwest":true,"colorMatch":"Golden and light golden","summary":"Only shortlisted Arizona breeder; local to Mesa, but the current parents' health clearances could not be verified.","links":{"website":"https://www.sunshinemountainretrievers.com/","litter":"https://www.sunshinemountainretrievers.com/services-5","pricing":"https://www.sunshinemountainretrievers.com/general-1","apply":"https://www.sunshinemountainretrievers.com/application","about":"https://www.sunshinemountainretrievers.com/about-our-family"},"registration":{"akc":"Limited AKC registration","kcFci":null,"lineage":null},"litters":[{"id":"sun-gabe-brenlee","sire":"Gabe","dam":"Brenlee","birthDate":null,"birthStatus":"Birth not confirmed on page","goHomeDate":null,"eightWeeksDate":null,"availability":"5 spots available","color":"Golden and light golden","puppyCount":null,"maleCount":null,"femaleCount":null,"puppies":[],"notes":"Expected Thanksgiving week 2026; go-home mid-to-late January 2027, depending on birth date."}],"availability":{"status":"available","display":"5 spots available","goHomeDate":null,"goHomeDisplay":"Mid-to-late January 2027"},"price":{"amount":3500,"min":3500,"max":8000,"currency":"USD","display":"$3,500 at 8 weeks","options":[{"label":"8-week placement","amount":3500},{"label":"10-week placement","amount":5000},{"label":"12-week placement","amount":6500},{"label":"14-week all-inclusive placement","amount":8000}]},"deposit":{"amount":null,"currency":"USD","display":null,"refundable":null},"parents":[{"role":"sire","name":"Gabe","registeredName":null,"akcNumber":null,"birthDate":null,"ofaUrl":null,"ofaSearchUrl":null,"verificationStatus":"unverified","verified":{"hips":null,"elbows":null,"eyes":null,"heart":null,"dna":{},"chic":null,"tests":[]},"claimed":["OFA hips, elbows, eyes and heart, and full genetic screening for all breeding dogs."]},{"role":"dam","name":"Brenlee","registeredName":null,"akcNumber":null,"birthDate":null,"ofaUrl":null,"ofaSearchUrl":null,"verificationStatus":"unverified","verified":{"hips":null,"elbows":null,"eyes":null,"heart":null,"dna":{},"chic":null,"tests":[]},"claimed":["OFA hips, elbows, eyes and heart, and full genetic screening for all breeding dogs."]}],"health":{"summary":"Breeder claims full OFA and genetic testing. Registered names for Gabe and Brenlee were not found, so neither parent was verified.","verification":"unverified","claimed":["Every breeding dog receives OFA evaluations (hips, elbows, eyes and heart) and full-panel genetic screening."],"notes":["The linked OFA result on the site is for Payson, a different stud."]},"reputation":{"notes":["Family run by Sam and Branden Robertson; also works with service, therapy and facility dogs.","Invites visitors to meet puppies and parents.","Matches puppies to families by temperament."],"healthGuarantee":null,"earlyRaising":"Early Neurological Stimulation (ENS), Early Scent Introduction and Puppy Culture principles.","littersPerYear":null,"memberships":[]},"redFlags":["Current parents' registered names and OFA records are not published.","Page still describes the litter as expected during Thanksgiving week 2026.","Brenlee's linked portfolio page returned 404.","Deposit and health guarantee terms not found."],"shipping":{"display":"Local pickup possible: Waddell is in the Phoenix area. The breeder invites visits.","offered":null,"phoenixConfirmed":false,"cost":null},"contact":{"name":"Sam & Branden Robertson","email":null,"phone":"(480) 255-9312","url":"https://www.sunshinemountainretrievers.com/application","notes":"Call or text"},"rank":4,"id":"sunshine-mountain-retrievers","location":"Waddell, AZ","coordinatePrecision":"approximate city/area center; not the breeder's address","distanceMilesFromMesa":37,"distanceNote":"Approximate straight-line distance from Mesa, Arizona","url":"https://www.sunshinemountainretrievers.com/services-5","ofaLinks":[],"photos":[{"path":"photos/sunshine-mountain-retrievers/01-puppy.jpg","subject":"puppy","caption":"Puppy shown on Sunshine Mountain available puppies page; litter not identified","sourcePageUrl":"https://www.sunshinemountainretrievers.com/services-5","imageUrl":"https://static.wixstatic.com/media/11062b_9c9b35a38a52402da7fbb5ef49daaaba~mv2.jpg","width":933,"height":1400},{"path":"photos/sunshine-mountain-retrievers/02-puppy.jpg","subject":"puppy","caption":"Puppy shown on Sunshine Mountain available puppies page; litter not identified","sourcePageUrl":"https://www.sunshinemountainretrievers.com/services-5","imageUrl":"https://static.wixstatic.com/media/11062b_685317ca42f54b7bb2209c9d3d105643~mv2.jpg","width":1400,"height":887},{"path":"photos/sunshine-mountain-retrievers/03-dam.jpg","subject":"dam","caption":"Brenlee - dam","sourcePageUrl":"https://www.sunshinemountainretrievers.com/portfolio","imageUrl":"https://static.wixstatic.com/media/0d8f42_d217b2c2e4174800a1d7cf29f4166cee~mv2.jpg","width":1400,"height":1050},{"path":"photos/sunshine-mountain-retrievers/04-puppy.jpg","subject":"puppy","caption":"Puppy shown on Sunshine Mountain homepage; litter not identified","sourcePageUrl":"https://www.sunshinemountainretrievers.com/","imageUrl":"https://static.wixstatic.com/media/0d8f42_2d4e445852c243acbf7cad7255d47742~mv2.jpg","width":1138,"height":1400},{"path":"photos/sunshine-mountain-retrievers/05-puppy.jpg","subject":"puppy","caption":"Puppy shown on Sunshine Mountain homepage; litter not identified","sourcePageUrl":"https://www.sunshinemountainretrievers.com/","imageUrl":"https://static.wixstatic.com/media/0d8f42_b66d92c2bac944ec87cc5e549bebb039~mv2.jpg","width":1050,"height":1400},{"path":"photos/sunshine-mountain-retrievers/06-puppy.jpg","subject":"puppy","caption":"Puppy shown on Sunshine Mountain homepage; litter not identified","sourcePageUrl":"https://www.sunshinemountainretrievers.com/","imageUrl":"https://static.wixstatic.com/media/0d8f42_c3a15bb052c647b6a86903f0e73a2ec0~mv2.jpg","width":1050,"height":1400}],"photoPaths":["photos/sunshine-mountain-retrievers/01-puppy.jpg","photos/sunshine-mountain-retrievers/02-puppy.jpg","photos/sunshine-mountain-retrievers/03-dam.jpg","photos/sunshine-mountain-retrievers/04-puppy.jpg","photos/sunshine-mountain-retrievers/05-puppy.jpg","photos/sunshine-mountain-retrievers/06-puppy.jpg"],"photoCount":6,"source":"Breeder website","checkedDate":"2026-12-29","litter":{"id":"sun-gabe-brenlee","sire":"Gabe","dam":"Brenlee","birthDate":null,"birthStatus":"Birth not confirmed on page","goHomeDate":null,"eightWeeksDate":null,"availability":"5 spots available","color":"Golden and light golden","puppyCount":null,"maleCount":null,"femaleCount":null,"puppies":[],"notes":"Expected Thanksgiving week 2026; go-home mid-to-late January 2027, depending on birth date."},"coverPhoto":"photos/sunshine-mountain-retrievers/01-puppy.jpg","photoNotes":"Dam photo and general puppy photos; no confirmed sire photo or confirmed photo of this specific litter."},{"slug":"sdg-goldens","breeder":"SDG Goldens","city":"Carthage","state":"MO","lat":37.17645,"lng":-94.31022,"southwest":false,"colorMatch":"English Cream","summary":"English Cream litters ready in early January, with owner-delivered in-cabin flights; parent health records were not verified.","links":{"website":"https://www.sdggoldens.com/","litter":"https://www.sdggoldens.com/available-puppies","reservations":"https://www.sdggoldens.com/reservation-information","parents":"https://www.sdggoldens.com/sires-and-dams","contact":"https://www.sdggoldens.com/contact-us"},"registration":{"akc":"AKC-registered pets unless full registration is agreed","kcFci":"Parents registered with their countries' registries as well as AKC; specific KC/FCI registration not stated","lineage":"Imported dogs from Serbia and Bulgaria"},"litters":[{"id":"sdg-dolly","sire":null,"dam":"Dolly","birthDate":"2026-11-12","birthStatus":"born","goHomeDate":"2027-01-07","eightWeeksDate":"2027-01-07","availability":"Individual availability not listed","color":"English Cream","puppyCount":8,"maleCount":null,"femaleCount":null,"puppies":[{"name":"Topaz","sex":"male","color":"English Cream","availability":"unknown"},{"name":"Amethyst","sex":"female","color":"English Cream","availability":"unknown"}],"notes":null,"name":"Dolly's Precious Gems"},{"id":"sdg-reba","sire":null,"dam":"Reba","birthDate":"2026-11-13","birthStatus":"born","goHomeDate":"2027-01-08","eightWeeksDate":"2027-01-08","availability":"Individual availability not listed","color":"English Cream","puppyCount":8,"maleCount":null,"femaleCount":null,"puppies":[{"name":"Crisp","sex":null,"color":"English Cream","availability":"unknown"}],"notes":null,"name":"Reba's Fall Blessings"},{"id":"sdg-patsy","sire":null,"dam":"Patsy","birthDate":null,"birthStatus":"Due November 19, 2026; birth date not stated","goHomeDate":null,"eightWeeksDate":null,"availability":"Photos are posted; exact birth date and availability not listed","color":"English Cream","puppyCount":null,"maleCount":null,"femaleCount":null,"puppies":[],"notes":null,"name":"Patsy's 100 Acre Wood Litter","dueDate":"2026-11-19"}],"availability":{"status":"unclear","display":"Page mentions an available puppy and future reservations; exact remaining puppies are not listed","goHomeDate":"2027-01-07","goHomeDisplay":"Early January 2027"},"price":{"amount":3500,"min":3500,"max":3500,"currency":"USD","display":"$3,500 at 8 weeks; more with additional training","options":[]},"deposit":{"amount":500,"currency":"USD","display":"$500 non-refundable reservation fee, applied to the purchase price","refundable":false},"parents":[{"role":"sire","name":null,"registeredName":null,"akcNumber":null,"birthDate":null,"ofaUrl":null,"ofaSearchUrl":null,"verificationStatus":"unverified","verified":{"hips":null,"elbows":null,"eyes":null,"heart":null,"dna":{},"chic":null,"tests":[]},"claimed":["OFA hips, elbows, hearts and eyes, and genetic testing through Embark or AKC DNA."]},{"role":"dam","name":"Dolly","registeredName":null,"akcNumber":null,"birthDate":null,"ofaUrl":null,"ofaSearchUrl":null,"verificationStatus":"unverified","verified":{"hips":null,"elbows":null,"eyes":null,"heart":null,"dna":{},"chic":null,"tests":[]},"claimed":["OFA hips, elbows, hearts and eyes, and genetic testing through Embark or AKC DNA."]},{"role":"dam","name":"Reba","registeredName":null,"akcNumber":null,"birthDate":null,"ofaUrl":null,"ofaSearchUrl":null,"verificationStatus":"unverified","verified":{"hips":null,"elbows":null,"eyes":null,"heart":null,"dna":{},"chic":null,"tests":[]},"claimed":["OFA hips, elbows, hearts and eyes, and genetic testing through Embark or AKC DNA."]},{"role":"dam","name":"Patsy","registeredName":null,"akcNumber":null,"birthDate":null,"ofaUrl":null,"ofaSearchUrl":null,"verificationStatus":"unverified","verified":{"hips":null,"elbows":null,"eyes":null,"heart":null,"dna":{},"chic":null,"tests":[]},"claimed":["OFA hips, elbows, hearts and eyes, and genetic testing through Embark or AKC DNA."]}],"health":{"summary":"Breeder claims OFA and genetic testing for all breeding dogs. Sires for these litters are not named, and no parent records were verified.","verification":"unverified","claimed":["OFA hips, elbows, hearts and eyes, and genetic testing through Embark or AKC DNA."],"notes":[]},"reputation":{"notes":["Family home with five children; requires a phone call with owner Sarah Cochran before reserving.","Includes online training courses.","Two-year health guarantee."],"healthGuarantee":"2-year health guarantee","earlyRaising":"Puppy Culture, ENS and ESI.","littersPerYear":null,"memberships":[]},"redFlags":["Sires of the current litters are not identified on the reviewed pages.","Three litters at the same time, at least 16 puppies from the two confirmed births.","$500 deposit is non-refundable.","Availability is unclear."],"shipping":{"display":"Sarah offers paid in-cabin flight delivery to a major airport near the buyer, or paid ground delivery to the home. No cargo shipping and no third-party flight nannies. Phoenix is not named specifically.","offered":true,"phoenixConfirmed":false,"cost":"Additional delivery fees; amount not listed"},"contact":{"name":"Sarah Cochran","email":"sdggoldens@gmail.com","phone":"816-588-1349","url":"https://www.sdggoldens.com/contact-us","notes":null},"rank":5,"id":"sdg-goldens","location":"Carthage, MO","coordinatePrecision":"approximate city/area center; not the breeder's address","distanceMilesFromMesa":1020,"distanceNote":"Approximate straight-line distance from Mesa, Arizona","url":"https://www.sdggoldens.com/available-puppies","ofaLinks":[],"photos":[{"path":"photos/sdg-goldens/01-puppy.jpg","subject":"puppy","caption":"Topaz - male puppy from Dolly's Precious Gems litter, at 2 weeks","sourcePageUrl":"https://www.sdggoldens.com/available-puppies","imageUrl":"https://static.wixstatic.com/media/4fdf63_002335acd31e4e7bb52321fc1c5a0fff~mv2.jpg","width":1400,"height":1399},{"path":"photos/sdg-goldens/02-puppy.jpg","subject":"puppy","caption":"Topaz - male puppy from Dolly's Precious Gems litter, at 0 days","sourcePageUrl":"https://www.sdggoldens.com/available-puppies","imageUrl":"https://static.wixstatic.com/media/4fdf63_e9d5c7ebf6f64316889ade1171bb0c81~mv2.jpg","width":1400,"height":1400},{"path":"photos/sdg-goldens/03-puppy.jpg","subject":"puppy","caption":"Amethyst - female puppy from Dolly's Precious Gems litter, at 0 days","sourcePageUrl":"https://www.sdggoldens.com/available-puppies","imageUrl":"https://static.wixstatic.com/media/4fdf63_6975133c10224bf681787be87e1a27d0~mv2.jpg","width":1400,"height":1397},{"path":"photos/sdg-goldens/04-puppy.jpg","subject":"puppy","caption":"Crisp - puppy from Reba's Fall Blessings litter, at 2 weeks","sourcePageUrl":"https://www.sdggoldens.com/available-puppies","imageUrl":"https://static.wixstatic.com/media/4fdf63_61300f0c21d749f1a212c9cb94ca9d61~mv2.jpg","width":1400,"height":1400},{"path":"photos/sdg-goldens/05-puppy.jpg","subject":"puppy","caption":"Crisp - puppy from Reba's Fall Blessings litter, at 0 days","sourcePageUrl":"https://www.sdggoldens.com/available-puppies","imageUrl":"https://static.wixstatic.com/media/4fdf63_fafdf3c86fd0460c93e742ec086cbf6f~mv2.jpg","width":1391,"height":1400},{"path":"photos/sdg-goldens/06-dam.jpg","subject":"dam","caption":"Reba - dam (two dogs pictured; breeder's image description identifies Reba)","sourcePageUrl":"https://www.sdggoldens.com/sires-and-dams","imageUrl":"https://static.wixstatic.com/media/4fdf63_f5bc5333606d4b11ab74fecdd372d8c8~mv2.jpg","width":1363,"height":1387},{"path":"photos/sdg-goldens/07-dam.jpg","subject":"dam","caption":"Dolly - dam","sourcePageUrl":"https://www.sdggoldens.com/sires-and-dams","imageUrl":"https://static.wixstatic.com/media/4fdf63_9f88c4730d6840df98521ab44493f112~mv2.jpg","width":755,"height":1400},{"path":"photos/sdg-goldens/08-dam.jpg","subject":"dam","caption":"Patsy - dam (position on breeder's page corresponds to Patsy's profile)","sourcePageUrl":"https://www.sdggoldens.com/sires-and-dams","imageUrl":"https://static.wixstatic.com/media/4fdf63_d89331ce31544d219a6a6941e0075273~mv2.jpg","width":1003,"height":1400},{"path":"photos/sdg-goldens/09-adult-dog.jpg","subject":"adult dog","caption":"Willie - SDG stud; the breeder does not identify him as the sire of a specific current litter","sourcePageUrl":"https://www.sdggoldens.com/sires-and-dams","imageUrl":"https://static.wixstatic.com/media/4fdf63_02c1c211f01548b2a8b071c1276d4911~mv2.jpg","width":646,"height":878}],"photoPaths":["photos/sdg-goldens/01-puppy.jpg","photos/sdg-goldens/02-puppy.jpg","photos/sdg-goldens/03-puppy.jpg","photos/sdg-goldens/04-puppy.jpg","photos/sdg-goldens/05-puppy.jpg","photos/sdg-goldens/06-dam.jpg","photos/sdg-goldens/07-dam.jpg","photos/sdg-goldens/08-dam.jpg","photos/sdg-goldens/09-adult-dog.jpg"],"photoCount":9,"source":"Breeder website","checkedDate":"2026-12-29","litter":{"id":"sdg-dolly","sire":null,"dam":"Dolly","birthDate":"2026-11-12","birthStatus":"born","goHomeDate":"2027-01-07","eightWeeksDate":"2027-01-07","availability":"Individual availability not listed","color":"English Cream","puppyCount":8,"maleCount":null,"femaleCount":null,"puppies":[{"name":"Topaz","sex":"male","color":"English Cream","availability":"unknown"},{"name":"Amethyst","sex":"female","color":"English Cream","availability":"unknown"}],"notes":null,"name":"Dolly's Precious Gems"},"coverPhoto":"photos/sdg-goldens/01-puppy.jpg","photoNotes":"Includes puppies and dams; sires of the current litters are not named."},{"slug":"alamo-ranch-goldens","breeder":"Alamo Ranch Goldens","city":"San Antonio","state":"TX","lat":29.42412,"lng":-98.49363,"southwest":true,"colorMatch":"English Cream","summary":"Two male English Cream puppies remain, but the listed pickup date is before eight weeks and OFA shows the sire carries ichthyosis.","links":{"website":"https://www.alamoranchgoldens.com/","litter":"https://www.alamoranchgoldens.com/litter"},"registration":{"akc":"Full AKC registration","kcFci":null,"lineage":"Dam from European lines; sire from American show and field lines"},"litters":[{"id":"al-masha","sire":"Macchiato","dam":"Masha","birthDate":"2026-12-01","birthStatus":"born","goHomeDate":"2027-01-23","eightWeeksDate":"2027-01-26","availability":"2 male puppies available; all females reserved","color":"English Cream","puppyCount":8,"maleCount":4,"femaleCount":4,"puppies":[{"name":"Red Boy","sex":"male","color":"English Cream","availability":"available"},{"name":"Green Boy","sex":"male","color":"English Cream","availability":"available"},{"name":"Navy Boy","sex":"male","color":"English Cream","availability":"reserved"},{"name":"Blue Boy","sex":"male","color":"English Cream","availability":"reserved"},{"name":"Yellow Girl","sex":"female","color":"English Cream","availability":"reserved"},{"name":"Orange Girl","sex":"female","color":"English Cream","availability":"reserved"},{"name":"Pink Girl","sex":"female","color":"English Cream","availability":"reserved"},{"name":"Light Pink Girl","sex":"female","color":"English Cream","availability":"reserved"}],"notes":"January 23, 2027 is 53 days after birth. The puppies turn eight weeks old on January 26, 2027."}],"availability":{"status":"available","display":"Red Boy and Green Boy available","goHomeDate":"2027-01-23","goHomeDisplay":"January 23, 2027 (before 8 weeks)"},"price":{"amount":3500,"min":3500,"max":3500,"currency":"USD","display":"$3,500","options":[]},"deposit":{"amount":500,"currency":"USD","display":"$500 non-refundable deposit, accepted after availability is confirmed and a contract is signed","refundable":false},"parents":[{"role":"sire","name":"Macchiato","registeredName":"ALAMO'S MACCHIATO WITH CREAM","akcNumber":"SS12670603","birthDate":"2019-06-05","ofaUrl":"https://ofa.org/advanced-search/?appnum=2541329","ofaSearchUrl":null,"verificationStatus":"verified_on_ofa","verified":{"hips":null,"elbows":{"test":"ELBOW","testDate":"2024-04-18","result":"NORMAL","ageMonths":58,"ofaNumber":"GR-EL65313M58-C-VPI","status":"verified"},"eyes":{"test":"EYES","testDate":"2024-04-26","result":"NORMAL W/BO\nC1: Corneal Dystrophy - Epithelial/Stromal\nD1b: Uveal Cyst-Single","ageMonths":58,"ofaNumber":"GR-EYE34295/58M-VPI","status":"verified","expires":"2025-04-26","currentAsOfResearch":false},"heart":null,"dna":{"CONGENITAL MYASTHENIC SYNDROME":{"test":"CONGENITAL MYASTHENIC SYNDROME","testDate":"2024-03-05","result":"CLEAR/NORMAL","ageMonths":57,"ofaNumber":"GR-CMS528/57M-PI","status":"verified"},"DEGENERATIVE MYELOPATHY":{"test":"DEGENERATIVE MYELOPATHY","testDate":"2024-03-05","result":"CLEAR/NORMAL","ageMonths":57,"ofaNumber":"GR-DM2814/57M-PI","status":"verified"},"GOLDEN RETRIEVER NEURONAL CEROID LIPOFUSCINOSIS (NCL)":{"test":"GOLDEN RETRIEVER NEURONAL CEROID LIPOFUSCINOSIS (NCL)","testDate":"2024-03-05","result":"CLEAR/NORMAL","ageMonths":57,"ofaNumber":"GR-CL5-4007/57M-PI","status":"verified"},"GR1 PROGRESSIVE RETINAL ATROPHY":{"test":"GR1 PROGRESSIVE RETINAL ATROPHY","testDate":"2024-03-05","result":"CLEAR/NORMAL","ageMonths":57,"ofaNumber":"GR-GR1-3113/57M-PI","status":"verified"},"GR2 PROGRESSIVE RETINAL ATROPHY":{"test":"GR2 PROGRESSIVE RETINAL ATROPHY","testDate":"2024-03-05","result":"CLEAR/NORMAL","ageMonths":57,"ofaNumber":"GR-GR2-2945/57M-PI","status":"verified"},"ICHTHYOSIS":{"test":"ICHTHYOSIS","testDate":"2024-03-05","result":"CARRIER","ageMonths":57,"ofaNumber":"GR-ICH3226/57M-PI-CAR","status":"verified"},"MUSCULAR DYSTROPHY":{"test":"MUSCULAR DYSTROPHY","testDate":"2024-03-05","result":"CLEAR/NORMAL","ageMonths":57,"ofaNumber":"GR-MD1214/57M-PI","status":"verified"},"OSTEOGENESIS IMPERFECTA":{"test":"OSTEOGENESIS IMPERFECTA","testDate":"2024-03-05","result":"CLEAR/NORMAL","ageMonths":57,"ofaNumber":"GR-OI162/57M-PI","status":"verified"},"PROGRESSIVE RETINAL ATROPHY":{"test":"PROGRESSIVE RETINAL ATROPHY","testDate":"2024-03-05","result":"prcd-PRA CLEAR/NORMAL","ageMonths":57,"ofaNumber":"GR-PRA3116/57M-PI","status":"verified"},"RETINAL DYSPLASIA/OPTIC NERVE HYPOPLASIA":{"test":"RETINAL DYSPLASIA/OPTIC NERVE HYPOPLASIA","testDate":"2024-03-05","result":"CLEAR/NORMAL","ageMonths":57,"ofaNumber":"GR-RDO109/57M-PI","status":"verified"}},"chic":null,"tests":[{"test":"CONGENITAL MYASTHENIC SYNDROME","testDate":"2024-03-05","result":"CLEAR/NORMAL","ageMonths":57,"ofaNumber":"GR-CMS528/57M-PI","status":"verified"},{"test":"DEGENERATIVE MYELOPATHY","testDate":"2024-03-05","result":"CLEAR/NORMAL","ageMonths":57,"ofaNumber":"GR-DM2814/57M-PI","status":"verified"},{"test":"GOLDEN RETRIEVER NEURONAL CEROID LIPOFUSCINOSIS (NCL)","testDate":"2024-03-05","result":"CLEAR/NORMAL","ageMonths":57,"ofaNumber":"GR-CL5-4007/57M-PI","status":"verified"},{"test":"GR1 PROGRESSIVE RETINAL ATROPHY","testDate":"2024-03-05","result":"CLEAR/NORMAL","ageMonths":57,"ofaNumber":"GR-GR1-3113/57M-PI","status":"verified"},{"test":"GR2 PROGRESSIVE RETINAL ATROPHY","testDate":"2024-03-05","result":"CLEAR/NORMAL","ageMonths":57,"ofaNumber":"GR-GR2-2945/57M-PI","status":"verified"},{"test":"ICHTHYOSIS","testDate":"2024-03-05","result":"CARRIER","ageMonths":57,"ofaNumber":"GR-ICH3226/57M-PI-CAR","status":"verified"},{"test":"MUSCULAR DYSTROPHY","testDate":"2024-03-05","result":"CLEAR/NORMAL","ageMonths":57,"ofaNumber":"GR-MD1214/57M-PI","status":"verified"},{"test":"OSTEOGENESIS IMPERFECTA","testDate":"2024-03-05","result":"CLEAR/NORMAL","ageMonths":57,"ofaNumber":"GR-OI162/57M-PI","status":"verified"},{"test":"PROGRESSIVE RETINAL ATROPHY","testDate":"2024-03-05","result":"prcd-PRA CLEAR/NORMAL","ageMonths":57,"ofaNumber":"GR-PRA3116/57M-PI","status":"verified"},{"test":"RETINAL DYSPLASIA/OPTIC NERVE HYPOPLASIA","testDate":"2024-03-05","result":"CLEAR/NORMAL","ageMonths":57,"ofaNumber":"GR-RDO109/57M-PI","status":"verified"},{"test":"ELBOW","testDate":"2024-04-18","result":"NORMAL","ageMonths":58,"ofaNumber":"GR-EL65313M58-C-VPI","status":"verified"},{"test":"EYES","testDate":"2024-04-26","result":"NORMAL W/BO\nC1: Corneal Dystrophy - Epithelial/Stromal\nD1b: Uveal Cyst-Single","ageMonths":58,"ofaNumber":"GR-EYE34295/58M-VPI","status":"verified"}]},"claimed":["DNA cleared and hips cleared by PennHIP."]},{"role":"dam","name":"Masha","registeredName":"Alamo K9's Mesmerizing Masha","akcNumber":null,"birthDate":null,"ofaUrl":null,"ofaSearchUrl":null,"verificationStatus":"unverified","verified":{"hips":null,"elbows":null,"eyes":null,"heart":null,"dna":{},"chic":null,"tests":[]},"claimed":["DNA cleared and hips cleared by PennHIP."]}],"health":{"summary":"Partial verification only. No PennHIP reports were reviewed.","verification":"partial","claimed":["Both parents are AKC registered, DNA cleared and have hips cleared by PennHIP."],"notes":["Macchiato is an ichthyosis carrier on OFA. Breeding a carrier to a tested clear dog does not produce affected puppies, but Masha's result is unknown.","No OFA hip or heart record for Macchiato; his April 2024 eye exam noted corneal dystrophy and a single uveal cyst.","No OFA match found for Masha."]},"reputation":{"notes":["Small family program in San Antonio; puppies raised in the home.","Offers phone or FaceTime calls; signs the contract before taking a deposit."],"healthGuarantee":null,"earlyRaising":"Home socialization; specific ENS or Puppy Culture program not stated.","littersPerYear":null,"memberships":[]},"redFlags":["Go-home date is three days before the puppies are eight weeks old.","Breeder describes both parents as 'DNA cleared', while OFA lists the sire as an ichthyosis carrier.","Dam's health testing could not be independently verified.","Non-refundable deposit."],"shipping":{"display":"Pickup is in San Antonio, Texas. No delivery to Phoenix is listed.","offered":false,"phoenixConfirmed":false,"cost":null},"contact":{"name":null,"email":"alamoranchgoldens@gmail.com","phone":null,"url":"https://www.alamoranchgoldens.com/litter","notes":null},"rank":6,"id":"alamo-ranch-goldens","location":"San Antonio, TX","coordinatePrecision":"approximate city/area center; not the breeder's address","distanceMilesFromMesa":833,"distanceNote":"Approximate straight-line distance from Mesa, Arizona","url":"https://www.alamoranchgoldens.com/litter","ofaLinks":[{"dog":"Macchiato","role":"sire","url":"https://ofa.org/advanced-search/?appnum=2541329"}],"photos":[{"path":"photos/alamo-ranch-goldens/01-puppy.jpg","subject":"puppy","caption":"Green Boy - available male puppy","sourcePageUrl":"https://www.alamoranchgoldens.com/","imageUrl":"https://www.alamoranchgoldens.com/images/green-boy-front-dec28.jpeg","width":1050,"height":1400},{"path":"photos/alamo-ranch-goldens/02-puppy.jpg","subject":"puppy","caption":"Red Boy - available male puppy","sourcePageUrl":"https://www.alamoranchgoldens.com/","imageUrl":"https://www.alamoranchgoldens.com/images/red-boy-front-dec28.jpeg","width":1050,"height":1400},{"path":"photos/alamo-ranch-goldens/03-dam-and-puppies.jpg","subject":"dam and puppies","caption":"Masha with her puppies","sourcePageUrl":"https://www.alamoranchgoldens.com/litter","imageUrl":"https://www.alamoranchgoldens.com/media/391ae4a7-3179-4d1f-b24d-dc678cd9bfe1","width":1017,"height":1400},{"path":"photos/alamo-ranch-goldens/04-sire.jpg","subject":"sire","caption":"Macchiato - sire","sourcePageUrl":"https://www.alamoranchgoldens.com/","imageUrl":"https://www.alamoranchgoldens.com/images/c3af9434eb6863c84b1f.webp","width":365,"height":365},{"path":"photos/alamo-ranch-goldens/05-dam.jpg","subject":"dam","caption":"Masha - dam","sourcePageUrl":"https://www.alamoranchgoldens.com/","imageUrl":"https://www.alamoranchgoldens.com/images/dcf373ca9da3adbf7715.webp","width":730,"height":730}],"photoPaths":["photos/alamo-ranch-goldens/01-puppy.jpg","photos/alamo-ranch-goldens/02-puppy.jpg","photos/alamo-ranch-goldens/03-dam-and-puppies.jpg","photos/alamo-ranch-goldens/04-sire.jpg","photos/alamo-ranch-goldens/05-dam.jpg"],"photoCount":5,"source":"Breeder website","checkedDate":"2026-12-29","litter":{"id":"al-masha","sire":"Macchiato","dam":"Masha","birthDate":"2026-12-01","birthStatus":"born","goHomeDate":"2027-01-23","eightWeeksDate":"2027-01-26","availability":"2 male puppies available; all females reserved","color":"English Cream","puppyCount":8,"maleCount":4,"femaleCount":4,"puppies":[{"name":"Red Boy","sex":"male","color":"English Cream","availability":"available"},{"name":"Green Boy","sex":"male","color":"English Cream","availability":"available"},{"name":"Navy Boy","sex":"male","color":"English Cream","availability":"reserved"},{"name":"Blue Boy","sex":"male","color":"English Cream","availability":"reserved"},{"name":"Yellow Girl","sex":"female","color":"English Cream","availability":"reserved"},{"name":"Orange Girl","sex":"female","color":"English Cream","availability":"reserved"},{"name":"Pink Girl","sex":"female","color":"English Cream","availability":"reserved"},{"name":"Light Pink Girl","sex":"female","color":"English Cream","availability":"reserved"}],"notes":"January 23, 2027 is 53 days after birth. The puppies turn eight weeks old on January 26, 2027."},"coverPhoto":"photos/alamo-ranch-goldens/01-puppy.jpg","photoNotes":"Includes puppies, sire and dam."},{"slug":"white-sand-english-goldens","breeder":"White Sand English Golden Retrievers","city":"Headland","state":"AL","lat":31.35128,"lng":-85.34216,"southwest":false,"colorMatch":"English Cream","summary":"Lists an 11-week-old male that may be available now, but gives no birth date or parents for him.","links":{"website":"https://www.whitesandgoldens.com/","litter":"https://www.whitesandgoldens.com/puppies","faq":"https://www.whitesandgoldens.com/faq-s","reserve":"https://www.whitesandgoldens.com/reserve-a-puppy"},"registration":{"akc":"Limited AKC registration","kcFci":"FCI health testing mentioned; puppy KC/FCI registration not stated","lineage":"English champion bloodlines, per breeder"},"litters":[{"id":"ws-finley","sire":null,"dam":null,"birthDate":null,"birthStatus":"unknown","goHomeDate":null,"eightWeeksDate":null,"availability":"Finley is listed as currently available","color":"English Cream","puppyCount":null,"maleCount":null,"femaleCount":null,"puppies":[{"name":"Finley","sex":"male","color":"English Cream","availability":"available"}],"notes":"Listed as 11 weeks old; no birth date or listing update date."}],"availability":{"status":"available_unconfirmed_date","display":"Finley, male, listed as 11 weeks old","goHomeDate":null,"goHomeDisplay":"Listed as currently available"},"price":{"amount":5500,"min":5500,"max":5500,"currency":"USD","display":"$5,500","options":[]},"deposit":{"amount":500,"currency":"USD","display":"$500 non-refundable fee after application approval, applied to the purchase price","refundable":false},"parents":[{"role":"sire","name":null,"registeredName":null,"akcNumber":null,"birthDate":null,"ofaUrl":null,"ofaSearchUrl":null,"verificationStatus":"unverified","verified":{"hips":null,"elbows":null,"eyes":null,"heart":null,"dna":{},"chic":null,"tests":[]},"claimed":["Breeder says its dogs have FCI, BVA and OFA testing; it prefers BVA."]},{"role":"dam","name":null,"registeredName":null,"akcNumber":null,"birthDate":null,"ofaUrl":null,"ofaSearchUrl":null,"verificationStatus":"unverified","verified":{"hips":null,"elbows":null,"eyes":null,"heart":null,"dna":{},"chic":null,"tests":[]},"claimed":["Breeder says its dogs have FCI, BVA and OFA testing; it prefers BVA."]}],"health":{"summary":"Finley's parents are not identified, so his parents' clearances could not be checked.","verification":"unverified","claimed":["Breeder says its dogs have FCI, BVA and OFA testing; it prefers BVA."],"notes":[]},"reputation":{"notes":["Breeder says it has been breeding since 2004 and has traveled to Europe.","Puppies raised in the home; two-year health guarantee and lifetime support.","Also breeds Maine Coon cats."],"healthGuarantee":"Two-year health guarantee","earlyRaising":"ENS and ESI starting at 3 days.","littersPerYear":null,"memberships":[]},"redFlags":["Finley's parents, birth date and listing date are missing.","Highest listed price for a standard puppy among the shortlist.","Non-refundable $500 payment."],"shipping":{"display":"A team member can fly in-cabin with the puppy to the nearest airport. Ground transporters are also available. Phoenix is not named specifically.","offered":true,"phoenixConfirmed":false,"cost":"Round-trip airfare, a puppy ticket and a $695 pet delivery fee for in-cabin delivery"},"contact":{"name":null,"email":"kelly@whitesandgoldens.com","phone":"(334) 790-7994","url":"https://www.whitesandgoldens.com/reserve-a-puppy","notes":"Text preferred"},"rank":7,"id":"white-sand-english-goldens","location":"Headland, AL","coordinatePrecision":"approximate city/area center; not the breeder's address","distanceMilesFromMesa":1548,"distanceNote":"Approximate straight-line distance from Mesa, Arizona","url":"https://www.whitesandgoldens.com/puppies","ofaLinks":[],"photos":[{"path":"photos/white-sand-english-goldens/01-puppy.jpg","subject":"puppy","caption":"White Sand puppies page featured image; not confirmed to be Finley","sourcePageUrl":"https://www.whitesandgoldens.com/puppies","imageUrl":"https://static.wixstatic.com/media/767d4f_b954463f60354a75a0187f945e28b2ae~mv2.jpg","width":960,"height":720},{"path":"photos/white-sand-english-goldens/02-puppy.jpg","subject":"puppy","caption":"Image on White Sand available puppies page; individual dog not identified","sourcePageUrl":"https://www.whitesandgoldens.com/puppies","imageUrl":"https://static.wixstatic.com/media/767d4f_2e64e0803f5e49d3b2d73328acd15045~mv2.png","width":498,"height":542},{"path":"photos/white-sand-english-goldens/03-puppy.jpg","subject":"puppy","caption":"Image on White Sand available puppies page; individual dog not identified","sourcePageUrl":"https://www.whitesandgoldens.com/puppies","imageUrl":"https://static.wixstatic.com/media/767d4f_090226759672419c8f0166ce09eb46f1~mv2.png","width":543,"height":728},{"path":"photos/white-sand-english-goldens/04-puppy.jpg","subject":"puppy","caption":"Image on White Sand available puppies page; individual dog not identified","sourcePageUrl":"https://www.whitesandgoldens.com/puppies","imageUrl":"https://static.wixstatic.com/media/767d4f_4cc478e153e24afc98345b5225b53eb9~mv2.png","width":544,"height":695},{"path":"photos/white-sand-english-goldens/05-puppy.jpg","subject":"puppy","caption":"Image on White Sand available puppies page; individual dog not identified","sourcePageUrl":"https://www.whitesandgoldens.com/puppies","imageUrl":"https://static.wixstatic.com/media/767d4f_90f26f793c514de3b9aa441d6ea4466e~mv2.png","width":542,"height":600},{"path":"photos/white-sand-english-goldens/06-puppy.jpg","subject":"puppy","caption":"Image on White Sand available puppies page; individual dog not identified","sourcePageUrl":"https://www.whitesandgoldens.com/puppies","imageUrl":"https://static.wixstatic.com/media/767d4f_4178bf67c2194ef0a1e41f92108f909f~mv2.png","width":335,"height":395},{"path":"photos/white-sand-english-goldens/07-adult-dog.jpg","subject":"adult dog","caption":"Image on White Sand available puppies page; individual dog not identified","sourcePageUrl":"https://www.whitesandgoldens.com/puppies","imageUrl":"https://static.wixstatic.com/media/767d4f_e03ad5dfb1fc417dbc823cf4ead595f6~mv2.png","width":340,"height":417},{"path":"photos/white-sand-english-goldens/08-adult-dog.jpg","subject":"adult dog","caption":"Adult Golden Retrievers shown on White Sand our dogs page; not confirmed as Finley's parents","sourcePageUrl":"https://www.whitesandgoldens.com/our-dogs","imageUrl":"https://static.wixstatic.com/media/767d4f_cb2879fd517a4a849ae551d9db2ca1c7~mv2.jpg","width":960,"height":943},{"path":"photos/white-sand-english-goldens/09-puppy.jpg","subject":"puppy","caption":"White Sand puppy shown on the breeder's news page; not confirmed to be Finley","sourcePageUrl":"https://www.whitesandgoldens.com/news","imageUrl":"https://static.wixstatic.com/media/767d4f_5def97f749de4a0780c172e5e4ee0f10%7Emv2_d_2048_1365_s_2.jpg","width":1400,"height":933}],"photoPaths":["photos/white-sand-english-goldens/01-puppy.jpg","photos/white-sand-english-goldens/02-puppy.jpg","photos/white-sand-english-goldens/03-puppy.jpg","photos/white-sand-english-goldens/04-puppy.jpg","photos/white-sand-english-goldens/05-puppy.jpg","photos/white-sand-english-goldens/06-puppy.jpg","photos/white-sand-english-goldens/07-adult-dog.jpg","photos/white-sand-english-goldens/08-adult-dog.jpg","photos/white-sand-english-goldens/09-puppy.jpg"],"photoCount":9,"source":"Breeder website","checkedDate":"2026-12-29","litter":{"id":"ws-finley","sire":null,"dam":null,"birthDate":null,"birthStatus":"unknown","goHomeDate":null,"eightWeeksDate":null,"availability":"Finley is listed as currently available","color":"English Cream","puppyCount":null,"maleCount":null,"femaleCount":null,"puppies":[{"name":"Finley","sex":"male","color":"English Cream","availability":"available"}],"notes":"Listed as 11 weeks old; no birth date or listing update date."},"coverPhoto":"photos/white-sand-english-goldens/01-puppy.jpg","photoNotes":"General breeder photos; none confirmed as Finley or his parents."},{"slug":"stonewick-retrievers","breeder":"Stonewick Retrievers","city":"Payette","state":"ID","lat":44.07822,"lng":-116.93377,"southwest":false,"colorMatch":"Light golden (European)","summary":"Light golden European-line puppies with listed go-home dates already past; availability needs confirmation.","links":{"website":"https://www.stonewickretrievers.com/","litter":"https://www.stonewickretrievers.com/nursery","fees":"https://www.stonewickretrievers.com/fees","contract":"https://www.stonewickretrievers.com/purchase-agreementhealth-guarantee"},"registration":{"akc":"Limited AKC registration; full registration with approval","kcFci":null,"lineage":"Denali's parents came from Ukraine, per breeder"},"litters":[{"id":"st-denali","sire":"Atlas","dam":"Denali","birthDate":"2026-09-21","birthStatus":"born","goHomeDate":"2026-11-16","eightWeeksDate":"2026-11-16","availability":"Waitlist open; remaining puppies not stated","color":"Light golden","puppyCount":null,"maleCount":null,"femaleCount":null,"puppies":[],"notes":"Another part of the same page says born September 18, 2026 and going home November 13, 2026."},{"id":"st-lacy","sire":"Atlas","dam":"Lacy","birthDate":null,"birthStatus":"Due November 1, 2026; birth not confirmed on page","goHomeDate":"2026-12-27","eightWeeksDate":null,"availability":"General waitlist open; specific availability not stated","color":"Light golden","puppyCount":null,"maleCount":null,"femaleCount":null,"puppies":[],"notes":null,"dueDate":"2026-11-01"}],"availability":{"status":"uncertain","display":"Waitlists are open; listed go-home dates have passed","goHomeDate":null,"goHomeDisplay":"Listed dates of November 13–16 and December 27, 2026 have passed"},"price":{"amount":3000,"min":3000,"max":3200,"currency":"USD","display":"$3,000–$3,200 plus 6% Idaho state tax","options":[]},"deposit":{"amount":500,"currency":"USD","display":"$500 deposit","refundable":null},"parents":[{"role":"sire","name":"Atlas","registeredName":null,"akcNumber":null,"birthDate":null,"ofaUrl":null,"ofaSearchUrl":null,"verificationStatus":"unverified","verified":{"hips":null,"elbows":null,"eyes":null,"heart":null,"dna":{},"chic":null,"tests":[]},"claimed":["Genetic testing and OFA and/or PennHIP testing."]},{"role":"dam","name":"Denali","registeredName":null,"akcNumber":null,"birthDate":null,"ofaUrl":null,"ofaSearchUrl":null,"verificationStatus":"unverified","verified":{"hips":null,"elbows":null,"eyes":null,"heart":null,"dna":{},"chic":null,"tests":[]},"claimed":["Genetic testing and OFA and/or PennHIP testing."]},{"role":"dam","name":"Lacy","registeredName":null,"akcNumber":null,"birthDate":null,"ofaUrl":null,"ofaSearchUrl":null,"verificationStatus":"unverified","verified":{"hips":null,"elbows":null,"eyes":null,"heart":null,"dna":{},"chic":null,"tests":[]},"claimed":[]}],"health":{"summary":"Breeder claims genetic and orthopedic testing; individual parent records were not verified.","verification":"unverified","claimed":["Genetic testing and OFA and/or PennHIP testing.","General site statement mentions genetic diseases, ophthalmology, cardiology, OFA hips and elbows, and PennHIP."],"notes":[]},"reputation":{"notes":["Puppies raised in the family home.","Publishes links to a deposit agreement and a purchase agreement.","Runs a guardianship and retiree program."],"healthGuarantee":"Health guarantee included; duration not recorded from reviewed pages.","earlyRaising":"ENS, socialization and desensitization.","littersPerYear":null,"memberships":[]},"redFlags":["Conflicting birth and go-home dates for the Denali litter.","Listing may be out of date.","A December 2025 forum comment described it as a backyard breeder trying to do appropriate clearances.","Testing is described as 'OFA and/or PennHIP', which does not specify results."],"shipping":{"display":"Offers delivery through a puppy nanny service; buyers can also pick up in person or fly home with the puppy. Phoenix is not named specifically.","offered":true,"phoenixConfirmed":false,"cost":null},"contact":{"name":null,"email":"stonewickretrievers@gmail.com","phone":"(208) 230-2593","url":"https://www.stonewickretrievers.com/contact-us-1","notes":null},"rank":8,"id":"stonewick-retrievers","location":"Payette, ID","coordinatePrecision":"approximate city/area center; not the breeder's address","distanceMilesFromMesa":786,"distanceNote":"Approximate straight-line distance from Mesa, Arizona","url":"https://www.stonewickretrievers.com/nursery","ofaLinks":[],"photos":[{"path":"photos/stonewick-retrievers/01-adult-dog.jpg","subject":"adult dog","caption":"Stonewick nursery slideshow image; individual litter not identified","sourcePageUrl":"https://www.stonewickretrievers.com/nursery","imageUrl":"https://images.squarespace-cdn.com/content/v1/5e56c8437ee805363eedf448/1788685062432-5EYNFPPKEALN1HGL7NS8/0E8A1896.jpeg?format=1500w","width":933,"height":1400},{"path":"photos/stonewick-retrievers/02-breeder-site.jpg","subject":"breeder site","caption":"Stonewick nursery slideshow image; individual litter not identified","sourcePageUrl":"https://www.stonewickretrievers.com/nursery","imageUrl":"https://images.squarespace-cdn.com/content/v1/5e56c8437ee805363eedf448/1788685072282-PRY3MAAW8346E7IYOCBH/0E8A1899.jpeg?format=1500w","width":1400,"height":933},{"path":"photos/stonewick-retrievers/03-breeder-site.jpg","subject":"breeder site","caption":"Stonewick nursery slideshow image; individual litter not identified","sourcePageUrl":"https://www.stonewickretrievers.com/nursery","imageUrl":"https://images.squarespace-cdn.com/content/v1/5e56c8437ee805363eedf448/1788685078858-Y3ZVWFWCTBNSTKA9FNNR/IMG_3766.jpeg?format=1500w","width":1050,"height":1400},{"path":"photos/stonewick-retrievers/04-breeder-site.jpg","subject":"breeder site","caption":"Stonewick nursery slideshow image; individual litter not identified","sourcePageUrl":"https://www.stonewickretrievers.com/nursery","imageUrl":"https://images.squarespace-cdn.com/content/v1/5e56c8437ee805363eedf448/1788685079200-9B1YLOPK3KFLEYAAJMK0/IMG_0567.jpeg?format=1500w","width":1050,"height":1400},{"path":"photos/stonewick-retrievers/05-breeder-site.jpg","subject":"breeder site","caption":"Stonewick nursery slideshow image; individual litter not identified","sourcePageUrl":"https://www.stonewickretrievers.com/nursery","imageUrl":"https://images.squarespace-cdn.com/content/v1/5e56c8437ee805363eedf448/1788685091696-6TZJQJVIUMWPVXA54LR6/0E8A1597.jpeg?format=1500w","width":933,"height":1400},{"path":"photos/stonewick-retrievers/06-puppy.jpg","subject":"puppy","caption":"Stonewick homepage photo of puppies; individual litter not identified","sourcePageUrl":"https://www.stonewickretrievers.com/","imageUrl":"https://images.squarespace-cdn.com/content/v1/5e56c8437ee805363eedf448/1666780307393-RTIUUG2QELQDD4PSV8E2/IMG_6321.jpeg","width":1050,"height":1400},{"path":"photos/stonewick-retrievers/07-puppy.jpg","subject":"puppy","caption":"Light golden puppy on Stonewick homepage; individual litter not identified","sourcePageUrl":"https://www.stonewickretrievers.com/","imageUrl":"https://images.squarespace-cdn.com/content/v1/5e56c8437ee805363eedf448/1582756616483-0J8YHU3KOSOI0YQ7AQJG/Photo+Dec+20%2C+7+23+57+PM.jpg","width":1400,"height":984}],"photoPaths":["photos/stonewick-retrievers/01-adult-dog.jpg","photos/stonewick-retrievers/02-breeder-site.jpg","photos/stonewick-retrievers/03-breeder-site.jpg","photos/stonewick-retrievers/04-breeder-site.jpg","photos/stonewick-retrievers/05-breeder-site.jpg","photos/stonewick-retrievers/06-puppy.jpg","photos/stonewick-retrievers/07-puppy.jpg"],"photoCount":7,"source":"Breeder website","checkedDate":"2026-12-29","litter":{"id":"st-denali","sire":"Atlas","dam":"Denali","birthDate":"2026-09-21","birthStatus":"born","goHomeDate":"2026-11-16","eightWeeksDate":"2026-11-16","availability":"Waitlist open; remaining puppies not stated","color":"Light golden","puppyCount":null,"maleCount":null,"femaleCount":null,"puppies":[],"notes":"Another part of the same page says born September 18, 2026 and going home November 13, 2026."},"coverPhoto":"photos/stonewick-retrievers/06-puppy.jpg","photoNotes":"General breeder photos; parents of the listed litters are not identified."}],"excluded":[{"category":"avoid","breeder":"Brightness Beauties","location":"Payson, AZ","url":"https://brightnessbeauties.com/","reason":"Explicitly states it does not do OFA or PennHIP structural testing. Reba x Bradley litter was born December 3, 2026, with go-home January 28, 2027.","ofaLinks":[]},{"category":"insufficient_health_records","breeder":"Sierra View English Creams","location":"Tollhouse, CA","url":"https://www.sierraviewenglishcreams.com/","reason":"Kodi, a male born July 23, 2026, is listed as available for $4,200. His sire Rex (born March 2025) and dam Sunshine each show only an eye exam on OFA.","ofaLinks":["https://ofa.org/advanced-search/?appnum=2693173","https://ofa.org/advanced-search/?appnum=2573445"]},{"category":"insufficient_health_records","breeder":"Classic Heritage Golden Retrievers","location":"Newcastle, CA","url":"https://www.classicheritagegoldenretrievers.com/","reason":"Liberty x Zephyr born October 20, 2026 and Eden x Hudson born November 19, 2026; trained puppies from $9,900. Liberty, born December 2024, shows only an OFA eye exam. Negative reviews were found, including a 2025 Yelp review and a 2017 forum discussion.","ofaLinks":["https://ofa.org/advanced-search/?appnum=2689061"]},{"category":"insufficient_health_records","breeder":"Hillsong Goldens","location":"TX","url":"https://hillsonggoldens.com/","reason":"OFA records for Baer and Ava are incomplete: Baer has only preliminary hip and elbow evaluations, Ava has no hip record, and both cardiac exams are by a general practitioner.","ofaLinks":["https://ofa.org/advanced-search/?appnum=2454434","https://ofa.org/advanced-search/?appnum=2459589"]},{"category":"not_matching","breeder":"Chiricahua Retrievers","location":"Willcox, AZ","url":"https://chiricahuaretrievers.com/","reason":"Golden Retriever litter born December 20, listed at $2,300, was not identified as English Cream. Dam Beretta has only hip and elbow results on OFA.","ofaLinks":["https://ofa.org/advanced-search/?appnum=2701438"]},{"category":"caution","breeder":"Indiana Goldens","location":"IN","url":"https://www.indianagoldens.com/","reason":"Multiple simultaneous litters and several other breeds and mixes, including Goldendoodles, Golden Mountains and Corgis; lower priority for the requested small, fully tested breeder.","ofaLinks":[]},{"category":"caution","breeder":"MN English Golden","location":"MN","url":"https://www.mnenglishgolden.com/","reason":"Accepts reservation deposits through Venmo or Zelle; its site describes deposit terms as non-refundable. Not shortlisted.","ofaLinks":[]},{"category":"caution","breeder":"Texas Cream Golden Retrievers","location":"TX","url":"https://www.texascreamgoldenretrievers.com/","reason":"Says it partners with other breeders to supply puppies; the source of a given puppy would need to be established.","ofaLinks":[]},{"category":"unavailable","breeder":"Goldens Retreat","location":null,"url":"https://www.goldensretreat.com/","reason":"All puppies reserved.","ofaLinks":[]},{"category":"unavailable","breeder":"Westwing Retrievers","location":"Peoria, AZ","url":"https://www.westwingretrievers.com/","reason":"Cream litter in April 2027 is reserved and outside the requested window.","ofaLinks":[]},{"category":"unavailable","breeder":"Country Road Golden Retrievers","location":"Phoenix, AZ","url":"https://www.countryroadgoldenretrievers.com/","reason":"Late February to early March 2027 litter; mostly spoken for.","ofaLinks":[]},{"category":"unavailable","breeder":"Wisteria Goldens","location":null,"url":"https://wisteriagoldens.com/","reason":"Current November litter is all spoken for; next listed litter is due February 23, 2027.","ofaLinks":[]},{"category":"unavailable","breeder":"Earth Angel Goldens","location":null,"url":"https://www.earthangelgoldens.com/litters","reason":"October 22 litter, due to go home at the end of December, is all spoken for.","ofaLinks":[]},{"category":"unavailable","breeder":"Southern Utah Goldens","location":"UT","url":"https://southernutahgoldens.com/","reason":"Listings appeared stale.","ofaLinks":[]}],"excludedMarketplaces":{"names":["My Golden Retriever Puppies","Puppies.com","Lancaster Puppies","PuppySpot","Craigslist","KSL"],"reason":"Puppy brokers and marketplaces were excluded unless a listing could be traced to a vetted breeder."},"preDepositChecklist":["Get written confirmation that the specific puppy, sex and litter are still available, along with the birth date and go-home date.","Get both parents' full registered names and AKC numbers, and confirm the pedigree or AKC litter registration matches.","Look up both parents yourself on OFA: final hips and elbows at 24 months or older, a cardiologist heart exam, and an eye exam from the past year. Request PennHIP reports directly if applicable.","Get DNA reports for both parents covering prcd-PRA, GR-PRA1, GR-PRA2, ichthyosis, NCL and DM. If one parent is a carrier, confirm the other is clear.","Visit in person or do a live video call showing the puppies, the dam and where they are raised; ask about the sire.","Ask how many litters the breeder produces per year, how often each dam is bred, and whether the breeder takes dogs back at any age.","Contact recent puppy buyers and the breeder's veterinarian as references, and check independent reviews and any complaints.","Read the full contract before paying: health guarantee duration and remedies, deposit refund conditions, registration type, spay/neuter terms and return policy.","Confirm the total cost and method of getting the puppy to Phoenix, including who handles the puppy during travel.","Use a payment method with buyer protection where possible, and avoid paying by gift card or cryptocurrency.","Do not bring a puppy home before eight weeks old, and arrange an independent veterinary exam soon after arrival."],"counts":{"candidates":8,"photos":58,"photosByBreeder":{"saddle-creek-farms":10,"michael-creek-goldens":7,"heaven-scent-golden-retrievers":5,"sunshine-mountain-retrievers":6,"sdg-goldens":9,"alamo-ranch-goldens":5,"white-sand-english-goldens":9,"stonewick-retrievers":7}}}</script>
+<!--PUPPY-DATA-END-->
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+<script>
+(function(){
+'use strict';
+
+const MESA={lat:33.4152,lng:-111.8315};
+const TZ='America/Phoenix';
+const $=s=>document.querySelector(s);
+const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const arr=v=>v==null?[]:Array.isArray(v)?v:[v];
+const has=v=>v!==null&&v!==undefined&&v!==''&&(!Array.isArray(v)||v.length>0);
+const money=n=>'$'+Number(n).toLocaleString('en-US');
+const safe=u=>{try{const x=new URL(u);return x.protocol==='https:'||x.protocol==='http:'?x.href:'';}catch(e){return '';}};
+const link=(u,t,cls='')=>safe(u)?'<a '+(cls?'class="'+cls+'" ':'')+'href="'+esc(safe(u))+'" target="_blank" rel="noopener noreferrer">'+esc(t)+'</a>':'';
+const list=a=>has(a)?'<ul>'+arr(a).map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul>':'';
+const human=s=>String(s||'').replace(/_/g,' ').replace(/^./,c=>c.toUpperCase());
+function date(s){if(!s)return 'Not listed';const d=new Date(s+'T12:00:00Z');return isNaN(d)?s:d.toLocaleDateString('en-US',{timeZone:'UTC',month:'short',day:'numeric',year:'numeric'});}
+function today(){const p=new Intl.DateTimeFormat('en-CA',{timeZone:TZ,year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date());const g=t=>p.find(x=>x.type===t).value;return g('year')+'-'+g('month')+'-'+g('day');}
+const NOW=today();
+let DATA={},ALL=[],map=null,layer=null;
+const st={avail:'all',min:null,max:null,location:'all',health:false,sort:'rank'};
+
+async function load(){
+ if(location.protocol!=='file:'){
+  try{const r=await fetch('listings.json',{cache:'no-store'});if(r.ok)return await r.json();}catch(e){}
+ }
+ try{return JSON.parse($('#puppy-data').textContent);}catch(e){return null;}
+}
+function health(l){
+ const v=l.health&&l.health.verification;
+ if(v==='verified_all_parents')return {cls:'verified',label:'✓ OFA verified',color:'#286b46'};
+ if(v==='partial')return {cls:'partial',label:'Partially verified on OFA',color:'#b17b16'};
+ return {cls:'claimed',label:'Claimed only · not verified',color:'#b45432'};
+}
+const priceOf=l=>l.price.amount??l.price.min??null;
+const priceText=l=>l.price.display||'Price not listed';
+function windows(l){
+ const w=new Set();const a=l.availability||{};const text=String(a.goHomeDisplay||'');
+ const dates=[a.goHomeDate,...arr(l.litters).map(t=>t.goHomeDate)].filter(Boolean);
+ if(/january/i.test(text)||dates.some(d=>d.startsWith('2027-01')))w.add('jan');
+ if(/february/i.test(text)||dates.some(d=>d.startsWith('2027-02')))w.add('feb');
+ if(/currently available|available now/i.test(text))w.add('now');
+ if(a.status!=='uncertain'&&dates.some(d=>d<=NOW))w.add('now');
+ return w;
+}
+function dateKey(l){
+ const a=l.availability||{};
+ if(a.goHomeDate)return a.goHomeDate;
+ if(/currently available/i.test(a.goHomeDisplay||''))return DATA.criteria.goHomeFrom;
+ if(/mid-to-late january/i.test(a.goHomeDisplay||''))return '2027-01-15';
+ return null;
+}
+function compareNullable(a,b,desc=false){
+ if(a==null&&b==null)return 0;
+ if(a==null)return 1;
+ if(b==null)return -1;
+ const c=a<b?-1:a>b?1:0;
+ return desc?-c:c;
+}
+function filtered(){
+ const f=ALL.filter(l=>{
+  if(st.avail!=='all'&&!windows(l).has(st.avail))return false;
+  if(st.health&&l.health.verification!=='verified_all_parents')return false;
+  const p=priceOf(l);
+  if(st.min!=null&&(p==null||p<st.min))return false;
+  if(st.max!=null&&(p==null||p>st.max))return false;
+  if(st.location==='az'&&l.state!=='AZ')return false;
+  if(st.location==='drive'&&!(l.state==='AZ'||l.southwest))return false;
+  if(st.location==='ship'&&(l.state==='AZ'||l.southwest))return false;
+  if(st.location==='delivery'&&l.shipping.offered!==true)return false;
+  return true;
+ });
+ return f.sort((a,b)=>{
+  let c=0;
+  if(st.sort==='price-asc')c=compareNullable(priceOf(a),priceOf(b));
+  else if(st.sort==='price-desc')c=compareNullable(priceOf(a),priceOf(b),true);
+  else if(st.sort==='date')c=compareNullable(dateKey(a),dateKey(b));
+  else if(st.sort==='date-desc')c=compareNullable(dateKey(a),dateKey(b),true);
+  else if(st.sort==='distance')c=compareNullable(a.distanceMilesFromMesa,b.distanceMilesFromMesa);
+  return c||a.rank-b.rank;
+ });
+}
+const dl=rows=>{const r=rows.filter(x=>has(x[1]));return r.length?'<dl class="dl">'+r.map(([k,v])=>'<dt>'+esc(k)+'</dt><dd>'+esc(v)+'</dd>').join('')+'</dl>':'';};
+function testText(t){
+ if(!t)return 'Not verified';
+ let s=t.result||'Recorded';
+ if(t.testDate)s+=' · '+date(t.testDate);
+ return s;
+}
+
+function parent(p){
+ const v=p.verified||{};
+ const hasTests=arr(v.tests).length||['hips','elbows','eyes','heart'].some(k=>v[k]);
+ const eyes=v.eyes;
+ let h=`<div class="item"><h5>${esc(p.name||('Unnamed '+p.role))} <span class="small">· ${esc(human(p.role))}</span></h5>`;
+ if(p.registeredName)h+=`<p class="small">${esc(p.registeredName)}</p>`;
+ h+=`<p class="small">${p.verificationStatus==='verified_on_ofa'?'Record found on OFA':'Not verified'}${v.chic?' · OFA CHIC '+esc(v.chic):''}</p>`;
+ h+=dl([
+  ['AKC',p.akcNumber],
+  ['Born',p.birthDate?date(p.birthDate):null],
+  ...(hasTests?[['Hips',testText(v.hips)],['Elbows',testText(v.elbows)],['Eyes',testText(v.eyes)],['Heart',testText(v.heart)]]:[])
+ ]);
+ if(eyes&&eyes.expires)h+=`<p class="${eyes.currentAsOfResearch===false?'warn':'small'}">Eye exam ${eyes.currentAsOfResearch===false?'expired':'valid through'} ${esc(date(eyes.expires))} (as of ${esc(date(DATA.updated))}).</p>`;
+ if(hasTests){
+  const tests=arr(v.tests);
+  h+=`<details style="margin-top:8px"><summary>All recorded OFA tests (${tests.length})</summary><div class="detailbody">${tests.map(t=>'<div><strong>'+esc(t.test)+'</strong><div style="white-space:pre-line" class="'+(/CARRIER|DYSTROPHY/i.test(t.result||'')?'warn':'')+'">'+esc(testText(t))+'</div><div class="small">'+(t.ofaNumber?esc(t.ofaNumber):'')+(t.ageMonths!=null?' · age '+esc(t.ageMonths)+' months':'')+'</div></div>').join('')}</div></details>`;
+ }
+ if(has(p.claimed))h+=`<p style="margin-top:8px"><strong>Breeder claims:</strong></p>${list(p.claimed)}`;
+ if(has(p.notes))h+=`<p class="small" style="margin-top:8px">${esc(arr(p.notes).join(' '))}</p>`;
+ if(p.ofaUrl||p.ofaSearchUrl)h+=`<div class="ofa">${link(p.ofaUrl,'View '+(p.name||p.role)+' on OFA ↗')}${link(p.ofaSearchUrl,'Search OFA ↗')}</div>`;
+ return h+'</div>';
+}
+function litter(t){
+ const counts=[];
+ if(t.puppyCount!=null)counts.push(t.puppyCount+' puppies');
+ if(t.maleCount!=null||t.femaleCount!=null)counts.push((t.maleCount??'?')+' male, '+(t.femaleCount??'?')+' female');
+ return `<div class="item"><h5>${esc(t.name||((t.sire||'Sire not listed')+' × '+(t.dam||'Dam not listed')))}</h5>
+ ${dl([
+ ['Parents',t.name?(t.sire||'Sire not listed')+' × '+(t.dam||'Dam not listed'):null],
+ ['Birth',t.birthDate?date(t.birthDate)+(t.birthStatus&&t.birthStatus!=='born'?' · '+t.birthStatus:''):human(t.birthStatus||'Not listed')],
+ ['Due',t.dueDate?date(t.dueDate):null],
+ ['Go home',t.goHomeDate?date(t.goHomeDate):'Not listed'],
+ ['8 weeks',t.eightWeeksDate?date(t.eightWeeksDate):null],
+ ['Puppies',counts.join(' · ')],
+ ['Color',t.color],
+ ['Availability',t.availability]
+ ])}
+ ${has(t.puppies)?'<p class="small" style="margin-top:8px">'+t.puppies.map(p=>esc([p.name,p.sex,p.color,p.availability].filter(Boolean).join(' · '))).join('<br>')+'</p>':''}
+ ${t.notes?'<p class="small" style="margin-top:8px">'+esc(t.notes)+'</p>':''}
+ </div>`;
+}
+const linkNames={website:'Breeder website',litter:'View litter',apply:'Application',process:'Breeder process',contact:'Contact page',about:'About',contract:'Contract',pricing:'Pricing',reservations:'Reservations',parents:'Parent dogs',faq:'FAQ',reserve:'Reserve',fees:'Fees'};
+function card(l){
+ const h=health(l),photos=l._photos,p0=photos[0];
+ const slides=photos.map((p,i)=>`<div class="slide"><img ${i===0?'src':'data-src'}="${esc(p.path)}" alt="${esc(l.breeder+': '+(p.caption||'photo '+(i+1)))}" decoding="async" draggable="false"></div>`).join('');
+ const ofa=arr(l.ofaLinks);
+ const c=l.contact||{};
+ const rep=l.reputation||{};
+ const contact=[
+  c.name?'<div><strong>'+esc(c.name)+'</strong></div>':'',
+  c.phone?'<div><a href="tel:'+esc(c.phone.replace(/[^+\d]/g,''))+'">'+esc(c.phone)+'</a></div>':'',
+  c.email?'<div><a href="mailto:'+esc(c.email)+'">'+esc(c.email)+'</a></div>':'',
+  c.url?'<div>'+link(c.url,'Breeder contact page ↗')+'</div>':'',
+  c.notes?'<div class="small">'+esc(c.notes)+'</div>':''
+ ].join('');
+ const extraLinks=Object.entries(l.links||{}).filter(([k,u])=>k!=='website'&&k!=='litter'&&safe(u));
+ const price=l.price||{};
+ const shortPrice=price.min!=null&&price.max!=null&&price.min!==price.max&&!arr(price.options).length?money(price.min)+'–'+money(price.max):(priceOf(l)!=null?money(priceOf(l)):'Not listed');
+ const litterCount=arr(l.litters).length;
+ return `<article class="card" id="card-${esc(l.id)}">
+ <div class="car" data-id="${esc(l.id)}" tabindex="0" role="region" aria-roledescription="carousel" aria-label="${esc(l.breeder)} photos. Use left and right arrow keys to browse, or Enter to open full screen.">
+  <div class="track">${slides||'<div class="slide ph">No photos</div>'}</div>
+  <span class="rank">#${esc(l.rank)}</span>
+  ${photos.length?'<button class="expand" type="button" aria-label="Open full-screen photos">View photos ⤢</button>':''}
+  ${photos.length>1?'<button class="arrow prev" type="button" aria-label="Previous photo">‹</button><button class="arrow next" type="button" aria-label="Next photo">›</button><div class="dots" aria-hidden="true">'+photos.map((_,i)=>'<b class="'+(i?'':'on')+'"></b>').join('')+'</div><span class="pc">1 / '+photos.length+'</span>':''}
+ </div>
+ <div class="photocredit"><span class="caption">${esc(p0?p0.caption:'')}</span>${p0?link(p0.sourcePageUrl,'Photo source ↗','source'):''}</div>
+ <div class="cbody">
+  <div><h3 class="ttl">${esc(l.breeder)}</h3><div class="loc">${esc(l.location)} · ${esc(l.distanceMilesFromMesa.toLocaleString('en-US'))} mi from Mesa</div></div>
+  <div class="chips"><span class="chip">${esc(l.colorMatch)}</span><span class="chip">${litterCount} ${litterCount===1?'litter':'litters'}</span></div>
+  <div class="health ${h.cls}">${esc(h.label)}</div>
+  <div class="facts">
+   <div class="fact price"><span class="k">Price</span><div class="v">${esc(shortPrice)}</div>${price.display&&price.display!==shortPrice?'<div class="small">'+esc(price.display)+'</div>':''}</div>
+   <div class="fact"><span class="k">Go home</span><div class="v">${esc(l.availability.goHomeDisplay||date(l.availability.goHomeDate))}</div></div>
+   <div class="fact wide"><span class="k">Deposit</span><div class="v" style="font-weight:600">${esc(l.deposit.display||'Not listed')}</div></div>
+  </div>
+  <p class="summary">${esc(l.summary)}</p>
+  <div class="travel"><div><b>Availability:</b> ${esc(l.availability.display)}</div>
+   <div><b>Getting to Phoenix:</b> ${esc(l.shipping.display||'Not listed')}</div>
+   ${l.shipping.cost?'<div><b>Delivery cost:</b> '+esc(l.shipping.cost)+'</div>':''}
+   <div class="small">${esc(l.distanceNote||'Approximate straight-line distance')}.${l.shipping.phoenixConfirmed===false?' Delivery to Phoenix not confirmed.':''}</div>
+  </div>
+  <div class="block"><h4>Parent health</h4><p>${esc(l.health.summary)}</p>
+   <div class="ofa">${ofa.length?ofa.map(o=>link(o.url,'OFA: '+o.dog+' ↗')).join(''):'<span class="small">No OFA records linked for these parents.</span>'}</div>
+  </div>
+  ${has(l.redFlags)?'<div class="flags"><h4>Things to check</h4>'+list(l.redFlags)+'</div>':''}
+  <div class="block"><h4>Breeder reputation &amp; practices</h4>${list(rep.notes)||'<p class="small">Not listed</p>'}</div>
+  <div class="stack">
+   <details><summary>Parent health records</summary><div class="detailbody">
+    ${arr(l.parents).map(parent).join('')}
+    ${has(l.health.claimed)?'<div><h4 class="lbl">Breeder claims</h4>'+list(l.health.claimed)+'</div>':''}
+    ${has(l.health.notes)?'<div><h4 class="lbl">Health notes</h4>'+list(l.health.notes)+'</div>':''}
+   </div></details>
+   <details><summary>Litter details &amp; more</summary><div class="detailbody">
+    ${arr(l.litters).map(litter).join('')}
+    ${has(price.options)?'<div><h4 class="lbl">Price options</h4><ul>'+price.options.map(o=>'<li>'+esc(o.label)+': '+esc(money(o.amount))+'</li>').join('')+'</ul></div>':''}
+    ${price.notes?'<p>'+esc(price.notes)+'</p>':''}
+    <div><h4 class="lbl">Registration &amp; lineage</h4>${dl([['AKC',l.registration.akc],['KC / FCI',l.registration.kcFci],['Lineage',l.registration.lineage]])}</div>
+    ${dl([['Guarantee',rep.healthGuarantee],['Early raising',rep.earlyRaising],['Litters / year',rep.littersPerYear],['Memberships',arr(rep.memberships).join(', ')]])}
+    ${extraLinks.length?'<div><h4 class="lbl">More from the breeder</h4><div class="ofa">'+extraLinks.map(e=>link(e[1],(linkNames[e[0]]||human(e[0]))+' ↗')).join('')+'</div></div>':''}
+    <p class="small">${esc(l.coordinatePrecision)}</p>
+   </div></details>
+   <details><summary>Photo credits (${photos.length})</summary><div class="detailbody">
+    ${l.photoNotes?'<p>'+esc(l.photoNotes)+'</p>':''}
+    <ul>${photos.map((p,i)=>'<li>'+esc(p.caption||('Photo '+(i+1)))+' — '+link(p.sourcePageUrl,'View source ↗')+'</li>').join('')}</ul>
+   </div></details>
+  </div>
+  <div class="block"><h4>Contact</h4><div class="contact">${contact||'Not listed'}</div></div>
+  <div class="cfoot">${link(l.links.website,'Breeder website ↗','btn btn-primary')}${link(l.links.litter||l.url,'View litter ↗','btn btn-ghost')}<button type="button" class="btn btn-ghost" data-map="${esc(l.id)}">Map</button></div>
+ </div>
+ </article>`;
+}
+
+function initCarousel(el){
+ const l=ALL.find(x=>x.id===el.dataset.id),n=l._photos.length;
+ const track=el.querySelector('.track'),dots=[...el.querySelectorAll('.dots b')];
+ let i=0;
+ const loadImg=k=>{if(!n)return;const j=(k+n)%n;const im=track.children[j].querySelector('img');if(im&&!im.getAttribute('src'))im.src=l._photos[j].path;};
+ const go=k=>{
+  if(!n)return;
+  i=(k+n)%n;loadImg(i);loadImg(i+1);loadImg(i-1);
+  track.style.transform='translateX('+(-i*100)+'%)';
+  dots.forEach((d,j)=>d.classList.toggle('on',j===i));
+  const pc=el.querySelector('.pc');if(pc)pc.textContent=(i+1)+' / '+n;
+  const credit=el.nextElementSibling,p=l._photos[i];
+  credit.querySelector('.caption').textContent=p.caption||'';
+  const a=credit.querySelector('a');if(a)a.href=safe(p.sourcePageUrl);
+ };
+ el._go=go;
+ el.addEventListener('pointerenter',()=>{if(n>1)loadImg(1);},{once:true});
+ track.querySelectorAll('img').forEach(im=>im.addEventListener('error',()=>{const d=document.createElement('div');d.className='ph';d.textContent='Photo unavailable';im.replaceWith(d);}));
+ el.querySelector('.prev')?.addEventListener('click',e=>{e.stopPropagation();go(i-1);});
+ el.querySelector('.next')?.addEventListener('click',e=>{e.stopPropagation();go(i+1);});
+ el.querySelector('.expand')?.addEventListener('click',e=>{e.stopPropagation();openLB(l.id,i);});
+ el.addEventListener('keydown',e=>{
+  if(e.key==='ArrowLeft'){go(i-1);e.preventDefault();}
+  else if(e.key==='ArrowRight'){go(i+1);e.preventDefault();}
+  else if(e.key==='Enter'&&e.target===el){e.preventDefault();openLB(l.id,i);}
+ });
+ let x0=null,y0=0,dx=0,dy=0,moved=false,pid=null;
+ el.addEventListener('pointerdown',e=>{
+  if(e.target.closest('button')||!e.isPrimary||e.button>0)return;
+  x0=e.clientX;y0=e.clientY;dx=0;dy=0;moved=false;pid=e.pointerId;
+ });
+ el.addEventListener('pointermove',e=>{
+  if(x0==null||e.pointerId!==pid)return;
+  dx=e.clientX-x0;dy=e.clientY-y0;
+  if(!moved&&Math.abs(dx)>8&&Math.abs(dx)>Math.abs(dy)){
+   moved=true;track.style.transition='none';loadImg(i+1);loadImg(i-1);
+   try{el.setPointerCapture(pid);}catch(_){}
+  }
+  if(moved&&n>1)track.style.transform='translateX(calc('+(-i*100)+'% + '+dx+'px))';
+ });
+ const end=e=>{
+  if(x0==null||e.pointerId!==pid)return;
+  track.style.transition='';
+  const w=el.clientWidth;
+  if(moved&&n>1&&Math.abs(dx)>Math.min(60,w*.18))go(dx<0?i+1:i-1);else go(i);
+  if(!moved&&e.type==='pointerup'&&Math.abs(dy)<10&&n)openLB(l.id,i);
+  x0=null;pid=null;
+ };
+ el.addEventListener('pointerup',end);
+ el.addEventListener('pointercancel',end);
+}
+
+/* ---------- lightbox ---------- */
+const lb={el:$('#lb'),l:null,i:0,returnFocus:null};
+function openLB(id,i){
+ const l=ALL.find(x=>x.id===id);if(!l||!l._photos.length)return;
+ lb.l=l;lb.i=i||0;lb.returnFocus=document.activeElement;
+ $('#lbTitle').textContent=l.breeder;$('#lbPrice').textContent=priceText(l);
+ const imgs=l._photos;
+ $('#lbThumbs').innerHTML=imgs.map((p,k)=>`<button type="button" data-k="${k}" aria-label="Photo ${k+1}: ${esc(p.caption)}"><img src="${esc(p.path)}" alt="" loading="lazy"></button>`).join('');
+ $('#lbThumbs').classList.toggle('hidden',imgs.length<2);
+ $('#lbPrev').classList.toggle('hidden',imgs.length<2);$('#lbNext').classList.toggle('hidden',imgs.length<2);
+ lb.el.showModal();document.body.style.overflow='hidden';lbShow();$('#lbClose').focus();
+}
+function lbShow(){
+ const imgs=lb.l._photos,n=imgs.length;lb.i=(lb.i+n)%n;
+ const p=imgs[lb.i],im=$('#lbImg');
+ im.src=p.path;im.alt=lb.l.breeder+': '+(p.caption||'');
+ $('#lbCtr').textContent=(lb.i+1)+' / '+n;
+ $('#lbCaption').innerHTML=esc(p.caption||'')+link(p.sourcePageUrl,'Photo source ↗');
+ const box=$('#lbThumbs');
+ box.querySelectorAll('button').forEach((b,k)=>{
+  b.classList.toggle('on',k===lb.i);b.setAttribute('aria-current',k===lb.i?'true':'false');
+  if(k===lb.i){const br=b.getBoundingClientRect(),xr=box.getBoundingClientRect();box.scrollLeft+=br.left-xr.left-box.clientWidth/2+br.width/2;}
+ });
+ [lb.i+1,lb.i-1].forEach(k=>{const q=new Image();q.src=imgs[(k+n)%n].path;});
+}
+function stepLB(k){lb.i+=k;lbShow();}
+function closeLB(){if(lb.el.open)lb.el.close();}
+lb.el.addEventListener('close',()=>{
+ document.body.style.overflow='';
+ if(lb.l){const c=document.querySelector('.car[data-id="'+CSS.escape(lb.l.id)+'"]');if(c&&c._go)c._go(lb.i);}
+ lb.l=null;if(lb.returnFocus&&lb.returnFocus.isConnected)lb.returnFocus.focus({preventScroll:true});
+});
+$('#lbClose').onclick=closeLB;
+$('#lbPrev').onclick=()=>stepLB(-1);$('#lbNext').onclick=()=>stepLB(1);
+$('#lbThumbs').addEventListener('click',e=>{const b=e.target.closest('button');if(b){lb.i=+b.dataset.k;lbShow();}});
+lb.el.addEventListener('keydown',e=>{
+ if(!lb.l)return;
+ if(e.key==='ArrowLeft'){e.preventDefault();stepLB(-1);}
+ else if(e.key==='ArrowRight'){e.preventDefault();stepLB(1);}
+ else if(e.key==='Home'){e.preventDefault();lb.i=0;lbShow();}
+ else if(e.key==='End'){e.preventDefault();lb.i=lb.l._photos.length-1;lbShow();}
+});
+(()=>{const s=$('#lbStage');let x0=null,y0=0;
+ s.addEventListener('pointerdown',e=>{if(e.target.closest('button'))return;x0=e.clientX;y0=e.clientY;});
+ s.addEventListener('pointerup',e=>{if(x0==null||!lb.l)return;const dx=e.clientX-x0,dy=e.clientY-y0;x0=null;
+  if(Math.abs(dx)>40&&Math.abs(dx)>Math.abs(dy))stepLB(dx<0?1:-1);
+  else if(Math.abs(dx)<6&&Math.abs(dy)<6&&e.target===s)closeLB();});
+ s.addEventListener('pointercancel',()=>{x0=null;});
+})();
+
+/* ---------- map ---------- */
+const markers=new Map();
+function fitMap(){
+ if(!map)return;
+ map.invalidateSize();
+ const pts=filtered().filter(l=>l.lat!=null&&l.lng!=null).map(l=>[l.lat,l.lng]);
+ pts.push([MESA.lat,MESA.lng]);
+ if(pts.length===1)map.setView([MESA.lat,MESA.lng],6);
+ else map.fitBounds(pts,{padding:[35,35],maxZoom:8,animate:false});
+}
+function renderMap(items){
+ if(typeof L==='undefined'){$('#map').innerHTML='<div class="fallback">The map could not load. Each breeder card lists its location and distance from Mesa.</div>';return;}
+ if(!map){
+  map=L.map('map',{zoomControl:true,attributionControl:true,scrollWheelZoom:false});
+  L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}',{maxZoom:16,attribution:'Tiles © Esri, HERE, Garmin, © OpenStreetMap'}).addTo(map);
+  L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Reference/MapServer/tile/{z}/{y}/{x}',{maxZoom:16}).addTo(map);
+  L.marker([MESA.lat,MESA.lng],{icon:L.divIcon({className:'home-pin',iconSize:[86,42],iconAnchor:[43,-14],html:'<span>★ Mesa, AZ</span>'}),title:'Mesa, AZ',zIndexOffset:1000}).addTo(map).bindPopup('<b>Mesa, AZ</b><br>Starting point for distances').bindTooltip('Mesa, AZ',{direction:'bottom',offset:[0,10]});
+  layer=L.layerGroup().addTo(map);
+  if(window.ResizeObserver)new ResizeObserver(()=>map.invalidateSize()).observe($('#map'));
+ }
+ layer.clearLayers();markers.clear();
+ items.filter(l=>l.lat!=null&&l.lng!=null).forEach(l=>{
+  L.polyline([[MESA.lat,MESA.lng],[l.lat,l.lng]],{color:'#a87938',weight:1.5,opacity:.55,dashArray:'5 6',interactive:false}).addTo(layer);
+ });
+ items.filter(l=>l.lat!=null&&l.lng!=null).forEach(l=>{
+  const h=health(l);
+  const m=L.marker([l.lat,l.lng],{icon:L.divIcon({className:'pin',html:String(l.rank),iconSize:[30,30],iconAnchor:[15,15]}),title:l.rank+'. '+l.breeder,alt:l.breeder});
+  m.bindPopup(`<b>#${esc(l.rank)} ${esc(l.breeder)}</b><br>${esc(l.location)}<br>${esc(l.distanceMilesFromMesa.toLocaleString('en-US'))} mi from Mesa (straight line)<br>${esc(priceText(l))}<br>${esc(h.label)}<br><a href="#card-${esc(l.id)}" data-goto="${esc(l.id)}">View breeder</a>`);
+  layer.addLayer(m);markers.set(l.id,m);
+  const icon=m.getElement();if(icon)icon.style.background=h.color;
+ });
+ fitMap();
+}
+const wide=window.matchMedia('(min-width:1200px)');
+function placeMap(){
+ const panel=$('#mapPanel');
+ if(wide.matches){$('#hero').appendChild(panel);$('#hero').classList.remove('solo');$('#lower').classList.add('nomap');}
+ else{$('#lower').prepend(panel);$('#hero').classList.add('solo');$('#lower').classList.remove('nomap');}
+ if(map)requestAnimationFrame(fitMap);
+}
+function focusCard(id){
+ const c=document.getElementById('card-'+id);if(!c)return;
+ c.scrollIntoView({behavior:window.matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'start'});
+ c.classList.remove('flash');void c.offsetWidth;c.classList.add('flash');
+}
+document.addEventListener('click',e=>{
+ const g=e.target.closest('[data-goto]');
+ if(g){e.preventDefault();if(map)map.closePopup();focusCard(g.dataset.goto);}
+ const mb=e.target.closest('[data-map]');
+ if(mb){
+  $('#map').scrollIntoView({behavior:'smooth',block:'center'});
+  setTimeout(()=>{const m=markers.get(mb.dataset.map);if(m){map.invalidateSize();m.openPopup();}},350);
+ }
+});
+$('#mapReset').addEventListener('click',fitMap);
+document.querySelector('nav a[href="#excluded"]').addEventListener('click',()=>{$('#excluded').open=true;});
+
+/* ---------- filters ---------- */
+function readFilters(){
+ const num=id=>{const v=$(id).value;return v===''?null:Number(v);};
+ st.min=num('#fMin');st.max=num('#fMax');
+ st.location=$('#fLocation').value;st.health=$('#fHealth').checked;st.sort=$('#sort').value;
+}
+function update(){
+ readFilters();const items=filtered();
+ $('#grid').innerHTML=items.length?items.map(card).join(''):'<div class="empty">No breeders match these filters.<br><br><button type="button" class="btn btn-ghost" id="emptyReset">Reset filters</button></div>';
+ $('#count').textContent='Showing '+items.length+' of '+ALL.length+' breeders';
+ $('#grid').querySelectorAll('.car').forEach(initCarousel);
+ $('#emptyReset')?.addEventListener('click',reset);
+ const active=(st.avail!=='all'?1:0)+(st.min!=null||st.max!=null?1:0)+(st.location!=='all'?1:0)+(st.health?1:0);
+ $('#fToggle').textContent='Filter breeders'+(active?' ('+active+' active)':'');
+ const note=$('#availNote');
+ note.hidden=true;
+ if(st.avail==='now'){
+  const uncertain=ALL.filter(l=>l.availability.status==='uncertain').map(l=>l.breeder);
+  if(uncertain.length){
+   note.textContent='Available now includes breeders listing a current puppy or a go-home date that has arrived, as of '+date(NOW)+' (Arizona time). Uncertain listings are left out: '+uncertain.join(', ')+'.';
+   note.hidden=false;
+  }
+ }
+ renderMap(items);
+}
+function reset(){
+ st.avail='all';
+ ['#fMin','#fMax','#fPrice'].forEach(id=>$(id).value='');
+ $('#fLocation').value='all';$('#fHealth').checked=false;
+ document.querySelectorAll('#fAvail button').forEach(b=>{b.classList.toggle('on',b.dataset.v==='all');b.setAttribute('aria-pressed',String(b.dataset.v==='all'));});
+ update();
+}
+$('#fAvail').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;st.avail=b.dataset.v;document.querySelectorAll('#fAvail button').forEach(x=>{x.classList.toggle('on',x===b);x.setAttribute('aria-pressed',String(x===b));});update();});
+['#fMin','#fMax'].forEach(id=>$(id).addEventListener('input',()=>{$('#fPrice').value='';update();}));
+$('#fPrice').addEventListener('change',()=>{const v=$('#fPrice').value;$('#fMin').value='';$('#fMax').value=v;update();});
+['#fLocation','#fHealth','#sort'].forEach(id=>$(id).addEventListener('change',update));
+$('#fReset').addEventListener('click',reset);
+$('#fToggle').addEventListener('click',()=>{const open=$('#filters').classList.toggle('open');$('#fToggle').setAttribute('aria-expanded',String(open));});
+
+function renderStatic(){
+ const prices=ALL.map(priceOf).filter(p=>p!=null);
+ const verified=ALL.filter(l=>l.health.verification==='verified_all_parents').length;
+ const photoCount=ALL.reduce((n,l)=>n+l._photos.length,0);
+ const unknown=ALL.length-prices.length;
+ const stats=[
+  ['Breeders',ALL.length,photoCount+' puppy and parent photos'],
+  ['OFA verified',verified,'All listed parents verified'],
+  ['Listed prices',prices.length?money(Math.min(...prices))+'–'+money(Math.max(...prices)):'—',unknown?unknown+' breeder'+(unknown===1?' has':'s have')+' no listed price':'Before tax and delivery'],
+  ['Research checked',new Date(DATA.updated+'T12:00:00Z').toLocaleDateString('en-US',{timeZone:'UTC',month:'short',day:'numeric'}),date(DATA.updated).slice(-4)+' · Confirm with breeders']
+ ];
+ $('#stats').innerHTML=stats.map(s=>`<div class="stat"><div class="k">${esc(s[0])}</div><div class="v">${esc(s[1])}</div><div class="s">${esc(s[2])}</div></div>`).join('');
+ [...new Set(prices)].sort((a,b)=>a-b).forEach(p=>{const o=document.createElement('option');o.value=String(p);o.textContent='Up to '+money(p);$('#fPrice').appendChild(o);});
+
+ let checked={};
+ try{checked=JSON.parse(localStorage.getItem('golden-puppy-checklist')||'{}')||{};}catch(e){}
+ $('#checkList').innerHTML=arr(DATA.preDepositChecklist).map((t,i)=>`<li><label><input type="checkbox" data-check="${i}" ${checked[i]?'checked':''}><span>${esc(t)}</span></label></li>`).join('');
+ const countChecks=()=>{$('#checkCount').textContent=$('#checkList').querySelectorAll('input:checked').length+' of '+arr(DATA.preDepositChecklist).length+' checked';};
+ countChecks();
+ $('#checkList').addEventListener('change',()=>{
+  const c={};$('#checkList').querySelectorAll('input').forEach(i=>c[i.dataset.check]=i.checked);
+  try{localStorage.setItem('golden-puppy-checklist',JSON.stringify(c));}catch(e){}
+  countChecks();
+ });
+ const ex=arr(DATA.excluded),mk=DATA.excludedMarketplaces||{};
+ $('#excludedTitle').textContent='Excluded and unavailable breeders ('+ex.length+') and marketplaces';
+ $('#excludedBody').innerHTML=`<div class="exgrid">${ex.map(e=>'<div class="item"><h5>'+(e.url?link(e.url,e.breeder+' ↗'):esc(e.breeder))+'</h5><div class="chips" style="margin:7px 0"><span class="chip">'+esc(human(e.category))+'</span>'+(e.location?'<span class="chip">'+esc(e.location)+'</span>':'')+'</div><p class="reason" style="margin:0">'+esc(e.reason)+'</p>'+(has(e.ofaLinks)?'<div class="ofa">'+e.ofaLinks.map((u,i)=>link(typeof u==='string'?u:u.url,'OFA record '+(i+1)+' ↗')).join('')+'</div>':'')+'</div>').join('')}</div>
+ <div class="market"><h3>Excluded marketplaces</h3><p>${esc(mk.reason||'')}</p><div class="chips">${arr(mk.names).map(n=>'<span class="chip">'+esc(n)+'</span>').join('')}</div></div>`;
+ $('#photoNote').textContent=(DATA.photoCopyrightNote||'')+' Each photo links to its source page.';
+ $('#rankNote').textContent=DATA.rankingBasis?'Ranking basis: '+DATA.rankingBasis:'';
+}
+placeMap();
+wide.addEventListener('change',placeMap);
+load().then(d=>{
+ if(!d){$('#grid').innerHTML='<div class="empty">The puppy data could not be loaded.</div>';return;}
+ DATA=d;ALL=(d.listings||[]).slice().sort((a,b)=>a.rank-b.rank);
+ ALL.forEach(l=>{
+  const ps=arr(l.photos).slice();
+  const ci=ps.findIndex(p=>p.path===l.coverPhoto);
+  if(ci>0)ps.unshift(ps.splice(ci,1)[0]);
+  l._photos=ps;
+ });
+ renderStatic();update();document.body.dataset.ready='1';
+}).catch(e=>{console.error(e);$('#grid').innerHTML='<div class="empty">The puppy data could not be displayed.</div>';});
+
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,3567 @@
+{
+  "updated": "2026-12-29",
+  "title": "English Cream Golden Retriever puppies",
+  "criteria": {
+    "buyerLocation": "Mesa, AZ",
+    "goHomeFrom": "2026-12-29",
+    "goHomeThrough": "2027-02-23",
+    "priorities": [
+      "Health-cleared parents",
+      "Arizona and the Southwest",
+      "Earlier availability"
+    ],
+    "note": "Availability is based on breeder websites checked December 29, 2026 and was not confirmed by contacting breeders. Null means unknown or not published."
+  },
+  "rankingBasis": "Verified parental health, match to English Cream coloring, proximity to Arizona, earlier availability, and signs of a responsible breeding program.",
+  "photoCopyrightNote": "Photos were downloaded from the breeders' websites for this research; copyright remains with the original owners.",
+  "listings": [
+    {
+      "slug": "saddle-creek-farms",
+      "breeder": "Saddle Creek Farms",
+      "city": null,
+      "state": "CA",
+      "location": "Ventura County, CA",
+      "lat": 34.27834,
+      "lng": -119.29317,
+      "southwest": true,
+      "colorMatch": "English Cream",
+      "summary": "Closest Southwest breeder with OFA-verified hips, elbows, heart and eyes for all four parents; ready late January.",
+      "links": {
+        "website": "https://saddlecreekfarms.net/",
+        "litter": "https://saddlecreekfarms.net/available-puppies-2026-2/",
+        "apply": "https://saddlecreekfarms.net/apply-for-a-puppy-2026/",
+        "process": "https://saddlecreekfarms.net/our-process-2026/",
+        "contact": "https://saddlecreekfarms.net/contact-2026/",
+        "gene": "https://saddlecreekfarms.net/gene-2026/",
+        "judy": "https://saddlecreekfarms.net/judy-2026/",
+        "jolene": "https://saddlecreekfarms.net/jolene-2026-new/",
+        "willie": "https://saddlecreekfarms.net/willie-2026/"
+      },
+      "registration": {
+        "akc": "Parents have AKC numbers on OFA; puppy registration type not stated on reviewed pages",
+        "kcFci": null,
+        "lineage": "Breeder says it brought in Goldens from the UK, Canada, Romania and beyond"
+      },
+      "litters": [
+        {
+          "id": "sc-judy",
+          "sire": "Gene",
+          "dam": "Judy",
+          "birthDate": "2026-12-01",
+          "birthStatus": "born",
+          "goHomeDate": "2027-01-26",
+          "eightWeeksDate": "2027-01-26",
+          "availability": "Accepting reservations for select males and females",
+          "color": "English Cream",
+          "puppyCount": 8,
+          "maleCount": 6,
+          "femaleCount": 2,
+          "puppies": [],
+          "notes": "Breeder gives late January to early February 2027; exact go-home date is calculated as eight weeks."
+        },
+        {
+          "id": "sc-jolene",
+          "sire": "Gene",
+          "dam": "Jolene",
+          "birthDate": "2026-12-03",
+          "birthStatus": "born",
+          "goHomeDate": "2027-01-28",
+          "eightWeeksDate": "2027-01-28",
+          "availability": "Accepting reservations for select males and females",
+          "color": "English Cream to light golden (expected)",
+          "puppyCount": 10,
+          "maleCount": 5,
+          "femaleCount": 5,
+          "puppies": [],
+          "notes": "Exact go-home date is calculated as eight weeks."
+        },
+        {
+          "id": "sc-willie",
+          "sire": "Gene",
+          "dam": "Willie",
+          "birthDate": "2026-12-07",
+          "birthStatus": "born",
+          "goHomeDate": "2027-02-01",
+          "eightWeeksDate": "2027-02-01",
+          "availability": "Accepting reservations for select males and females",
+          "color": "Not specified",
+          "puppyCount": 7,
+          "maleCount": 4,
+          "femaleCount": 3,
+          "puppies": [],
+          "notes": "Exact go-home date is calculated as eight weeks."
+        }
+      ],
+      "availability": {
+        "status": "accepting reservations",
+        "display": "Three born litters; accepting reservations for select male and female puppies",
+        "goHomeDate": "2027-01-26",
+        "goHomeDisplay": "Late January to early February 2027"
+      },
+      "price": {
+        "amount": 4000,
+        "min": 4000,
+        "max": 4000,
+        "currency": "USD",
+        "display": "$4,000",
+        "options": []
+      },
+      "deposit": {
+        "amount": 500,
+        "currency": "USD",
+        "display": "$500, applied to the purchase price; sets selection order",
+        "refundable": null
+      },
+      "parents": [
+        {
+          "role": "sire",
+          "name": "Gene",
+          "registeredName": "HILLSONG GOLDENS LEVI OF SADDLE CREEK FARMS",
+          "akcNumber": "SS50447305",
+          "birthDate": "2024-10-28",
+          "ofaUrl": "https://ofa.org/advanced-search/?appnum=2693921",
+          "ofaSearchUrl": null,
+          "verificationStatus": "verified_on_ofa",
+          "verified": {
+            "hips": {
+              "test": "HIPS",
+              "testDate": "2026-10-28",
+              "result": "EXCELLENT",
+              "ageMonths": 24,
+              "ofaNumber": "GR-154431E24M-P-VPI",
+              "status": "verified"
+            },
+            "elbows": {
+              "test": "ELBOW",
+              "testDate": "2026-10-28",
+              "result": "NORMAL",
+              "ageMonths": 24,
+              "ofaNumber": "GR-EL74504M24-P-VPI",
+              "status": "verified"
+            },
+            "eyes": {
+              "test": "EYES",
+              "testDate": "2026-03-30",
+              "result": "NORMAL",
+              "ageMonths": 17,
+              "ofaNumber": "GR-EYE40265/17M-VPI",
+              "status": "verified",
+              "expires": "2027-03-30",
+              "currentAsOfResearch": true
+            },
+            "heart": {
+              "test": "BASIC CARDIAC",
+              "testDate": "2026-02-20",
+              "result": "NORMAL-CARDIOLOGIST",
+              "ageMonths": 15,
+              "ofaNumber": "GR-BCA13942/15M/C-VPI",
+              "status": "verified"
+            },
+            "dna": {},
+            "chic": "225628",
+            "tests": [
+              {
+                "test": "BASIC CARDIAC",
+                "testDate": "2026-02-20",
+                "result": "NORMAL-CARDIOLOGIST",
+                "ageMonths": 15,
+                "ofaNumber": "GR-BCA13942/15M/C-VPI",
+                "status": "verified"
+              },
+              {
+                "test": "EYES",
+                "testDate": "2026-03-30",
+                "result": "NORMAL",
+                "ageMonths": 17,
+                "ofaNumber": "GR-EYE40265/17M-VPI",
+                "status": "verified"
+              },
+              {
+                "test": "ELBOW",
+                "testDate": "2026-10-28",
+                "result": "NORMAL",
+                "ageMonths": 24,
+                "ofaNumber": "GR-EL74504M24-P-VPI",
+                "status": "verified"
+              },
+              {
+                "test": "HIPS",
+                "testDate": "2026-10-28",
+                "result": "EXCELLENT",
+                "ageMonths": 24,
+                "ofaNumber": "GR-154431E24M-P-VPI",
+                "status": "verified"
+              }
+            ]
+          },
+          "claimed": []
+        },
+        {
+          "role": "dam",
+          "name": "Judy",
+          "registeredName": "SADDLECREEK FARM'S JUDY",
+          "akcNumber": "SS48973901",
+          "birthDate": "2024-08-26",
+          "ofaUrl": "https://ofa.org/advanced-search/?appnum=2693915",
+          "ofaSearchUrl": null,
+          "verificationStatus": "verified_on_ofa",
+          "verified": {
+            "hips": {
+              "test": "HIPS",
+              "testDate": "2026-09-03",
+              "result": "GOOD",
+              "ageMonths": 24,
+              "ofaNumber": "GR-153910G24F-P-VPI",
+              "status": "verified"
+            },
+            "elbows": {
+              "test": "ELBOW",
+              "testDate": "2026-09-03",
+              "result": "NORMAL",
+              "ageMonths": 24,
+              "ofaNumber": "GR-EL73954F24-P-VPI",
+              "status": "verified"
+            },
+            "eyes": {
+              "test": "EYES",
+              "testDate": "2026-03-30",
+              "result": "NORMAL",
+              "ageMonths": 19,
+              "ofaNumber": "GR-EYE40263/19F-VPI",
+              "status": "verified",
+              "expires": "2027-03-30",
+              "currentAsOfResearch": true
+            },
+            "heart": {
+              "test": "BASIC CARDIAC",
+              "testDate": "2026-02-20",
+              "result": "NORMAL-CARDIOLOGIST",
+              "ageMonths": 17,
+              "ofaNumber": "GR-BCA13938/17F/C-VPI",
+              "status": "verified"
+            },
+            "dna": {},
+            "chic": "223706",
+            "tests": [
+              {
+                "test": "BASIC CARDIAC",
+                "testDate": "2026-02-20",
+                "result": "NORMAL-CARDIOLOGIST",
+                "ageMonths": 17,
+                "ofaNumber": "GR-BCA13938/17F/C-VPI",
+                "status": "verified"
+              },
+              {
+                "test": "EYES",
+                "testDate": "2026-03-30",
+                "result": "NORMAL",
+                "ageMonths": 19,
+                "ofaNumber": "GR-EYE40263/19F-VPI",
+                "status": "verified"
+              },
+              {
+                "test": "ELBOW",
+                "testDate": "2026-09-03",
+                "result": "NORMAL",
+                "ageMonths": 24,
+                "ofaNumber": "GR-EL73954F24-P-VPI",
+                "status": "verified"
+              },
+              {
+                "test": "HIPS",
+                "testDate": "2026-09-03",
+                "result": "GOOD",
+                "ageMonths": 24,
+                "ofaNumber": "GR-153910G24F-P-VPI",
+                "status": "verified"
+              }
+            ]
+          },
+          "claimed": [],
+          "notes": "Breeder's profile image lists AKC SS35228904; OFA lists SS48973901. Name, birth date, test numbers and CHIC number match."
+        },
+        {
+          "role": "dam",
+          "name": "Jolene",
+          "registeredName": "SADDLECREEK FARM'S JOLENE",
+          "akcNumber": "SS31758401",
+          "birthDate": "2021-12-30",
+          "ofaUrl": "https://ofa.org/advanced-search/?appnum=2435041",
+          "ofaSearchUrl": null,
+          "verificationStatus": "verified_on_ofa",
+          "verified": {
+            "hips": {
+              "test": "HIPS",
+              "testDate": "2024-02-01",
+              "result": "EXCELLENT",
+              "ageMonths": 25,
+              "ofaNumber": "GR-144900E25F-P-VPI",
+              "status": "verified"
+            },
+            "elbows": {
+              "test": "ELBOW",
+              "testDate": "2024-02-01",
+              "result": "NORMAL",
+              "ageMonths": 25,
+              "ofaNumber": "GR-EL64642F25-P-VPI",
+              "status": "verified"
+            },
+            "eyes": {
+              "test": "EYES",
+              "testDate": "2026-07-01",
+              "result": "NORMAL",
+              "ageMonths": 54,
+              "ofaNumber": "GR-EYE33828/54F-VPI",
+              "status": "verified",
+              "expires": "2027-07-01",
+              "currentAsOfResearch": true
+            },
+            "heart": {
+              "test": "BASIC CARDIAC",
+              "testDate": "2023-02-17",
+              "result": "NORMAL-CARDIOLOGIST",
+              "ageMonths": 13,
+              "ofaNumber": "GR-BCA6559/13F/C-VPI",
+              "status": "verified"
+            },
+            "dna": {},
+            "chic": "193537",
+            "tests": [
+              {
+                "test": "BASIC CARDIAC",
+                "testDate": "2023-02-17",
+                "result": "NORMAL-CARDIOLOGIST",
+                "ageMonths": 13,
+                "ofaNumber": "GR-BCA6559/13F/C-VPI",
+                "status": "verified"
+              },
+              {
+                "test": "ELBOW",
+                "testDate": "2024-02-01",
+                "result": "NORMAL",
+                "ageMonths": 25,
+                "ofaNumber": "GR-EL64642F25-P-VPI",
+                "status": "verified"
+              },
+              {
+                "test": "HIPS",
+                "testDate": "2024-02-01",
+                "result": "EXCELLENT",
+                "ageMonths": 25,
+                "ofaNumber": "GR-144900E25F-P-VPI",
+                "status": "verified"
+              },
+              {
+                "test": "EYES",
+                "testDate": "2024-03-12",
+                "result": "NORMAL",
+                "ageMonths": 26,
+                "ofaNumber": "GR-EYE33828/26F-VPI",
+                "status": "verified"
+              },
+              {
+                "test": "EYES",
+                "testDate": "2026-07-01",
+                "result": "NORMAL",
+                "ageMonths": 54,
+                "ofaNumber": "GR-EYE33828/54F-VPI",
+                "status": "verified"
+              }
+            ]
+          },
+          "claimed": []
+        },
+        {
+          "role": "dam",
+          "name": "Willie",
+          "registeredName": "SADDLECREEK FARM'S WIHELMYNA",
+          "akcNumber": "SS49196204",
+          "birthDate": "2024-09-12",
+          "ofaUrl": "https://ofa.org/advanced-search/?appnum=2693945",
+          "ofaSearchUrl": null,
+          "verificationStatus": "verified_on_ofa",
+          "verified": {
+            "hips": {
+              "test": "HIPS",
+              "testDate": "2026-09-14",
+              "result": "EXCELLENT",
+              "ageMonths": 24,
+              "ofaNumber": "GR-153995E24F-P-VPI",
+              "status": "verified"
+            },
+            "elbows": {
+              "test": "ELBOW",
+              "testDate": "2026-09-14",
+              "result": "NORMAL",
+              "ageMonths": 24,
+              "ofaNumber": "GR-EL74051F24-P-VPI",
+              "status": "verified"
+            },
+            "eyes": {
+              "test": "EYES",
+              "testDate": "2026-05-04",
+              "result": "NORMAL",
+              "ageMonths": 19,
+              "ofaNumber": "GR-EYE41181/19F-VPI",
+              "status": "verified",
+              "expires": "2027-05-04",
+              "currentAsOfResearch": true
+            },
+            "heart": {
+              "test": "BASIC CARDIAC",
+              "testDate": "2026-02-27",
+              "result": "NORMAL-CARDIOLOGIST",
+              "ageMonths": 17,
+              "ofaNumber": "GR-BCA13943/17F/C-VPI",
+              "status": "verified"
+            },
+            "dna": {},
+            "chic": "224015",
+            "tests": [
+              {
+                "test": "BASIC CARDIAC",
+                "testDate": "2026-02-27",
+                "result": "NORMAL-CARDIOLOGIST",
+                "ageMonths": 17,
+                "ofaNumber": "GR-BCA13943/17F/C-VPI",
+                "status": "verified"
+              },
+              {
+                "test": "EYES",
+                "testDate": "2026-05-04",
+                "result": "NORMAL",
+                "ageMonths": 19,
+                "ofaNumber": "GR-EYE41181/19F-VPI",
+                "status": "verified"
+              },
+              {
+                "test": "ELBOW",
+                "testDate": "2026-09-14",
+                "result": "NORMAL",
+                "ageMonths": 24,
+                "ofaNumber": "GR-EL74051F24-P-VPI",
+                "status": "verified"
+              },
+              {
+                "test": "HIPS",
+                "testDate": "2026-09-14",
+                "result": "EXCELLENT",
+                "ageMonths": 24,
+                "ofaNumber": "GR-153995E24F-P-VPI",
+                "status": "verified"
+              }
+            ]
+          },
+          "claimed": []
+        }
+      ],
+      "health": {
+        "summary": "All four parents are OFA CHIC dogs with final passing hip and elbow results and cardiologist heart exams.",
+        "verification": "verified_all_parents",
+        "claimed": [
+          "Breeder publishes health clearance profiles for each parent.",
+          "Breeder says every puppy receives an individual examination by a board-certified veterinary cardiologist."
+        ],
+        "notes": [
+          "No DNA test results are listed on OFA for these four dogs; request the genetic panel.",
+          "Gene's final hip and elbow evaluations were done October 28, 2026, after the estimated conception dates of these litters."
+        ]
+      },
+      "reputation": {
+        "notes": [
+          "Describes itself as a three-generation family farm; founder Diane and daughter Jennifer.",
+          "Invites ranch visits by appointment.",
+          "Offers lifetime support; deposit is applied to the price.",
+          "No independent complaints found in web searches; independent reviews were limited."
+        ],
+        "healthGuarantee": null,
+        "earlyRaising": null,
+        "littersPerYear": null,
+        "memberships": []
+      },
+      "redFlags": [
+        "High short-term volume: 25 puppies from three dams within one week, all by the same sire.",
+        "Gene, Judy and Willie were under two years old when these litters were conceived, although all three now have final OFA hip and elbow clearances.",
+        "The AKC number printed on Judy's profile image differs from the AKC number on her OFA record.",
+        "Judy's OFA button on the breeder site opens only the generic OFA search.",
+        "Health guarantee terms were not found on the reviewed pages."
+      ],
+      "shipping": {
+        "display": "No shipping or delivery policy found. Possible to drive from Southern California; ask the breeder.",
+        "offered": null,
+        "phoenixConfirmed": false,
+        "cost": null
+      },
+      "contact": {
+        "name": "Jennifer",
+        "email": "saddlecreekfarmsca@gmail.com",
+        "phone": null,
+        "url": "https://saddlecreekfarms.net/contact-2026/",
+        "notes": "Email preferred"
+      },
+      "photoNotes": "Includes newborn and older photos of all three litters, the sire and all three dams.",
+      "rank": 1,
+      "id": "saddle-creek-farms",
+      "coordinatePrecision": "Approximate: center of Ventura, CA, within Ventura County. Breeder only publishes the county.",
+      "distanceMilesFromMesa": 432,
+      "distanceNote": "Approximate straight-line distance from Mesa, Arizona",
+      "url": "https://saddlecreekfarms.net/available-puppies-2026-2/",
+      "ofaLinks": [
+        {
+          "dog": "Gene",
+          "role": "sire",
+          "url": "https://ofa.org/advanced-search/?appnum=2693921"
+        },
+        {
+          "dog": "Judy",
+          "role": "dam",
+          "url": "https://ofa.org/advanced-search/?appnum=2693915"
+        },
+        {
+          "dog": "Jolene",
+          "role": "dam",
+          "url": "https://ofa.org/advanced-search/?appnum=2435041"
+        },
+        {
+          "dog": "Willie",
+          "role": "dam",
+          "url": "https://ofa.org/advanced-search/?appnum=2693945"
+        }
+      ],
+      "photos": [
+        {
+          "path": "photos/saddle-creek-farms/01-puppy.jpg",
+          "subject": "puppy",
+          "caption": "Judy and Gene's newborn puppies",
+          "sourcePageUrl": "https://saddlecreekfarms.net/available-puppies-2026-2/",
+          "imageUrl": "https://saddlecreekfarms.net/wp-content/uploads/2026/12/Judy_puppies_cropped.png",
+          "width": 765,
+          "height": 815
+        },
+        {
+          "path": "photos/saddle-creek-farms/02-puppy.jpg",
+          "subject": "puppy",
+          "caption": "Judy and Gene's puppies",
+          "sourcePageUrl": "https://saddlecreekfarms.net/available-puppies-2026-2/",
+          "imageUrl": "https://saddlecreekfarms.net/wp-content/uploads/2026/12/4FB1CCFB-5F91-4A5B-9701-1E83BBEFE01E-1.png",
+          "width": 1400,
+          "height": 933
+        },
+        {
+          "path": "photos/saddle-creek-farms/03-puppy.jpg",
+          "subject": "puppy",
+          "caption": "Jolene and Gene's newborn puppies",
+          "sourcePageUrl": "https://saddlecreekfarms.net/available-puppies-2026-2/",
+          "imageUrl": "https://saddlecreekfarms.net/wp-content/uploads/2026/12/Jolene_puppies.png",
+          "width": 1215,
+          "height": 910
+        },
+        {
+          "path": "photos/saddle-creek-farms/04-puppy.jpg",
+          "subject": "puppy",
+          "caption": "Jolene and Gene's puppies",
+          "sourcePageUrl": "https://saddlecreekfarms.net/available-puppies-2026-2/",
+          "imageUrl": "https://saddlecreekfarms.net/wp-content/uploads/2026/12/E425AC45-9DD3-4FCE-BA86-A888FAEB5394.png",
+          "width": 1400,
+          "height": 933
+        },
+        {
+          "path": "photos/saddle-creek-farms/05-dam-and-puppies.jpg",
+          "subject": "dam and puppies",
+          "caption": "Willie nursing her puppies",
+          "sourcePageUrl": "https://saddlecreekfarms.net/available-puppies-2026-2/",
+          "imageUrl": "https://saddlecreekfarms.net/wp-content/uploads/2026/12/Willie_puppies_rotated.png",
+          "width": 1350,
+          "height": 1012
+        },
+        {
+          "path": "photos/saddle-creek-farms/06-puppy.jpg",
+          "subject": "puppy",
+          "caption": "Willie and Gene's puppies",
+          "sourcePageUrl": "https://saddlecreekfarms.net/available-puppies-2026-2/",
+          "imageUrl": "https://saddlecreekfarms.net/wp-content/uploads/2026/12/1BD9A771-51FD-4DE1-BC74-ADAF0F05E8C3-1.png",
+          "width": 1400,
+          "height": 933
+        },
+        {
+          "path": "photos/saddle-creek-farms/07-sire.jpg",
+          "subject": "sire",
+          "caption": "Gene - sire",
+          "sourcePageUrl": "https://saddlecreekfarms.net/available-puppies-2026-2/",
+          "imageUrl": "https://saddlecreekfarms.net/wp-content/uploads/2026/10/SCF_Gene_Portrait_Dropdown.png",
+          "width": 650,
+          "height": 650
+        },
+        {
+          "path": "photos/saddle-creek-farms/08-dam.jpg",
+          "subject": "dam",
+          "caption": "Judy - dam",
+          "sourcePageUrl": "https://saddlecreekfarms.net/available-puppies-2026-2/",
+          "imageUrl": "https://saddlecreekfarms.net/wp-content/uploads/2026/10/SCF_Judy_Portrait_Gallery.png",
+          "width": 800,
+          "height": 800
+        },
+        {
+          "path": "photos/saddle-creek-farms/09-dam.jpg",
+          "subject": "dam",
+          "caption": "Jolene - dam",
+          "sourcePageUrl": "https://saddlecreekfarms.net/available-puppies-2026-2/",
+          "imageUrl": "https://saddlecreekfarms.net/wp-content/uploads/2026/10/SCF_Jolene_Portrait_Dropdown.png",
+          "width": 650,
+          "height": 650
+        },
+        {
+          "path": "photos/saddle-creek-farms/10-dam.jpg",
+          "subject": "dam",
+          "caption": "Willie - dam",
+          "sourcePageUrl": "https://saddlecreekfarms.net/available-puppies-2026-2/",
+          "imageUrl": "https://saddlecreekfarms.net/wp-content/uploads/2026/10/SCF_Willie_Portrait_Gallery.png",
+          "width": 800,
+          "height": 800
+        }
+      ],
+      "photoPaths": [
+        "photos/saddle-creek-farms/01-puppy.jpg",
+        "photos/saddle-creek-farms/02-puppy.jpg",
+        "photos/saddle-creek-farms/03-puppy.jpg",
+        "photos/saddle-creek-farms/04-puppy.jpg",
+        "photos/saddle-creek-farms/05-dam-and-puppies.jpg",
+        "photos/saddle-creek-farms/06-puppy.jpg",
+        "photos/saddle-creek-farms/07-sire.jpg",
+        "photos/saddle-creek-farms/08-dam.jpg",
+        "photos/saddle-creek-farms/09-dam.jpg",
+        "photos/saddle-creek-farms/10-dam.jpg"
+      ],
+      "photoCount": 10,
+      "source": "Breeder website",
+      "checkedDate": "2026-12-29",
+      "litter": {
+        "id": "sc-judy",
+        "sire": "Gene",
+        "dam": "Judy",
+        "birthDate": "2026-12-01",
+        "birthStatus": "born",
+        "goHomeDate": "2027-01-26",
+        "eightWeeksDate": "2027-01-26",
+        "availability": "Accepting reservations for select males and females",
+        "color": "English Cream",
+        "puppyCount": 8,
+        "maleCount": 6,
+        "femaleCount": 2,
+        "puppies": [],
+        "notes": "Breeder gives late January to early February 2027; exact go-home date is calculated as eight weeks."
+      },
+      "coverPhoto": "photos/saddle-creek-farms/02-puppy.jpg"
+    },
+    {
+      "slug": "michael-creek-goldens",
+      "breeder": "Michael Creek Goldens",
+      "city": "Michael",
+      "state": "IL",
+      "lat": 39.23533,
+      "lng": -90.62346,
+      "southwest": false,
+      "colorMatch": "English Cream",
+      "summary": "Small home breeder with two OFA CHIC parents and the lowest listed price; ready mid-February.",
+      "links": {
+        "website": "https://www.michaelcreekgoldens.com/",
+        "litter": "https://www.michaelcreekgoldens.com/layla-december-2026-litter",
+        "about": "https://www.michaelcreekgoldens.com/about",
+        "contract": "https://www.michaelcreekgoldens.com/s/MCG-Purchase-Agreement-and-Warranty-10-19-26.pdf",
+        "sire": "https://www.michaelcreekgoldens.com/our-dogs/gus",
+        "dam": "https://www.michaelcreekgoldens.com/our-dogs/laylapearl",
+        "apply": "https://www.michaelcreekgoldens.com/questionnaire"
+      },
+      "registration": {
+        "akc": "Limited AKC registration",
+        "kcFci": null,
+        "lineage": "European lineage, per breeder"
+      },
+      "litters": [
+        {
+          "id": "mc-christmas",
+          "sire": "Gus",
+          "dam": "Layla Pearl",
+          "birthDate": "2026-12-24",
+          "birthStatus": "born",
+          "goHomeDate": "2027-02-18",
+          "eightWeeksDate": "2027-02-18",
+          "availability": "3 male reservation spots remaining",
+          "color": "English Cream",
+          "puppyCount": 8,
+          "maleCount": 5,
+          "femaleCount": 3,
+          "puppies": [
+            {
+              "name": "Olaf",
+              "sex": "male",
+              "color": "English Cream",
+              "availability": "unknown"
+            },
+            {
+              "name": "Clause",
+              "sex": "male",
+              "color": "English Cream",
+              "availability": "unknown"
+            },
+            {
+              "name": "Frosty",
+              "sex": "male",
+              "color": "English Cream",
+              "availability": "unknown"
+            },
+            {
+              "name": "Rudolph",
+              "sex": "male",
+              "color": "English Cream",
+              "availability": "unknown"
+            },
+            {
+              "name": "Ralphie",
+              "sex": "male",
+              "color": "English Cream",
+              "availability": "unknown"
+            },
+            {
+              "name": "Noel",
+              "sex": "female",
+              "color": "English Cream",
+              "availability": "unknown"
+            },
+            {
+              "name": "Snowflake",
+              "sex": "female",
+              "color": "English Cream",
+              "availability": "unknown"
+            },
+            {
+              "name": "Christmas Snow",
+              "sex": "female",
+              "color": "English Cream",
+              "availability": "unknown"
+            }
+          ],
+          "notes": "Breeder says ready February 2027; February 18 is the calculated eight-week date. The page does not identify which individual puppies remain."
+        }
+      ],
+      "availability": {
+        "status": "available",
+        "display": "3 male reservation spots remaining",
+        "goHomeDate": "2027-02-18",
+        "goHomeDisplay": "February 2027 (8 weeks on February 18, 2027)"
+      },
+      "price": {
+        "amount": 2500,
+        "min": 2500,
+        "max": 2500,
+        "currency": "USD",
+        "display": "$2,500 plus tax",
+        "options": [],
+        "notes": "Contract sample lists $156.25 tax."
+      },
+      "deposit": {
+        "amount": 500,
+        "currency": "USD",
+        "display": "$500 deposit; contract lists check/cash",
+        "refundable": null
+      },
+      "parents": [
+        {
+          "role": "sire",
+          "name": "Gus",
+          "registeredName": "SWANAVLY EMERALD GREEN",
+          "akcNumber": "SS09890201",
+          "birthDate": "2018-04-10",
+          "ofaUrl": "https://ofa.org/advanced-search/?appnum=2036580",
+          "ofaSearchUrl": null,
+          "verificationStatus": "verified_on_ofa",
+          "verified": {
+            "hips": {
+              "test": "HIPS",
+              "testDate": "2021-11-05",
+              "result": "GOOD",
+              "ageMonths": 42,
+              "ofaNumber": "GR-129436G42M-C-VPI",
+              "status": "verified"
+            },
+            "elbows": {
+              "test": "ELBOW",
+              "testDate": "2020-06-09",
+              "result": "NORMAL",
+              "ageMonths": 25,
+              "ofaNumber": "GR-EL49017M25-VPI",
+              "status": "verified"
+            },
+            "eyes": {
+              "test": "EYES",
+              "testDate": "2023-03-04",
+              "result": "NORMAL",
+              "ageMonths": 58,
+              "ofaNumber": "GR-EYE16924/58M-VPI",
+              "status": "verified",
+              "expires": "2024-03-04",
+              "currentAsOfResearch": false
+            },
+            "heart": {
+              "test": "ADVANCED CARDIAC",
+              "testDate": "2020-12-11",
+              "result": "NORMAL AUSC+ECHO",
+              "ageMonths": 32,
+              "ofaNumber": "GR-ACA6428/32M-VPI",
+              "status": "verified"
+            },
+            "dna": {
+              "DEGENERATIVE MYELOPATHY": {
+                "test": "DEGENERATIVE MYELOPATHY",
+                "testDate": "2020-10-15",
+                "result": "CLEAR/NORMAL",
+                "ageMonths": 30,
+                "ofaNumber": "GR-DM1322/30M-PI",
+                "status": "verified"
+              },
+              "GR1 PROGRESSIVE RETINAL ATROPHY": {
+                "test": "GR1 PROGRESSIVE RETINAL ATROPHY",
+                "testDate": "2020-10-15",
+                "result": "CLEAR/NORMAL",
+                "ageMonths": 30,
+                "ofaNumber": "GR-GR1-1588/30M-PI",
+                "status": "verified"
+              },
+              "GR2 PROGRESSIVE RETINAL ATROPHY": {
+                "test": "GR2 PROGRESSIVE RETINAL ATROPHY",
+                "testDate": "2020-10-15",
+                "result": "CLEAR/NORMAL",
+                "ageMonths": 30,
+                "ofaNumber": "GR-GR2-1420/30M-PI",
+                "status": "verified"
+              },
+              "ICHTHYOSIS": {
+                "test": "ICHTHYOSIS",
+                "testDate": "2020-10-15",
+                "result": "CLEAR/NORMAL",
+                "ageMonths": 30,
+                "ofaNumber": "GR-ICH1684/30M-PI",
+                "status": "verified"
+              },
+              "PROGRESSIVE RETINAL ATROPHY": {
+                "test": "PROGRESSIVE RETINAL ATROPHY",
+                "testDate": "2020-10-15",
+                "result": "prcd-PRA CLEAR/NORMAL",
+                "ageMonths": 30,
+                "ofaNumber": "GR-PRA1610/30M-PI",
+                "status": "verified"
+              }
+            },
+            "chic": "155185",
+            "tests": [
+              {
+                "test": "EYES",
+                "testDate": "2019-02-17",
+                "result": "NORMAL",
+                "ageMonths": 10,
+                "ofaNumber": "GR-EYE16924/10M-VPI",
+                "status": "verified"
+              },
+              {
+                "test": "ELBOW",
+                "testDate": "2020-06-09",
+                "result": "NORMAL",
+                "ageMonths": 25,
+                "ofaNumber": "GR-EL49017M25-VPI",
+                "status": "verified"
+              },
+              {
+                "test": "DEGENERATIVE MYELOPATHY",
+                "testDate": "2020-10-15",
+                "result": "CLEAR/NORMAL",
+                "ageMonths": 30,
+                "ofaNumber": "GR-DM1322/30M-PI",
+                "status": "verified"
+              },
+              {
+                "test": "GR1 PROGRESSIVE RETINAL ATROPHY",
+                "testDate": "2020-10-15",
+                "result": "CLEAR/NORMAL",
+                "ageMonths": 30,
+                "ofaNumber": "GR-GR1-1588/30M-PI",
+                "status": "verified"
+              },
+              {
+                "test": "GR2 PROGRESSIVE RETINAL ATROPHY",
+                "testDate": "2020-10-15",
+                "result": "CLEAR/NORMAL",
+                "ageMonths": 30,
+                "ofaNumber": "GR-GR2-1420/30M-PI",
+                "status": "verified"
+              },
+              {
+                "test": "ICHTHYOSIS",
+                "testDate": "2020-10-15",
+                "result": "CLEAR/NORMAL",
+                "ageMonths": 30,
+                "ofaNumber": "GR-ICH1684/30M-PI",
+                "status": "verified"
+              },
+              {
+                "test": "PROGRESSIVE RETINAL ATROPHY",
+                "testDate": "2020-10-15",
+                "result": "prcd-PRA CLEAR/NORMAL",
+                "ageMonths": 30,
+                "ofaNumber": "GR-PRA1610/30M-PI",
+                "status": "verified"
+              },
+              {
+                "test": "ADVANCED CARDIAC",
+                "testDate": "2020-12-11",
+                "result": "NORMAL AUSC+ECHO",
+                "ageMonths": 32,
+                "ofaNumber": "GR-ACA6428/32M-VPI",
+                "status": "verified"
+              },
+              {
+                "test": "EYES",
+                "testDate": "2021-04-18",
+                "result": "NORMAL",
+                "ageMonths": 36,
+                "ofaNumber": "GR-EYE16924/36M-VPI",
+                "status": "verified"
+              },
+              {
+                "test": "HIPS",
+                "testDate": "2021-11-05",
+                "result": "GOOD",
+                "ageMonths": 42,
+                "ofaNumber": "GR-129436G42M-C-VPI",
+                "status": "verified"
+              },
+              {
+                "test": "EYES",
+                "testDate": "2022-02-27",
+                "result": "NORMAL",
+                "ageMonths": 46,
+                "ofaNumber": "GR-EYE16924/46M-PI",
+                "status": "verified"
+              },
+              {
+                "test": "EYES",
+                "testDate": "2023-03-04",
+                "result": "NORMAL",
+                "ageMonths": 58,
+                "ofaNumber": "GR-EYE16924/58M-VPI",
+                "status": "verified"
+              }
+            ]
+          },
+          "claimed": [],
+          "notes": "Outside stud in New London, Missouri. No NCL result listed on OFA."
+        },
+        {
+          "role": "dam",
+          "name": "Layla Pearl",
+          "registeredName": "LAYLA PEARL 11",
+          "akcNumber": "SS38014307",
+          "birthDate": "2022-10-30",
+          "ofaUrl": "https://ofa.org/advanced-search/?appnum=2593974",
+          "ofaSearchUrl": null,
+          "verificationStatus": "verified_on_ofa",
+          "verified": {
+            "hips": {
+              "test": "HIPS",
+              "testDate": "2024-11-26",
+              "result": "GOOD",
+              "ageMonths": 24,
+              "ofaNumber": "GR-147909G24F-C-VPI",
+              "status": "verified"
+            },
+            "elbows": {
+              "test": "ELBOW",
+              "testDate": "2024-11-26",
+              "result": "NORMAL",
+              "ageMonths": 24,
+              "ofaNumber": "GR-EL67698F24-C-VPI",
+              "status": "verified"
+            },
+            "eyes": {
+              "test": "EYES",
+              "testDate": "2025-08-08",
+              "result": "NORMAL",
+              "ageMonths": 33,
+              "ofaNumber": "GR-EYE38285/33F-VPI",
+              "status": "verified",
+              "expires": "2026-08-08",
+              "currentAsOfResearch": false
+            },
+            "heart": {
+              "test": "ADVANCED CARDIAC",
+              "testDate": "2025-10-03",
+              "result": "NORMAL AUSC + ECG + ECHO",
+              "ageMonths": 35,
+              "ofaNumber": "GR-ACA12390/35F-VPI",
+              "status": "verified"
+            },
+            "dna": {},
+            "chic": "211995",
+            "tests": [
+              {
+                "test": "ELBOW",
+                "testDate": "2024-11-26",
+                "result": "NORMAL",
+                "ageMonths": 24,
+                "ofaNumber": "GR-EL67698F24-C-VPI",
+                "status": "verified"
+              },
+              {
+                "test": "HIPS",
+                "testDate": "2024-11-26",
+                "result": "GOOD",
+                "ageMonths": 24,
+                "ofaNumber": "GR-147909G24F-C-VPI",
+                "status": "verified"
+              },
+              {
+                "test": "EYES",
+                "testDate": "2025-08-08",
+                "result": "NORMAL",
+                "ageMonths": 33,
+                "ofaNumber": "GR-EYE38285/33F-VPI",
+                "status": "verified"
+              },
+              {
+                "test": "ADVANCED CARDIAC",
+                "testDate": "2025-10-03",
+                "result": "NORMAL AUSC + ECG + ECHO",
+                "ageMonths": 35,
+                "ofaNumber": "GR-ACA12390/35F-VPI",
+                "status": "verified"
+              }
+            ]
+          },
+          "claimed": [
+            "Breeder says Layla has been DNA tested for genetic health and breed ancestry; no DNA results are listed on OFA."
+          ]
+        }
+      ],
+      "health": {
+        "summary": "Both parents are OFA CHIC dogs with Good hips, normal elbows and advanced cardiac clearances.",
+        "verification": "verified_all_parents",
+        "claimed": [
+          "Layla is DNA tested for genetic health and breed ancestry."
+        ],
+        "notes": [
+          "Latest OFA eye exams are more than one year old: Gus March 4, 2023; Layla August 8, 2025. OFA eye certification is valid for one year.",
+          "Gus is clear for DM, GR1, GR2, ichthyosis and prcd-PRA; NCL is not listed."
+        ]
+      },
+      "reputation": {
+        "notes": [
+          "Small family-run breeder; pups raised in the home on 11 acres.",
+          "Past-litters page lists one previous litter, June 2025.",
+          "Positive testimonials are posted on the breeder's own website; independent reviews were limited.",
+          "Written purchase agreement is published online."
+        ],
+        "healthGuarantee": "Hip and elbow dysplasia and heart and eye genetic defects until 12 months; optional addendum extends to 26 months. Remedy is generally a replacement puppy.",
+        "earlyRaising": "Raised indoors; crate training and potty training started early. ENS or Puppy Culture not stated on reviewed pages.",
+        "littersPerYear": null,
+        "memberships": []
+      },
+      "redFlags": [
+        "Sire lives elsewhere, so both parents may not be viewable together.",
+        "Eye exams on OFA are outdated for both parents.",
+        "Standard health warranty is shorter than some other breeders' two-year guarantees."
+      ],
+      "shipping": {
+        "display": "Contract refers to puppies being flown, shipped or delivered, but no specific service or Phoenix price is published.",
+        "offered": null,
+        "phoenixConfirmed": false,
+        "cost": null
+      },
+      "contact": {
+        "name": "Mike & Anita",
+        "email": "cooper1194@aol.com",
+        "phone": "(972) 834-8734",
+        "url": "https://www.michaelcreekgoldens.com/contact",
+        "notes": null
+      },
+      "rank": 2,
+      "id": "michael-creek-goldens",
+      "location": "Michael, IL",
+      "coordinatePrecision": "approximate city/area center; not the breeder's address",
+      "distanceMilesFromMesa": 1244,
+      "distanceNote": "Approximate straight-line distance from Mesa, Arizona",
+      "url": "https://www.michaelcreekgoldens.com/layla-december-2026-litter",
+      "ofaLinks": [
+        {
+          "dog": "Gus",
+          "role": "sire",
+          "url": "https://ofa.org/advanced-search/?appnum=2036580"
+        },
+        {
+          "dog": "Layla Pearl",
+          "role": "dam",
+          "url": "https://ofa.org/advanced-search/?appnum=2593974"
+        }
+      ],
+      "photos": [
+        {
+          "path": "photos/michael-creek-goldens/01-puppy.jpg",
+          "subject": "puppy",
+          "caption": "Olaf - male puppy, December 2026 litter",
+          "sourcePageUrl": "https://www.michaelcreekgoldens.com/layla-december-2026-litter",
+          "imageUrl": "https://images.squarespace-cdn.com/content/v1/6889475b8fbfb83512bb9435/fd2ec5b2-0875-4855-ba6e-0d983a434c81/olaf_20261225.jpg?format=1500w",
+          "width": 1400,
+          "height": 1051
+        },
+        {
+          "path": "photos/michael-creek-goldens/02-puppy.jpg",
+          "subject": "puppy",
+          "caption": "Clause - male puppy, December 2026 litter",
+          "sourcePageUrl": "https://www.michaelcreekgoldens.com/layla-december-2026-litter",
+          "imageUrl": "https://images.squarespace-cdn.com/content/v1/6889475b8fbfb83512bb9435/c5e587b3-8597-4f1c-932d-4c77586570d3/Clause_20261225.jpg?format=1500w",
+          "width": 1400,
+          "height": 1192
+        },
+        {
+          "path": "photos/michael-creek-goldens/03-puppy.jpg",
+          "subject": "puppy",
+          "caption": "Rudolph - male puppy, December 2026 litter",
+          "sourcePageUrl": "https://www.michaelcreekgoldens.com/layla-december-2026-litter",
+          "imageUrl": "https://images.squarespace-cdn.com/content/v1/6889475b8fbfb83512bb9435/d6c1dc81-74d1-4d49-a34a-afdd08d46fce/Rudolph_20261225.jpg?format=1500w",
+          "width": 1050,
+          "height": 1400
+        },
+        {
+          "path": "photos/michael-creek-goldens/04-puppy.jpg",
+          "subject": "puppy",
+          "caption": "Noel - female puppy, December 2026 litter",
+          "sourcePageUrl": "https://www.michaelcreekgoldens.com/layla-december-2026-litter",
+          "imageUrl": "https://images.squarespace-cdn.com/content/v1/6889475b8fbfb83512bb9435/ce4257bc-e437-49e4-bf67-8d43529db0cf/Noel_20261225.jpg?format=1500w",
+          "width": 1400,
+          "height": 1051
+        },
+        {
+          "path": "photos/michael-creek-goldens/05-sire.jpg",
+          "subject": "sire",
+          "caption": "Gus - sire",
+          "sourcePageUrl": "https://www.michaelcreekgoldens.com/our-dogs/gus",
+          "imageUrl": "https://images.squarespace-cdn.com/content/v1/6889475b8fbfb83512bb9435/18348e35-430a-48fd-9609-b813e0e5af4e/Gus.jpg?format=1500w",
+          "width": 1050,
+          "height": 1400
+        },
+        {
+          "path": "photos/michael-creek-goldens/06-dam.jpg",
+          "subject": "dam",
+          "caption": "Layla Pearl - dam",
+          "sourcePageUrl": "https://www.michaelcreekgoldens.com/our-dogs/laylapearl",
+          "imageUrl": "https://images.squarespace-cdn.com/content/v1/6889475b8fbfb83512bb9435/1754104721200-ZF6ZMYH2IWN8DN2YLBWI/Layla%25252B6-5-25%25252B2.png?format=1500w",
+          "width": 1400,
+          "height": 630
+        },
+        {
+          "path": "photos/michael-creek-goldens/07-sire-and-dam.jpg",
+          "subject": "sire and dam",
+          "caption": "Gus and Layla",
+          "sourcePageUrl": "https://www.michaelcreekgoldens.com/our-dogs/gus",
+          "imageUrl": "https://images.squarespace-cdn.com/content/v1/6889475b8fbfb83512bb9435/50d3063f-a5d3-41b9-ba63-0059b90744b9/Gus+and+Layla.jpg?format=1500w",
+          "width": 1050,
+          "height": 1400
+        }
+      ],
+      "photoPaths": [
+        "photos/michael-creek-goldens/01-puppy.jpg",
+        "photos/michael-creek-goldens/02-puppy.jpg",
+        "photos/michael-creek-goldens/03-puppy.jpg",
+        "photos/michael-creek-goldens/04-puppy.jpg",
+        "photos/michael-creek-goldens/05-sire.jpg",
+        "photos/michael-creek-goldens/06-dam.jpg",
+        "photos/michael-creek-goldens/07-sire-and-dam.jpg"
+      ],
+      "photoCount": 7,
+      "source": "Breeder website",
+      "checkedDate": "2026-12-29",
+      "litter": {
+        "id": "mc-christmas",
+        "sire": "Gus",
+        "dam": "Layla Pearl",
+        "birthDate": "2026-12-24",
+        "birthStatus": "born",
+        "goHomeDate": "2027-02-18",
+        "eightWeeksDate": "2027-02-18",
+        "availability": "3 male reservation spots remaining",
+        "color": "English Cream",
+        "puppyCount": 8,
+        "maleCount": 5,
+        "femaleCount": 3,
+        "puppies": [
+          {
+            "name": "Olaf",
+            "sex": "male",
+            "color": "English Cream",
+            "availability": "unknown"
+          },
+          {
+            "name": "Clause",
+            "sex": "male",
+            "color": "English Cream",
+            "availability": "unknown"
+          },
+          {
+            "name": "Frosty",
+            "sex": "male",
+            "color": "English Cream",
+            "availability": "unknown"
+          },
+          {
+            "name": "Rudolph",
+            "sex": "male",
+            "color": "English Cream",
+            "availability": "unknown"
+          },
+          {
+            "name": "Ralphie",
+            "sex": "male",
+            "color": "English Cream",
+            "availability": "unknown"
+          },
+          {
+            "name": "Noel",
+            "sex": "female",
+            "color": "English Cream",
+            "availability": "unknown"
+          },
+          {
+            "name": "Snowflake",
+            "sex": "female",
+            "color": "English Cream",
+            "availability": "unknown"
+          },
+          {
+            "name": "Christmas Snow",
+            "sex": "female",
+            "color": "English Cream",
+            "availability": "unknown"
+          }
+        ],
+        "notes": "Breeder says ready February 2027; February 18 is the calculated eight-week date. The page does not identify which individual puppies remain."
+      },
+      "coverPhoto": "photos/michael-creek-goldens/01-puppy.jpg",
+      "photoNotes": "Includes puppies, sire and dam."
+    },
+    {
+      "slug": "heaven-scent-golden-retrievers",
+      "breeder": "Heaven Scent Golden Retrievers",
+      "city": "Molalla",
+      "state": "OR",
+      "lat": 45.14734,
+      "lng": -122.57703,
+      "southwest": false,
+      "colorMatch": "Light golden (not advertised as English Cream)",
+      "summary": "Earliest option with both parents verified on OFA, with one light-golden puppy listed; not an English Cream specialist.",
+      "links": {
+        "website": "https://www.heavenscentgoldenretrievers.com/",
+        "litter": "https://www.heavenscentgoldenretrievers.com/upcoming-and-available-litters/",
+        "about": "https://www.heavenscentgoldenretrievers.com/about-us/",
+        "contact": "https://www.heavenscentgoldenretrievers.com/contact-us/"
+      },
+      "registration": {
+        "akc": "AKC puppy packet mentioned; parents have AKC numbers on OFA",
+        "kcFci": null,
+        "lineage": null
+      },
+      "litters": [
+        {
+          "id": "hs-nellie",
+          "sire": "Ollie",
+          "dam": "Nellie",
+          "birthDate": "2026-11-08",
+          "birthStatus": "born",
+          "goHomeDate": "2027-01-02",
+          "eightWeeksDate": "2027-01-03",
+          "availability": "1 puppy available",
+          "color": "Light golden parents",
+          "puppyCount": 9,
+          "maleCount": 5,
+          "femaleCount": 4,
+          "puppies": [],
+          "notes": "Sex and color of the remaining puppy are not listed."
+        },
+        {
+          "id": "hs-trudy",
+          "sire": "Harvey",
+          "dam": "Trudy",
+          "birthDate": null,
+          "birthStatus": "anticipated",
+          "goHomeDate": "2027-02-22",
+          "eightWeeksDate": null,
+          "availability": "Waiting list open; 5 puppies reserved",
+          "color": "Medium golden parents",
+          "puppyCount": null,
+          "maleCount": null,
+          "femaleCount": null,
+          "puppies": [],
+          "notes": null,
+          "dueDate": "2026-12-28"
+        },
+        {
+          "id": "hs-esther",
+          "sire": "Calvin",
+          "dam": "Esther",
+          "birthDate": null,
+          "birthStatus": "anticipated",
+          "goHomeDate": "2027-02-23",
+          "eightWeeksDate": null,
+          "availability": "Waiting list open; 4 puppies reserved",
+          "color": "Dam dark golden; sire light coat",
+          "puppyCount": null,
+          "maleCount": null,
+          "femaleCount": null,
+          "puppies": [],
+          "notes": null,
+          "dueDate": "2026-12-29"
+        }
+      ],
+      "availability": {
+        "status": "available",
+        "display": "1 puppy available from Nellie x Ollie",
+        "goHomeDate": "2027-01-02",
+        "goHomeDisplay": "Approximately January 2, 2027"
+      },
+      "price": {
+        "amount": null,
+        "min": null,
+        "max": null,
+        "currency": "USD",
+        "display": null,
+        "options": []
+      },
+      "deposit": {
+        "amount": null,
+        "currency": "USD",
+        "display": "Commitment deposit required; amount not listed",
+        "refundable": null
+      },
+      "parents": [
+        {
+          "role": "sire",
+          "name": "Ollie",
+          "registeredName": "OLIVER GOLDEN PENNEY",
+          "akcNumber": "SS40132403",
+          "birthDate": "2023-03-08",
+          "ofaUrl": "https://ofa.org/advanced-search/?appnum=2706261",
+          "ofaSearchUrl": null,
+          "verificationStatus": "verified_on_ofa",
+          "verified": {
+            "hips": {
+              "test": "HIPS",
+              "testDate": "2026-05-04",
+              "result": "GOOD",
+              "ageMonths": 37,
+              "ofaNumber": "GR-152829G37M-C-VPI",
+              "status": "verified"
+            },
+            "elbows": {
+              "test": "ELBOW",
+              "testDate": "2026-05-04",
+              "result": "NORMAL",
+              "ageMonths": 37,
+              "ofaNumber": "GR-EL72765M37-C-VPI",
+              "status": "verified"
+            },
+            "eyes": {
+              "test": "EYES",
+              "testDate": "2026-03-07",
+              "result": "NORMAL",
+              "ageMonths": 35,
+              "ofaNumber": "GR-EYE40736/35M-PI",
+              "status": "verified",
+              "expires": "2027-03-07",
+              "currentAsOfResearch": true
+            },
+            "heart": {
+              "test": "BASIC CARDIAC",
+              "testDate": "2026-05-12",
+              "result": "NORMAL-CARDIOLOGIST",
+              "ageMonths": 38,
+              "ofaNumber": "GR-BCA14545/38M/C-VPI",
+              "status": "verified"
+            },
+            "dna": {},
+            "chic": "219564",
+            "tests": [
+              {
+                "test": "EYES",
+                "testDate": "2026-03-07",
+                "result": "NORMAL",
+                "ageMonths": 35,
+                "ofaNumber": "GR-EYE40736/35M-PI",
+                "status": "verified"
+              },
+              {
+                "test": "ELBOW",
+                "testDate": "2026-05-04",
+                "result": "NORMAL",
+                "ageMonths": 37,
+                "ofaNumber": "GR-EL72765M37-C-VPI",
+                "status": "verified"
+              },
+              {
+                "test": "HIPS",
+                "testDate": "2026-05-04",
+                "result": "GOOD",
+                "ageMonths": 37,
+                "ofaNumber": "GR-152829G37M-C-VPI",
+                "status": "verified"
+              },
+              {
+                "test": "BASIC CARDIAC",
+                "testDate": "2026-05-12",
+                "result": "NORMAL-CARDIOLOGIST",
+                "ageMonths": 38,
+                "ofaNumber": "GR-BCA14545/38M/C-VPI",
+                "status": "verified"
+              }
+            ]
+          },
+          "claimed": []
+        },
+        {
+          "role": "dam",
+          "name": "Nellie",
+          "registeredName": "HEAVENSCENT SECOND STAR PRAIRIE GIRL",
+          "akcNumber": "SS41389604",
+          "birthDate": "2023-04-23",
+          "ofaUrl": "https://ofa.org/advanced-search/?appnum=2522029",
+          "ofaSearchUrl": null,
+          "verificationStatus": "verified_on_ofa",
+          "verified": {
+            "hips": {
+              "test": "HIPS",
+              "testDate": "2025-07-02",
+              "result": "FAIR",
+              "ageMonths": 26,
+              "ofaNumber": "GR-150022F26F-C-VPI",
+              "status": "verified"
+            },
+            "elbows": {
+              "test": "ELBOW",
+              "testDate": "2025-07-02",
+              "result": "NORMAL",
+              "ageMonths": 26,
+              "ofaNumber": "GR-EL69890F26-C-VPI",
+              "status": "verified"
+            },
+            "eyes": {
+              "test": "EYES",
+              "testDate": "2026-08-02",
+              "result": "NORMAL W/BO\nA3: Distichiasis",
+              "ageMonths": 39,
+              "ofaNumber": "GR-EYE34383/39F-VPI",
+              "status": "verified",
+              "expires": "2027-08-02",
+              "currentAsOfResearch": true
+            },
+            "heart": {
+              "test": "BASIC CARDIAC",
+              "testDate": "2024-11-21",
+              "result": "NORMAL-CARDIOLOGIST",
+              "ageMonths": 18,
+              "ofaNumber": "GR-BCA11376/18F/C-VPI",
+              "status": "verified"
+            },
+            "dna": {},
+            "chic": "209118",
+            "tests": [
+              {
+                "test": "EYES",
+                "testDate": "2023-11-26",
+                "result": "NORMAL",
+                "ageMonths": 7,
+                "ofaNumber": "GR-EYE34383/7F-NOPI",
+                "status": "verified"
+              },
+              {
+                "test": "EYES",
+                "testDate": "2024-08-25",
+                "result": "NORMAL",
+                "ageMonths": 16,
+                "ofaNumber": "GR-EYE34383/16F-VPI",
+                "status": "verified"
+              },
+              {
+                "test": "BASIC CARDIAC",
+                "testDate": "2024-11-21",
+                "result": "NORMAL-CARDIOLOGIST",
+                "ageMonths": 18,
+                "ofaNumber": "GR-BCA11376/18F/C-VPI",
+                "status": "verified"
+              },
+              {
+                "test": "ELBOW",
+                "testDate": "2025-07-02",
+                "result": "NORMAL",
+                "ageMonths": 26,
+                "ofaNumber": "GR-EL69890F26-C-VPI",
+                "status": "verified"
+              },
+              {
+                "test": "HIPS",
+                "testDate": "2025-07-02",
+                "result": "FAIR",
+                "ageMonths": 26,
+                "ofaNumber": "GR-150022F26F-C-VPI",
+                "status": "verified"
+              },
+              {
+                "test": "EYES",
+                "testDate": "2025-08-24",
+                "result": "NORMAL",
+                "ageMonths": 28,
+                "ofaNumber": "GR-EYE34383/28F-VPI",
+                "status": "verified"
+              },
+              {
+                "test": "EYES",
+                "testDate": "2026-08-02",
+                "result": "NORMAL W/BO\nA3: Distichiasis",
+                "ageMonths": 39,
+                "ofaNumber": "GR-EYE34383/39F-VPI",
+                "status": "verified"
+              }
+            ]
+          },
+          "claimed": []
+        }
+      ],
+      "health": {
+        "summary": "Nellie and Ollie are both OFA CHIC dogs. Nellie's latest eye exam is current through August 2027.",
+        "verification": "verified_all_parents",
+        "claimed": [
+          "Breeder emphasizes OFA hips, elbows, heart and eyes."
+        ],
+        "notes": [
+          "Nellie: Fair hips; August 2026 eye exam recorded as normal with breeder option because of distichiasis.",
+          "No DNA results for Nellie or Ollie are listed on OFA.",
+          "Parents of the secondary litters were not verified."
+        ]
+      },
+      "reputation": {
+        "notes": [
+          "Footer shows the Pacific Rim Golden Retriever Club of Oregon logo beside 'Member in good standing'.",
+          "Says it does not use guardianships; dogs live in cottages and have time with the family.",
+          "No independent complaints found beyond a 2024 forum discussion."
+        ],
+        "healthGuarantee": null,
+        "earlyRaising": null,
+        "littersPerYear": null,
+        "memberships": [
+          "Pacific Rim Golden Retriever Club of Oregon (indicated by website footer)"
+        ]
+      },
+      "redFlags": [
+        "Not advertised as English Cream.",
+        "Four litters listed as born or expected within about eight weeks.",
+        "Some other images on the breeder's page have filenames indicating ChatGPT screenshots; those were not downloaded.",
+        "A 2024 forum discussion criticized limited pedigree information and suggested asking about NCL5.",
+        "Another page on the site still asks for deposits for older litters, so confirm the latest listing."
+      ],
+      "shipping": {
+        "display": "No shipping or delivery policy found on reviewed pages.",
+        "offered": null,
+        "phoenixConfirmed": false,
+        "cost": null
+      },
+      "contact": {
+        "name": null,
+        "email": null,
+        "phone": null,
+        "url": "https://www.heavenscentgoldenretrievers.com/contact-us/",
+        "notes": "Contact form"
+      },
+      "rank": 3,
+      "id": "heaven-scent-golden-retrievers",
+      "location": "Molalla, OR",
+      "coordinatePrecision": "approximate city/area center; not the breeder's address",
+      "distanceMilesFromMesa": 992,
+      "distanceNote": "Approximate straight-line distance from Mesa, Arizona",
+      "url": "https://www.heavenscentgoldenretrievers.com/upcoming-and-available-litters/",
+      "ofaLinks": [
+        {
+          "dog": "Ollie",
+          "role": "sire",
+          "url": "https://ofa.org/advanced-search/?appnum=2706261"
+        },
+        {
+          "dog": "Nellie",
+          "role": "dam",
+          "url": "https://ofa.org/advanced-search/?appnum=2522029"
+        }
+      ],
+      "photos": [
+        {
+          "path": "photos/heaven-scent-golden-retrievers/01-dam.jpg",
+          "subject": "dam",
+          "caption": "Nellie - dam",
+          "sourcePageUrl": "https://www.heavenscentgoldenretrievers.com/upcoming-and-available-litters/",
+          "imageUrl": "https://www.heavenscentgoldenretrievers.com/wp-content/uploads/2025/05/Nellie.jpg",
+          "width": 400,
+          "height": 400
+        },
+        {
+          "path": "photos/heaven-scent-golden-retrievers/02-sire.jpg",
+          "subject": "sire",
+          "caption": "Ollie - sire",
+          "sourcePageUrl": "https://www.heavenscentgoldenretrievers.com/upcoming-and-available-litters/",
+          "imageUrl": "https://www.heavenscentgoldenretrievers.com/wp-content/uploads/2026/11/IMG_20261109_164133.jpg",
+          "width": 1050,
+          "height": 1400
+        },
+        {
+          "path": "photos/heaven-scent-golden-retrievers/03-dam.jpg",
+          "subject": "dam",
+          "caption": "Trudy - dam",
+          "sourcePageUrl": "https://www.heavenscentgoldenretrievers.com/upcoming-and-available-litters/",
+          "imageUrl": "https://www.heavenscentgoldenretrievers.com/wp-content/uploads/2026/01/Trudy1.jpg",
+          "width": 646,
+          "height": 1400
+        },
+        {
+          "path": "photos/heaven-scent-golden-retrievers/04-adult-dog.jpg",
+          "subject": "adult dog",
+          "caption": "Golden Retriever shown on Heaven Scent nursery updates page; individual not identified",
+          "sourcePageUrl": "https://www.heavenscentgoldenretrievers.com/nusery-pupdates/",
+          "imageUrl": "https://www.heavenscentgoldenretrievers.com/wp-content/uploads/bb-plugin/cache/90a441_7b1ca5e675944417ad0690f57d1faaccmv2-square-4ce0500183d930135800d443340c3907-3j7qxufydimn.jpg",
+          "width": 399,
+          "height": 399
+        },
+        {
+          "path": "photos/heaven-scent-golden-retrievers/05-adult-dog.jpg",
+          "subject": "adult dog",
+          "caption": "Golden Retriever shown on Heaven Scent nursery updates page; individual not identified",
+          "sourcePageUrl": "https://www.heavenscentgoldenretrievers.com/nusery-pupdates/",
+          "imageUrl": "https://www.heavenscentgoldenretrievers.com/wp-content/uploads/2025/03/20250220_141838-225x300.jpg",
+          "width": 225,
+          "height": 300
+        }
+      ],
+      "photoPaths": [
+        "photos/heaven-scent-golden-retrievers/01-dam.jpg",
+        "photos/heaven-scent-golden-retrievers/02-sire.jpg",
+        "photos/heaven-scent-golden-retrievers/03-dam.jpg",
+        "photos/heaven-scent-golden-retrievers/04-adult-dog.jpg",
+        "photos/heaven-scent-golden-retrievers/05-adult-dog.jpg"
+      ],
+      "photoCount": 5,
+      "source": "Breeder website",
+      "checkedDate": "2026-12-29",
+      "litter": {
+        "id": "hs-nellie",
+        "sire": "Ollie",
+        "dam": "Nellie",
+        "birthDate": "2026-11-08",
+        "birthStatus": "born",
+        "goHomeDate": "2027-01-02",
+        "eightWeeksDate": "2027-01-03",
+        "availability": "1 puppy available",
+        "color": "Light golden parents",
+        "puppyCount": 9,
+        "maleCount": 5,
+        "femaleCount": 4,
+        "puppies": [],
+        "notes": "Sex and color of the remaining puppy are not listed."
+      },
+      "coverPhoto": "photos/heaven-scent-golden-retrievers/01-dam.jpg",
+      "photoNotes": "Adult dogs only; no photos of the current litter were found."
+    },
+    {
+      "slug": "sunshine-mountain-retrievers",
+      "breeder": "Sunshine Mountain Retrievers",
+      "city": "Waddell",
+      "state": "AZ",
+      "lat": 33.61143,
+      "lng": -112.42711,
+      "southwest": true,
+      "colorMatch": "Golden and light golden",
+      "summary": "Only shortlisted Arizona breeder; local to Mesa, but the current parents' health clearances could not be verified.",
+      "links": {
+        "website": "https://www.sunshinemountainretrievers.com/",
+        "litter": "https://www.sunshinemountainretrievers.com/services-5",
+        "pricing": "https://www.sunshinemountainretrievers.com/general-1",
+        "apply": "https://www.sunshinemountainretrievers.com/application",
+        "about": "https://www.sunshinemountainretrievers.com/about-our-family"
+      },
+      "registration": {
+        "akc": "Limited AKC registration",
+        "kcFci": null,
+        "lineage": null
+      },
+      "litters": [
+        {
+          "id": "sun-gabe-brenlee",
+          "sire": "Gabe",
+          "dam": "Brenlee",
+          "birthDate": null,
+          "birthStatus": "Birth not confirmed on page",
+          "goHomeDate": null,
+          "eightWeeksDate": null,
+          "availability": "5 spots available",
+          "color": "Golden and light golden",
+          "puppyCount": null,
+          "maleCount": null,
+          "femaleCount": null,
+          "puppies": [],
+          "notes": "Expected Thanksgiving week 2026; go-home mid-to-late January 2027, depending on birth date."
+        }
+      ],
+      "availability": {
+        "status": "available",
+        "display": "5 spots available",
+        "goHomeDate": null,
+        "goHomeDisplay": "Mid-to-late January 2027"
+      },
+      "price": {
+        "amount": 3500,
+        "min": 3500,
+        "max": 8000,
+        "currency": "USD",
+        "display": "$3,500 at 8 weeks",
+        "options": [
+          {
+            "label": "8-week placement",
+            "amount": 3500
+          },
+          {
+            "label": "10-week placement",
+            "amount": 5000
+          },
+          {
+            "label": "12-week placement",
+            "amount": 6500
+          },
+          {
+            "label": "14-week all-inclusive placement",
+            "amount": 8000
+          }
+        ]
+      },
+      "deposit": {
+        "amount": null,
+        "currency": "USD",
+        "display": null,
+        "refundable": null
+      },
+      "parents": [
+        {
+          "role": "sire",
+          "name": "Gabe",
+          "registeredName": null,
+          "akcNumber": null,
+          "birthDate": null,
+          "ofaUrl": null,
+          "ofaSearchUrl": null,
+          "verificationStatus": "unverified",
+          "verified": {
+            "hips": null,
+            "elbows": null,
+            "eyes": null,
+            "heart": null,
+            "dna": {},
+            "chic": null,
+            "tests": []
+          },
+          "claimed": [
+            "OFA hips, elbows, eyes and heart, and full genetic screening for all breeding dogs."
+          ]
+        },
+        {
+          "role": "dam",
+          "name": "Brenlee",
+          "registeredName": null,
+          "akcNumber": null,
+          "birthDate": null,
+          "ofaUrl": null,
+          "ofaSearchUrl": null,
+          "verificationStatus": "unverified",
+          "verified": {
+            "hips": null,
+            "elbows": null,
+            "eyes": null,
+            "heart": null,
+            "dna": {},
+            "chic": null,
+            "tests": []
+          },
+          "claimed": [
+            "OFA hips, elbows, eyes and heart, and full genetic screening for all breeding dogs."
+          ]
+        }
+      ],
+      "health": {
+        "summary": "Breeder claims full OFA and genetic testing. Registered names for Gabe and Brenlee were not found, so neither parent was verified.",
+        "verification": "unverified",
+        "claimed": [
+          "Every breeding dog receives OFA evaluations (hips, elbows, eyes and heart) and full-panel genetic screening."
+        ],
+        "notes": [
+          "The linked OFA result on the site is for Payson, a different stud."
+        ]
+      },
+      "reputation": {
+        "notes": [
+          "Family run by Sam and Branden Robertson; also works with service, therapy and facility dogs.",
+          "Invites visitors to meet puppies and parents.",
+          "Matches puppies to families by temperament."
+        ],
+        "healthGuarantee": null,
+        "earlyRaising": "Early Neurological Stimulation (ENS), Early Scent Introduction and Puppy Culture principles.",
+        "littersPerYear": null,
+        "memberships": []
+      },
+      "redFlags": [
+        "Current parents' registered names and OFA records are not published.",
+        "Page still describes the litter as expected during Thanksgiving week 2026.",
+        "Brenlee's linked portfolio page returned 404.",
+        "Deposit and health guarantee terms not found."
+      ],
+      "shipping": {
+        "display": "Local pickup possible: Waddell is in the Phoenix area. The breeder invites visits.",
+        "offered": null,
+        "phoenixConfirmed": false,
+        "cost": null
+      },
+      "contact": {
+        "name": "Sam & Branden Robertson",
+        "email": null,
+        "phone": "(480) 255-9312",
+        "url": "https://www.sunshinemountainretrievers.com/application",
+        "notes": "Call or text"
+      },
+      "rank": 4,
+      "id": "sunshine-mountain-retrievers",
+      "location": "Waddell, AZ",
+      "coordinatePrecision": "approximate city/area center; not the breeder's address",
+      "distanceMilesFromMesa": 37,
+      "distanceNote": "Approximate straight-line distance from Mesa, Arizona",
+      "url": "https://www.sunshinemountainretrievers.com/services-5",
+      "ofaLinks": [],
+      "photos": [
+        {
+          "path": "photos/sunshine-mountain-retrievers/01-puppy.jpg",
+          "subject": "puppy",
+          "caption": "Puppy shown on Sunshine Mountain available puppies page; litter not identified",
+          "sourcePageUrl": "https://www.sunshinemountainretrievers.com/services-5",
+          "imageUrl": "https://static.wixstatic.com/media/11062b_9c9b35a38a52402da7fbb5ef49daaaba~mv2.jpg",
+          "width": 933,
+          "height": 1400
+        },
+        {
+          "path": "photos/sunshine-mountain-retrievers/02-puppy.jpg",
+          "subject": "puppy",
+          "caption": "Puppy shown on Sunshine Mountain available puppies page; litter not identified",
+          "sourcePageUrl": "https://www.sunshinemountainretrievers.com/services-5",
+          "imageUrl": "https://static.wixstatic.com/media/11062b_685317ca42f54b7bb2209c9d3d105643~mv2.jpg",
+          "width": 1400,
+          "height": 887
+        },
+        {
+          "path": "photos/sunshine-mountain-retrievers/03-dam.jpg",
+          "subject": "dam",
+          "caption": "Brenlee - dam",
+          "sourcePageUrl": "https://www.sunshinemountainretrievers.com/portfolio",
+          "imageUrl": "https://static.wixstatic.com/media/0d8f42_d217b2c2e4174800a1d7cf29f4166cee~mv2.jpg",
+          "width": 1400,
+          "height": 1050
+        },
+        {
+          "path": "photos/sunshine-mountain-retrievers/04-puppy.jpg",
+          "subject": "puppy",
+          "caption": "Puppy shown on Sunshine Mountain homepage; litter not identified",
+          "sourcePageUrl": "https://www.sunshinemountainretrievers.com/",
+          "imageUrl": "https://static.wixstatic.com/media/0d8f42_2d4e445852c243acbf7cad7255d47742~mv2.jpg",
+          "width": 1138,
+          "height": 1400
+        },
+        {
+          "path": "photos/sunshine-mountain-retrievers/05-puppy.jpg",
+          "subject": "puppy",
+          "caption": "Puppy shown on Sunshine Mountain homepage; litter not identified",
+          "sourcePageUrl": "https://www.sunshinemountainretrievers.com/",
+          "imageUrl": "https://static.wixstatic.com/media/0d8f42_b66d92c2bac944ec87cc5e549bebb039~mv2.jpg",
+          "width": 1050,
+          "height": 1400
+        },
+        {
+          "path": "photos/sunshine-mountain-retrievers/06-puppy.jpg",
+          "subject": "puppy",
+          "caption": "Puppy shown on Sunshine Mountain homepage; litter not identified",
+          "sourcePageUrl": "https://www.sunshinemountainretrievers.com/",
+          "imageUrl": "https://static.wixstatic.com/media/0d8f42_c3a15bb052c647b6a86903f0e73a2ec0~mv2.jpg",
+          "width": 1050,
+          "height": 1400
+        }
+      ],
+      "photoPaths": [
+        "photos/sunshine-mountain-retrievers/01-puppy.jpg",
+        "photos/sunshine-mountain-retrievers/02-puppy.jpg",
+        "photos/sunshine-mountain-retrievers/03-dam.jpg",
+        "photos/sunshine-mountain-retrievers/04-puppy.jpg",
+        "photos/sunshine-mountain-retrievers/05-puppy.jpg",
+        "photos/sunshine-mountain-retrievers/06-puppy.jpg"
+      ],
+      "photoCount": 6,
+      "source": "Breeder website",
+      "checkedDate": "2026-12-29",
+      "litter": {
+        "id": "sun-gabe-brenlee",
+        "sire": "Gabe",
+        "dam": "Brenlee",
+        "birthDate": null,
+        "birthStatus": "Birth not confirmed on page",
+        "goHomeDate": null,
+        "eightWeeksDate": null,
+        "availability": "5 spots available",
+        "color": "Golden and light golden",
+        "puppyCount": null,
+        "maleCount": null,
+        "femaleCount": null,
+        "puppies": [],
+        "notes": "Expected Thanksgiving week 2026; go-home mid-to-late January 2027, depending on birth date."
+      },
+      "coverPhoto": "photos/sunshine-mountain-retrievers/01-puppy.jpg",
+      "photoNotes": "Dam photo and general puppy photos; no confirmed sire photo or confirmed photo of this specific litter."
+    },
+    {
+      "slug": "sdg-goldens",
+      "breeder": "SDG Goldens",
+      "city": "Carthage",
+      "state": "MO",
+      "lat": 37.17645,
+      "lng": -94.31022,
+      "southwest": false,
+      "colorMatch": "English Cream",
+      "summary": "English Cream litters ready in early January, with owner-delivered in-cabin flights; parent health records were not verified.",
+      "links": {
+        "website": "https://www.sdggoldens.com/",
+        "litter": "https://www.sdggoldens.com/available-puppies",
+        "reservations": "https://www.sdggoldens.com/reservation-information",
+        "parents": "https://www.sdggoldens.com/sires-and-dams",
+        "contact": "https://www.sdggoldens.com/contact-us"
+      },
+      "registration": {
+        "akc": "AKC-registered pets unless full registration is agreed",
+        "kcFci": "Parents registered with their countries' registries as well as AKC; specific KC/FCI registration not stated",
+        "lineage": "Imported dogs from Serbia and Bulgaria"
+      },
+      "litters": [
+        {
+          "id": "sdg-dolly",
+          "sire": null,
+          "dam": "Dolly",
+          "birthDate": "2026-11-12",
+          "birthStatus": "born",
+          "goHomeDate": "2027-01-07",
+          "eightWeeksDate": "2027-01-07",
+          "availability": "Individual availability not listed",
+          "color": "English Cream",
+          "puppyCount": 8,
+          "maleCount": null,
+          "femaleCount": null,
+          "puppies": [
+            {
+              "name": "Topaz",
+              "sex": "male",
+              "color": "English Cream",
+              "availability": "unknown"
+            },
+            {
+              "name": "Amethyst",
+              "sex": "female",
+              "color": "English Cream",
+              "availability": "unknown"
+            }
+          ],
+          "notes": null,
+          "name": "Dolly's Precious Gems"
+        },
+        {
+          "id": "sdg-reba",
+          "sire": null,
+          "dam": "Reba",
+          "birthDate": "2026-11-13",
+          "birthStatus": "born",
+          "goHomeDate": "2027-01-08",
+          "eightWeeksDate": "2027-01-08",
+          "availability": "Individual availability not listed",
+          "color": "English Cream",
+          "puppyCount": 8,
+          "maleCount": null,
+          "femaleCount": null,
+          "puppies": [
+            {
+              "name": "Crisp",
+              "sex": null,
+              "color": "English Cream",
+              "availability": "unknown"
+            }
+          ],
+          "notes": null,
+          "name": "Reba's Fall Blessings"
+        },
+        {
+          "id": "sdg-patsy",
+          "sire": null,
+          "dam": "Patsy",
+          "birthDate": null,
+          "birthStatus": "Due November 19, 2026; birth date not stated",
+          "goHomeDate": null,
+          "eightWeeksDate": null,
+          "availability": "Photos are posted; exact birth date and availability not listed",
+          "color": "English Cream",
+          "puppyCount": null,
+          "maleCount": null,
+          "femaleCount": null,
+          "puppies": [],
+          "notes": null,
+          "name": "Patsy's 100 Acre Wood Litter",
+          "dueDate": "2026-11-19"
+        }
+      ],
+      "availability": {
+        "status": "unclear",
+        "display": "Page mentions an available puppy and future reservations; exact remaining puppies are not listed",
+        "goHomeDate": "2027-01-07",
+        "goHomeDisplay": "Early January 2027"
+      },
+      "price": {
+        "amount": 3500,
+        "min": 3500,
+        "max": 3500,
+        "currency": "USD",
+        "display": "$3,500 at 8 weeks; more with additional training",
+        "options": []
+      },
+      "deposit": {
+        "amount": 500,
+        "currency": "USD",
+        "display": "$500 non-refundable reservation fee, applied to the purchase price",
+        "refundable": false
+      },
+      "parents": [
+        {
+          "role": "sire",
+          "name": null,
+          "registeredName": null,
+          "akcNumber": null,
+          "birthDate": null,
+          "ofaUrl": null,
+          "ofaSearchUrl": null,
+          "verificationStatus": "unverified",
+          "verified": {
+            "hips": null,
+            "elbows": null,
+            "eyes": null,
+            "heart": null,
+            "dna": {},
+            "chic": null,
+            "tests": []
+          },
+          "claimed": [
+            "OFA hips, elbows, hearts and eyes, and genetic testing through Embark or AKC DNA."
+          ]
+        },
+        {
+          "role": "dam",
+          "name": "Dolly",
+          "registeredName": null,
+          "akcNumber": null,
+          "birthDate": null,
+          "ofaUrl": null,
+          "ofaSearchUrl": null,
+          "verificationStatus": "unverified",
+          "verified": {
+            "hips": null,
+            "elbows": null,
+            "eyes": null,
+            "heart": null,
+            "dna": {},
+            "chic": null,
+            "tests": []
+          },
+          "claimed": [
+            "OFA hips, elbows, hearts and eyes, and genetic testing through Embark or AKC DNA."
+          ]
+        },
+        {
+          "role": "dam",
+          "name": "Reba",
+          "registeredName": null,
+          "akcNumber": null,
+          "birthDate": null,
+          "ofaUrl": null,
+          "ofaSearchUrl": null,
+          "verificationStatus": "unverified",
+          "verified": {
+            "hips": null,
+            "elbows": null,
+            "eyes": null,
+            "heart": null,
+            "dna": {},
+            "chic": null,
+            "tests": []
+          },
+          "claimed": [
+            "OFA hips, elbows, hearts and eyes, and genetic testing through Embark or AKC DNA."
+          ]
+        },
+        {
+          "role": "dam",
+          "name": "Patsy",
+          "registeredName": null,
+          "akcNumber": null,
+          "birthDate": null,
+          "ofaUrl": null,
+          "ofaSearchUrl": null,
+          "verificationStatus": "unverified",
+          "verified": {
+            "hips": null,
+            "elbows": null,
+            "eyes": null,
+            "heart": null,
+            "dna": {},
+            "chic": null,
+            "tests": []
+          },
+          "claimed": [
+            "OFA hips, elbows, hearts and eyes, and genetic testing through Embark or AKC DNA."
+          ]
+        }
+      ],
+      "health": {
+        "summary": "Breeder claims OFA and genetic testing for all breeding dogs. Sires for these litters are not named, and no parent records were verified.",
+        "verification": "unverified",
+        "claimed": [
+          "OFA hips, elbows, hearts and eyes, and genetic testing through Embark or AKC DNA."
+        ],
+        "notes": []
+      },
+      "reputation": {
+        "notes": [
+          "Family home with five children; requires a phone call with owner Sarah Cochran before reserving.",
+          "Includes online training courses.",
+          "Two-year health guarantee."
+        ],
+        "healthGuarantee": "2-year health guarantee",
+        "earlyRaising": "Puppy Culture, ENS and ESI.",
+        "littersPerYear": null,
+        "memberships": []
+      },
+      "redFlags": [
+        "Sires of the current litters are not identified on the reviewed pages.",
+        "Three litters at the same time, at least 16 puppies from the two confirmed births.",
+        "$500 deposit is non-refundable.",
+        "Availability is unclear."
+      ],
+      "shipping": {
+        "display": "Sarah offers paid in-cabin flight delivery to a major airport near the buyer, or paid ground delivery to the home. No cargo shipping and no third-party flight nannies. Phoenix is not named specifically.",
+        "offered": true,
+        "phoenixConfirmed": false,
+        "cost": "Additional delivery fees; amount not listed"
+      },
+      "contact": {
+        "name": "Sarah Cochran",
+        "email": "sdggoldens@gmail.com",
+        "phone": "816-588-1349",
+        "url": "https://www.sdggoldens.com/contact-us",
+        "notes": null
+      },
+      "rank": 5,
+      "id": "sdg-goldens",
+      "location": "Carthage, MO",
+      "coordinatePrecision": "approximate city/area center; not the breeder's address",
+      "distanceMilesFromMesa": 1020,
+      "distanceNote": "Approximate straight-line distance from Mesa, Arizona",
+      "url": "https://www.sdggoldens.com/available-puppies",
+      "ofaLinks": [],
+      "photos": [
+        {
+          "path": "photos/sdg-goldens/01-puppy.jpg",
+          "subject": "puppy",
+          "caption": "Topaz - male puppy from Dolly's Precious Gems litter, at 2 weeks",
+          "sourcePageUrl": "https://www.sdggoldens.com/available-puppies",
+          "imageUrl": "https://static.wixstatic.com/media/4fdf63_002335acd31e4e7bb52321fc1c5a0fff~mv2.jpg",
+          "width": 1400,
+          "height": 1399
+        },
+        {
+          "path": "photos/sdg-goldens/02-puppy.jpg",
+          "subject": "puppy",
+          "caption": "Topaz - male puppy from Dolly's Precious Gems litter, at 0 days",
+          "sourcePageUrl": "https://www.sdggoldens.com/available-puppies",
+          "imageUrl": "https://static.wixstatic.com/media/4fdf63_e9d5c7ebf6f64316889ade1171bb0c81~mv2.jpg",
+          "width": 1400,
+          "height": 1400
+        },
+        {
+          "path": "photos/sdg-goldens/03-puppy.jpg",
+          "subject": "puppy",
+          "caption": "Amethyst - female puppy from Dolly's Precious Gems litter, at 0 days",
+          "sourcePageUrl": "https://www.sdggoldens.com/available-puppies",
+          "imageUrl": "https://static.wixstatic.com/media/4fdf63_6975133c10224bf681787be87e1a27d0~mv2.jpg",
+          "width": 1400,
+          "height": 1397
+        },
+        {
+          "path": "photos/sdg-goldens/04-puppy.jpg",
+          "subject": "puppy",
+          "caption": "Crisp - puppy from Reba's Fall Blessings litter, at 2 weeks",
+          "sourcePageUrl": "https://www.sdggoldens.com/available-puppies",
+          "imageUrl": "https://static.wixstatic.com/media/4fdf63_61300f0c21d749f1a212c9cb94ca9d61~mv2.jpg",
+          "width": 1400,
+          "height": 1400
+        },
+        {
+          "path": "photos/sdg-goldens/05-puppy.jpg",
+          "subject": "puppy",
+          "caption": "Crisp - puppy from Reba's Fall Blessings litter, at 0 days",
+          "sourcePageUrl": "https://www.sdggoldens.com/available-puppies",
+          "imageUrl": "https://static.wixstatic.com/media/4fdf63_fafdf3c86fd0460c93e742ec086cbf6f~mv2.jpg",
+          "width": 1391,
+          "height": 1400
+        },
+        {
+          "path": "photos/sdg-goldens/06-dam.jpg",
+          "subject": "dam",
+          "caption": "Reba - dam (two dogs pictured; breeder's image description identifies Reba)",
+          "sourcePageUrl": "https://www.sdggoldens.com/sires-and-dams",
+          "imageUrl": "https://static.wixstatic.com/media/4fdf63_f5bc5333606d4b11ab74fecdd372d8c8~mv2.jpg",
+          "width": 1363,
+          "height": 1387
+        },
+        {
+          "path": "photos/sdg-goldens/07-dam.jpg",
+          "subject": "dam",
+          "caption": "Dolly - dam",
+          "sourcePageUrl": "https://www.sdggoldens.com/sires-and-dams",
+          "imageUrl": "https://static.wixstatic.com/media/4fdf63_9f88c4730d6840df98521ab44493f112~mv2.jpg",
+          "width": 755,
+          "height": 1400
+        },
+        {
+          "path": "photos/sdg-goldens/08-dam.jpg",
+          "subject": "dam",
+          "caption": "Patsy - dam (position on breeder's page corresponds to Patsy's profile)",
+          "sourcePageUrl": "https://www.sdggoldens.com/sires-and-dams",
+          "imageUrl": "https://static.wixstatic.com/media/4fdf63_d89331ce31544d219a6a6941e0075273~mv2.jpg",
+          "width": 1003,
+          "height": 1400
+        },
+        {
+          "path": "photos/sdg-goldens/09-adult-dog.jpg",
+          "subject": "adult dog",
+          "caption": "Willie - SDG stud; the breeder does not identify him as the sire of a specific current litter",
+          "sourcePageUrl": "https://www.sdggoldens.com/sires-and-dams",
+          "imageUrl": "https://static.wixstatic.com/media/4fdf63_02c1c211f01548b2a8b071c1276d4911~mv2.jpg",
+          "width": 646,
+          "height": 878
+        }
+      ],
+      "photoPaths": [
+        "photos/sdg-goldens/01-puppy.jpg",
+        "photos/sdg-goldens/02-puppy.jpg",
+        "photos/sdg-goldens/03-puppy.jpg",
+        "photos/sdg-goldens/04-puppy.jpg",
+        "photos/sdg-goldens/05-puppy.jpg",
+        "photos/sdg-goldens/06-dam.jpg",
+        "photos/sdg-goldens/07-dam.jpg",
+        "photos/sdg-goldens/08-dam.jpg",
+        "photos/sdg-goldens/09-adult-dog.jpg"
+      ],
+      "photoCount": 9,
+      "source": "Breeder website",
+      "checkedDate": "2026-12-29",
+      "litter": {
+        "id": "sdg-dolly",
+        "sire": null,
+        "dam": "Dolly",
+        "birthDate": "2026-11-12",
+        "birthStatus": "born",
+        "goHomeDate": "2027-01-07",
+        "eightWeeksDate": "2027-01-07",
+        "availability": "Individual availability not listed",
+        "color": "English Cream",
+        "puppyCount": 8,
+        "maleCount": null,
+        "femaleCount": null,
+        "puppies": [
+          {
+            "name": "Topaz",
+            "sex": "male",
+            "color": "English Cream",
+            "availability": "unknown"
+          },
+          {
+            "name": "Amethyst",
+            "sex": "female",
+            "color": "English Cream",
+            "availability": "unknown"
+          }
+        ],
+        "notes": null,
+        "name": "Dolly's Precious Gems"
+      },
+      "coverPhoto": "photos/sdg-goldens/01-puppy.jpg",
+      "photoNotes": "Includes puppies and dams; sires of the current litters are not named."
+    },
+    {
+      "slug": "alamo-ranch-goldens",
+      "breeder": "Alamo Ranch Goldens",
+      "city": "San Antonio",
+      "state": "TX",
+      "lat": 29.42412,
+      "lng": -98.49363,
+      "southwest": true,
+      "colorMatch": "English Cream",
+      "summary": "Two male English Cream puppies remain, but the listed pickup date is before eight weeks and OFA shows the sire carries ichthyosis.",
+      "links": {
+        "website": "https://www.alamoranchgoldens.com/",
+        "litter": "https://www.alamoranchgoldens.com/litter"
+      },
+      "registration": {
+        "akc": "Full AKC registration",
+        "kcFci": null,
+        "lineage": "Dam from European lines; sire from American show and field lines"
+      },
+      "litters": [
+        {
+          "id": "al-masha",
+          "sire": "Macchiato",
+          "dam": "Masha",
+          "birthDate": "2026-12-01",
+          "birthStatus": "born",
+          "goHomeDate": "2027-01-23",
+          "eightWeeksDate": "2027-01-26",
+          "availability": "2 male puppies available; all females reserved",
+          "color": "English Cream",
+          "puppyCount": 8,
+          "maleCount": 4,
+          "femaleCount": 4,
+          "puppies": [
+            {
+              "name": "Red Boy",
+              "sex": "male",
+              "color": "English Cream",
+              "availability": "available"
+            },
+            {
+              "name": "Green Boy",
+              "sex": "male",
+              "color": "English Cream",
+              "availability": "available"
+            },
+            {
+              "name": "Navy Boy",
+              "sex": "male",
+              "color": "English Cream",
+              "availability": "reserved"
+            },
+            {
+              "name": "Blue Boy",
+              "sex": "male",
+              "color": "English Cream",
+              "availability": "reserved"
+            },
+            {
+              "name": "Yellow Girl",
+              "sex": "female",
+              "color": "English Cream",
+              "availability": "reserved"
+            },
+            {
+              "name": "Orange Girl",
+              "sex": "female",
+              "color": "English Cream",
+              "availability": "reserved"
+            },
+            {
+              "name": "Pink Girl",
+              "sex": "female",
+              "color": "English Cream",
+              "availability": "reserved"
+            },
+            {
+              "name": "Light Pink Girl",
+              "sex": "female",
+              "color": "English Cream",
+              "availability": "reserved"
+            }
+          ],
+          "notes": "January 23, 2027 is 53 days after birth. The puppies turn eight weeks old on January 26, 2027."
+        }
+      ],
+      "availability": {
+        "status": "available",
+        "display": "Red Boy and Green Boy available",
+        "goHomeDate": "2027-01-23",
+        "goHomeDisplay": "January 23, 2027 (before 8 weeks)"
+      },
+      "price": {
+        "amount": 3500,
+        "min": 3500,
+        "max": 3500,
+        "currency": "USD",
+        "display": "$3,500",
+        "options": []
+      },
+      "deposit": {
+        "amount": 500,
+        "currency": "USD",
+        "display": "$500 non-refundable deposit, accepted after availability is confirmed and a contract is signed",
+        "refundable": false
+      },
+      "parents": [
+        {
+          "role": "sire",
+          "name": "Macchiato",
+          "registeredName": "ALAMO'S MACCHIATO WITH CREAM",
+          "akcNumber": "SS12670603",
+          "birthDate": "2019-06-05",
+          "ofaUrl": "https://ofa.org/advanced-search/?appnum=2541329",
+          "ofaSearchUrl": null,
+          "verificationStatus": "verified_on_ofa",
+          "verified": {
+            "hips": null,
+            "elbows": {
+              "test": "ELBOW",
+              "testDate": "2024-04-18",
+              "result": "NORMAL",
+              "ageMonths": 58,
+              "ofaNumber": "GR-EL65313M58-C-VPI",
+              "status": "verified"
+            },
+            "eyes": {
+              "test": "EYES",
+              "testDate": "2024-04-26",
+              "result": "NORMAL W/BO\nC1: Corneal Dystrophy - Epithelial/Stromal\nD1b: Uveal Cyst-Single",
+              "ageMonths": 58,
+              "ofaNumber": "GR-EYE34295/58M-VPI",
+              "status": "verified",
+              "expires": "2025-04-26",
+              "currentAsOfResearch": false
+            },
+            "heart": null,
+            "dna": {
+              "CONGENITAL MYASTHENIC SYNDROME": {
+                "test": "CONGENITAL MYASTHENIC SYNDROME",
+                "testDate": "2024-03-05",
+                "result": "CLEAR/NORMAL",
+                "ageMonths": 57,
+                "ofaNumber": "GR-CMS528/57M-PI",
+                "status": "verified"
+              },
+              "DEGENERATIVE MYELOPATHY": {
+                "test": "DEGENERATIVE MYELOPATHY",
+                "testDate": "2024-03-05",
+                "result": "CLEAR/NORMAL",
+                "ageMonths": 57,
+                "ofaNumber": "GR-DM2814/57M-PI",
+                "status": "verified"
+              },
+              "GOLDEN RETRIEVER NEURONAL CEROID LIPOFUSCINOSIS (NCL)": {
+                "test": "GOLDEN RETRIEVER NEURONAL CEROID LIPOFUSCINOSIS (NCL)",
+                "testDate": "2024-03-05",
+                "result": "CLEAR/NORMAL",
+                "ageMonths": 57,
+                "ofaNumber": "GR-CL5-4007/57M-PI",
+                "status": "verified"
+              },
+              "GR1 PROGRESSIVE RETINAL ATROPHY": {
+                "test": "GR1 PROGRESSIVE RETINAL ATROPHY",
+                "testDate": "2024-03-05",
+                "result": "CLEAR/NORMAL",
+                "ageMonths": 57,
+                "ofaNumber": "GR-GR1-3113/57M-PI",
+                "status": "verified"
+              },
+              "GR2 PROGRESSIVE RETINAL ATROPHY": {
+                "test": "GR2 PROGRESSIVE RETINAL ATROPHY",
+                "testDate": "2024-03-05",
+                "result": "CLEAR/NORMAL",
+                "ageMonths": 57,
+                "ofaNumber": "GR-GR2-2945/57M-PI",
+                "status": "verified"
+              },
+              "ICHTHYOSIS": {
+                "test": "ICHTHYOSIS",
+                "testDate": "2024-03-05",
+                "result": "CARRIER",
+                "ageMonths": 57,
+                "ofaNumber": "GR-ICH3226/57M-PI-CAR",
+                "status": "verified"
+              },
+              "MUSCULAR DYSTROPHY": {
+                "test": "MUSCULAR DYSTROPHY",
+                "testDate": "2024-03-05",
+                "result": "CLEAR/NORMAL",
+                "ageMonths": 57,
+                "ofaNumber": "GR-MD1214/57M-PI",
+                "status": "verified"
+              },
+              "OSTEOGENESIS IMPERFECTA": {
+                "test": "OSTEOGENESIS IMPERFECTA",
+                "testDate": "2024-03-05",
+                "result": "CLEAR/NORMAL",
+                "ageMonths": 57,
+                "ofaNumber": "GR-OI162/57M-PI",
+                "status": "verified"
+              },
+              "PROGRESSIVE RETINAL ATROPHY": {
+                "test": "PROGRESSIVE RETINAL ATROPHY",
+                "testDate": "2024-03-05",
+                "result": "prcd-PRA CLEAR/NORMAL",
+                "ageMonths": 57,
+                "ofaNumber": "GR-PRA3116/57M-PI",
+                "status": "verified"
+              },
+              "RETINAL DYSPLASIA/OPTIC NERVE HYPOPLASIA": {
+                "test": "RETINAL DYSPLASIA/OPTIC NERVE HYPOPLASIA",
+                "testDate": "2024-03-05",
+                "result": "CLEAR/NORMAL",
+                "ageMonths": 57,
+                "ofaNumber": "GR-RDO109/57M-PI",
+                "status": "verified"
+              }
+            },
+            "chic": null,
+            "tests": [
+              {
+                "test": "CONGENITAL MYASTHENIC SYNDROME",
+                "testDate": "2024-03-05",
+                "result": "CLEAR/NORMAL",
+                "ageMonths": 57,
+                "ofaNumber": "GR-CMS528/57M-PI",
+                "status": "verified"
+              },
+              {
+                "test": "DEGENERATIVE MYELOPATHY",
+                "testDate": "2024-03-05",
+                "result": "CLEAR/NORMAL",
+                "ageMonths": 57,
+                "ofaNumber": "GR-DM2814/57M-PI",
+                "status": "verified"
+              },
+              {
+                "test": "GOLDEN RETRIEVER NEURONAL CEROID LIPOFUSCINOSIS (NCL)",
+                "testDate": "2024-03-05",
+                "result": "CLEAR/NORMAL",
+                "ageMonths": 57,
+                "ofaNumber": "GR-CL5-4007/57M-PI",
+                "status": "verified"
+              },
+              {
+                "test": "GR1 PROGRESSIVE RETINAL ATROPHY",
+                "testDate": "2024-03-05",
+                "result": "CLEAR/NORMAL",
+                "ageMonths": 57,
+                "ofaNumber": "GR-GR1-3113/57M-PI",
+                "status": "verified"
+              },
+              {
+                "test": "GR2 PROGRESSIVE RETINAL ATROPHY",
+                "testDate": "2024-03-05",
+                "result": "CLEAR/NORMAL",
+                "ageMonths": 57,
+                "ofaNumber": "GR-GR2-2945/57M-PI",
+                "status": "verified"
+              },
+              {
+                "test": "ICHTHYOSIS",
+                "testDate": "2024-03-05",
+                "result": "CARRIER",
+                "ageMonths": 57,
+                "ofaNumber": "GR-ICH3226/57M-PI-CAR",
+                "status": "verified"
+              },
+              {
+                "test": "MUSCULAR DYSTROPHY",
+                "testDate": "2024-03-05",
+                "result": "CLEAR/NORMAL",
+                "ageMonths": 57,
+                "ofaNumber": "GR-MD1214/57M-PI",
+                "status": "verified"
+              },
+              {
+                "test": "OSTEOGENESIS IMPERFECTA",
+                "testDate": "2024-03-05",
+                "result": "CLEAR/NORMAL",
+                "ageMonths": 57,
+                "ofaNumber": "GR-OI162/57M-PI",
+                "status": "verified"
+              },
+              {
+                "test": "PROGRESSIVE RETINAL ATROPHY",
+                "testDate": "2024-03-05",
+                "result": "prcd-PRA CLEAR/NORMAL",
+                "ageMonths": 57,
+                "ofaNumber": "GR-PRA3116/57M-PI",
+                "status": "verified"
+              },
+              {
+                "test": "RETINAL DYSPLASIA/OPTIC NERVE HYPOPLASIA",
+                "testDate": "2024-03-05",
+                "result": "CLEAR/NORMAL",
+                "ageMonths": 57,
+                "ofaNumber": "GR-RDO109/57M-PI",
+                "status": "verified"
+              },
+              {
+                "test": "ELBOW",
+                "testDate": "2024-04-18",
+                "result": "NORMAL",
+                "ageMonths": 58,
+                "ofaNumber": "GR-EL65313M58-C-VPI",
+                "status": "verified"
+              },
+              {
+                "test": "EYES",
+                "testDate": "2024-04-26",
+                "result": "NORMAL W/BO\nC1: Corneal Dystrophy - Epithelial/Stromal\nD1b: Uveal Cyst-Single",
+                "ageMonths": 58,
+                "ofaNumber": "GR-EYE34295/58M-VPI",
+                "status": "verified"
+              }
+            ]
+          },
+          "claimed": [
+            "DNA cleared and hips cleared by PennHIP."
+          ]
+        },
+        {
+          "role": "dam",
+          "name": "Masha",
+          "registeredName": "Alamo K9's Mesmerizing Masha",
+          "akcNumber": null,
+          "birthDate": null,
+          "ofaUrl": null,
+          "ofaSearchUrl": null,
+          "verificationStatus": "unverified",
+          "verified": {
+            "hips": null,
+            "elbows": null,
+            "eyes": null,
+            "heart": null,
+            "dna": {},
+            "chic": null,
+            "tests": []
+          },
+          "claimed": [
+            "DNA cleared and hips cleared by PennHIP."
+          ]
+        }
+      ],
+      "health": {
+        "summary": "Partial verification only. No PennHIP reports were reviewed.",
+        "verification": "partial",
+        "claimed": [
+          "Both parents are AKC registered, DNA cleared and have hips cleared by PennHIP."
+        ],
+        "notes": [
+          "Macchiato is an ichthyosis carrier on OFA. Breeding a carrier to a tested clear dog does not produce affected puppies, but Masha's result is unknown.",
+          "No OFA hip or heart record for Macchiato; his April 2024 eye exam noted corneal dystrophy and a single uveal cyst.",
+          "No OFA match found for Masha."
+        ]
+      },
+      "reputation": {
+        "notes": [
+          "Small family program in San Antonio; puppies raised in the home.",
+          "Offers phone or FaceTime calls; signs the contract before taking a deposit."
+        ],
+        "healthGuarantee": null,
+        "earlyRaising": "Home socialization; specific ENS or Puppy Culture program not stated.",
+        "littersPerYear": null,
+        "memberships": []
+      },
+      "redFlags": [
+        "Go-home date is three days before the puppies are eight weeks old.",
+        "Breeder describes both parents as 'DNA cleared', while OFA lists the sire as an ichthyosis carrier.",
+        "Dam's health testing could not be independently verified.",
+        "Non-refundable deposit."
+      ],
+      "shipping": {
+        "display": "Pickup is in San Antonio, Texas. No delivery to Phoenix is listed.",
+        "offered": false,
+        "phoenixConfirmed": false,
+        "cost": null
+      },
+      "contact": {
+        "name": null,
+        "email": "alamoranchgoldens@gmail.com",
+        "phone": null,
+        "url": "https://www.alamoranchgoldens.com/litter",
+        "notes": null
+      },
+      "rank": 6,
+      "id": "alamo-ranch-goldens",
+      "location": "San Antonio, TX",
+      "coordinatePrecision": "approximate city/area center; not the breeder's address",
+      "distanceMilesFromMesa": 833,
+      "distanceNote": "Approximate straight-line distance from Mesa, Arizona",
+      "url": "https://www.alamoranchgoldens.com/litter",
+      "ofaLinks": [
+        {
+          "dog": "Macchiato",
+          "role": "sire",
+          "url": "https://ofa.org/advanced-search/?appnum=2541329"
+        }
+      ],
+      "photos": [
+        {
+          "path": "photos/alamo-ranch-goldens/01-puppy.jpg",
+          "subject": "puppy",
+          "caption": "Green Boy - available male puppy",
+          "sourcePageUrl": "https://www.alamoranchgoldens.com/",
+          "imageUrl": "https://www.alamoranchgoldens.com/images/green-boy-front-dec28.jpeg",
+          "width": 1050,
+          "height": 1400
+        },
+        {
+          "path": "photos/alamo-ranch-goldens/02-puppy.jpg",
+          "subject": "puppy",
+          "caption": "Red Boy - available male puppy",
+          "sourcePageUrl": "https://www.alamoranchgoldens.com/",
+          "imageUrl": "https://www.alamoranchgoldens.com/images/red-boy-front-dec28.jpeg",
+          "width": 1050,
+          "height": 1400
+        },
+        {
+          "path": "photos/alamo-ranch-goldens/03-dam-and-puppies.jpg",
+          "subject": "dam and puppies",
+          "caption": "Masha with her puppies",
+          "sourcePageUrl": "https://www.alamoranchgoldens.com/litter",
+          "imageUrl": "https://www.alamoranchgoldens.com/media/391ae4a7-3179-4d1f-b24d-dc678cd9bfe1",
+          "width": 1017,
+          "height": 1400
+        },
+        {
+          "path": "photos/alamo-ranch-goldens/04-sire.jpg",
+          "subject": "sire",
+          "caption": "Macchiato - sire",
+          "sourcePageUrl": "https://www.alamoranchgoldens.com/",
+          "imageUrl": "https://www.alamoranchgoldens.com/images/c3af9434eb6863c84b1f.webp",
+          "width": 365,
+          "height": 365
+        },
+        {
+          "path": "photos/alamo-ranch-goldens/05-dam.jpg",
+          "subject": "dam",
+          "caption": "Masha - dam",
+          "sourcePageUrl": "https://www.alamoranchgoldens.com/",
+          "imageUrl": "https://www.alamoranchgoldens.com/images/dcf373ca9da3adbf7715.webp",
+          "width": 730,
+          "height": 730
+        }
+      ],
+      "photoPaths": [
+        "photos/alamo-ranch-goldens/01-puppy.jpg",
+        "photos/alamo-ranch-goldens/02-puppy.jpg",
+        "photos/alamo-ranch-goldens/03-dam-and-puppies.jpg",
+        "photos/alamo-ranch-goldens/04-sire.jpg",
+        "photos/alamo-ranch-goldens/05-dam.jpg"
+      ],
+      "photoCount": 5,
+      "source": "Breeder website",
+      "checkedDate": "2026-12-29",
+      "litter": {
+        "id": "al-masha",
+        "sire": "Macchiato",
+        "dam": "Masha",
+        "birthDate": "2026-12-01",
+        "birthStatus": "born",
+        "goHomeDate": "2027-01-23",
+        "eightWeeksDate": "2027-01-26",
+        "availability": "2 male puppies available; all females reserved",
+        "color": "English Cream",
+        "puppyCount": 8,
+        "maleCount": 4,
+        "femaleCount": 4,
+        "puppies": [
+          {
+            "name": "Red Boy",
+            "sex": "male",
+            "color": "English Cream",
+            "availability": "available"
+          },
+          {
+            "name": "Green Boy",
+            "sex": "male",
+            "color": "English Cream",
+            "availability": "available"
+          },
+          {
+            "name": "Navy Boy",
+            "sex": "male",
+            "color": "English Cream",
+            "availability": "reserved"
+          },
+          {
+            "name": "Blue Boy",
+            "sex": "male",
+            "color": "English Cream",
+            "availability": "reserved"
+          },
+          {
+            "name": "Yellow Girl",
+            "sex": "female",
+            "color": "English Cream",
+            "availability": "reserved"
+          },
+          {
+            "name": "Orange Girl",
+            "sex": "female",
+            "color": "English Cream",
+            "availability": "reserved"
+          },
+          {
+            "name": "Pink Girl",
+            "sex": "female",
+            "color": "English Cream",
+            "availability": "reserved"
+          },
+          {
+            "name": "Light Pink Girl",
+            "sex": "female",
+            "color": "English Cream",
+            "availability": "reserved"
+          }
+        ],
+        "notes": "January 23, 2027 is 53 days after birth. The puppies turn eight weeks old on January 26, 2027."
+      },
+      "coverPhoto": "photos/alamo-ranch-goldens/01-puppy.jpg",
+      "photoNotes": "Includes puppies, sire and dam."
+    },
+    {
+      "slug": "white-sand-english-goldens",
+      "breeder": "White Sand English Golden Retrievers",
+      "city": "Headland",
+      "state": "AL",
+      "lat": 31.35128,
+      "lng": -85.34216,
+      "southwest": false,
+      "colorMatch": "English Cream",
+      "summary": "Lists an 11-week-old male that may be available now, but gives no birth date or parents for him.",
+      "links": {
+        "website": "https://www.whitesandgoldens.com/",
+        "litter": "https://www.whitesandgoldens.com/puppies",
+        "faq": "https://www.whitesandgoldens.com/faq-s",
+        "reserve": "https://www.whitesandgoldens.com/reserve-a-puppy"
+      },
+      "registration": {
+        "akc": "Limited AKC registration",
+        "kcFci": "FCI health testing mentioned; puppy KC/FCI registration not stated",
+        "lineage": "English champion bloodlines, per breeder"
+      },
+      "litters": [
+        {
+          "id": "ws-finley",
+          "sire": null,
+          "dam": null,
+          "birthDate": null,
+          "birthStatus": "unknown",
+          "goHomeDate": null,
+          "eightWeeksDate": null,
+          "availability": "Finley is listed as currently available",
+          "color": "English Cream",
+          "puppyCount": null,
+          "maleCount": null,
+          "femaleCount": null,
+          "puppies": [
+            {
+              "name": "Finley",
+              "sex": "male",
+              "color": "English Cream",
+              "availability": "available"
+            }
+          ],
+          "notes": "Listed as 11 weeks old; no birth date or listing update date."
+        }
+      ],
+      "availability": {
+        "status": "available_unconfirmed_date",
+        "display": "Finley, male, listed as 11 weeks old",
+        "goHomeDate": null,
+        "goHomeDisplay": "Listed as currently available"
+      },
+      "price": {
+        "amount": 5500,
+        "min": 5500,
+        "max": 5500,
+        "currency": "USD",
+        "display": "$5,500",
+        "options": []
+      },
+      "deposit": {
+        "amount": 500,
+        "currency": "USD",
+        "display": "$500 non-refundable fee after application approval, applied to the purchase price",
+        "refundable": false
+      },
+      "parents": [
+        {
+          "role": "sire",
+          "name": null,
+          "registeredName": null,
+          "akcNumber": null,
+          "birthDate": null,
+          "ofaUrl": null,
+          "ofaSearchUrl": null,
+          "verificationStatus": "unverified",
+          "verified": {
+            "hips": null,
+            "elbows": null,
+            "eyes": null,
+            "heart": null,
+            "dna": {},
+            "chic": null,
+            "tests": []
+          },
+          "claimed": [
+            "Breeder says its dogs have FCI, BVA and OFA testing; it prefers BVA."
+          ]
+        },
+        {
+          "role": "dam",
+          "name": null,
+          "registeredName": null,
+          "akcNumber": null,
+          "birthDate": null,
+          "ofaUrl": null,
+          "ofaSearchUrl": null,
+          "verificationStatus": "unverified",
+          "verified": {
+            "hips": null,
+            "elbows": null,
+            "eyes": null,
+            "heart": null,
+            "dna": {},
+            "chic": null,
+            "tests": []
+          },
+          "claimed": [
+            "Breeder says its dogs have FCI, BVA and OFA testing; it prefers BVA."
+          ]
+        }
+      ],
+      "health": {
+        "summary": "Finley's parents are not identified, so his parents' clearances could not be checked.",
+        "verification": "unverified",
+        "claimed": [
+          "Breeder says its dogs have FCI, BVA and OFA testing; it prefers BVA."
+        ],
+        "notes": []
+      },
+      "reputation": {
+        "notes": [
+          "Breeder says it has been breeding since 2004 and has traveled to Europe.",
+          "Puppies raised in the home; two-year health guarantee and lifetime support.",
+          "Also breeds Maine Coon cats."
+        ],
+        "healthGuarantee": "Two-year health guarantee",
+        "earlyRaising": "ENS and ESI starting at 3 days.",
+        "littersPerYear": null,
+        "memberships": []
+      },
+      "redFlags": [
+        "Finley's parents, birth date and listing date are missing.",
+        "Highest listed price for a standard puppy among the shortlist.",
+        "Non-refundable $500 payment."
+      ],
+      "shipping": {
+        "display": "A team member can fly in-cabin with the puppy to the nearest airport. Ground transporters are also available. Phoenix is not named specifically.",
+        "offered": true,
+        "phoenixConfirmed": false,
+        "cost": "Round-trip airfare, a puppy ticket and a $695 pet delivery fee for in-cabin delivery"
+      },
+      "contact": {
+        "name": null,
+        "email": "kelly@whitesandgoldens.com",
+        "phone": "(334) 790-7994",
+        "url": "https://www.whitesandgoldens.com/reserve-a-puppy",
+        "notes": "Text preferred"
+      },
+      "rank": 7,
+      "id": "white-sand-english-goldens",
+      "location": "Headland, AL",
+      "coordinatePrecision": "approximate city/area center; not the breeder's address",
+      "distanceMilesFromMesa": 1548,
+      "distanceNote": "Approximate straight-line distance from Mesa, Arizona",
+      "url": "https://www.whitesandgoldens.com/puppies",
+      "ofaLinks": [],
+      "photos": [
+        {
+          "path": "photos/white-sand-english-goldens/01-puppy.jpg",
+          "subject": "puppy",
+          "caption": "White Sand puppies page featured image; not confirmed to be Finley",
+          "sourcePageUrl": "https://www.whitesandgoldens.com/puppies",
+          "imageUrl": "https://static.wixstatic.com/media/767d4f_b954463f60354a75a0187f945e28b2ae~mv2.jpg",
+          "width": 960,
+          "height": 720
+        },
+        {
+          "path": "photos/white-sand-english-goldens/02-puppy.jpg",
+          "subject": "puppy",
+          "caption": "Image on White Sand available puppies page; individual dog not identified",
+          "sourcePageUrl": "https://www.whitesandgoldens.com/puppies",
+          "imageUrl": "https://static.wixstatic.com/media/767d4f_2e64e0803f5e49d3b2d73328acd15045~mv2.png",
+          "width": 498,
+          "height": 542
+        },
+        {
+          "path": "photos/white-sand-english-goldens/03-puppy.jpg",
+          "subject": "puppy",
+          "caption": "Image on White Sand available puppies page; individual dog not identified",
+          "sourcePageUrl": "https://www.whitesandgoldens.com/puppies",
+          "imageUrl": "https://static.wixstatic.com/media/767d4f_090226759672419c8f0166ce09eb46f1~mv2.png",
+          "width": 543,
+          "height": 728
+        },
+        {
+          "path": "photos/white-sand-english-goldens/04-puppy.jpg",
+          "subject": "puppy",
+          "caption": "Image on White Sand available puppies page; individual dog not identified",
+          "sourcePageUrl": "https://www.whitesandgoldens.com/puppies",
+          "imageUrl": "https://static.wixstatic.com/media/767d4f_4cc478e153e24afc98345b5225b53eb9~mv2.png",
+          "width": 544,
+          "height": 695
+        },
+        {
+          "path": "photos/white-sand-english-goldens/05-puppy.jpg",
+          "subject": "puppy",
+          "caption": "Image on White Sand available puppies page; individual dog not identified",
+          "sourcePageUrl": "https://www.whitesandgoldens.com/puppies",
+          "imageUrl": "https://static.wixstatic.com/media/767d4f_90f26f793c514de3b9aa441d6ea4466e~mv2.png",
+          "width": 542,
+          "height": 600
+        },
+        {
+          "path": "photos/white-sand-english-goldens/06-puppy.jpg",
+          "subject": "puppy",
+          "caption": "Image on White Sand available puppies page; individual dog not identified",
+          "sourcePageUrl": "https://www.whitesandgoldens.com/puppies",
+          "imageUrl": "https://static.wixstatic.com/media/767d4f_4178bf67c2194ef0a1e41f92108f909f~mv2.png",
+          "width": 335,
+          "height": 395
+        },
+        {
+          "path": "photos/white-sand-english-goldens/07-adult-dog.jpg",
+          "subject": "adult dog",
+          "caption": "Image on White Sand available puppies page; individual dog not identified",
+          "sourcePageUrl": "https://www.whitesandgoldens.com/puppies",
+          "imageUrl": "https://static.wixstatic.com/media/767d4f_e03ad5dfb1fc417dbc823cf4ead595f6~mv2.png",
+          "width": 340,
+          "height": 417
+        },
+        {
+          "path": "photos/white-sand-english-goldens/08-adult-dog.jpg",
+          "subject": "adult dog",
+          "caption": "Adult Golden Retrievers shown on White Sand our dogs page; not confirmed as Finley's parents",
+          "sourcePageUrl": "https://www.whitesandgoldens.com/our-dogs",
+          "imageUrl": "https://static.wixstatic.com/media/767d4f_cb2879fd517a4a849ae551d9db2ca1c7~mv2.jpg",
+          "width": 960,
+          "height": 943
+        },
+        {
+          "path": "photos/white-sand-english-goldens/09-puppy.jpg",
+          "subject": "puppy",
+          "caption": "White Sand puppy shown on the breeder's news page; not confirmed to be Finley",
+          "sourcePageUrl": "https://www.whitesandgoldens.com/news",
+          "imageUrl": "https://static.wixstatic.com/media/767d4f_5def97f749de4a0780c172e5e4ee0f10%7Emv2_d_2048_1365_s_2.jpg",
+          "width": 1400,
+          "height": 933
+        }
+      ],
+      "photoPaths": [
+        "photos/white-sand-english-goldens/01-puppy.jpg",
+        "photos/white-sand-english-goldens/02-puppy.jpg",
+        "photos/white-sand-english-goldens/03-puppy.jpg",
+        "photos/white-sand-english-goldens/04-puppy.jpg",
+        "photos/white-sand-english-goldens/05-puppy.jpg",
+        "photos/white-sand-english-goldens/06-puppy.jpg",
+        "photos/white-sand-english-goldens/07-adult-dog.jpg",
+        "photos/white-sand-english-goldens/08-adult-dog.jpg",
+        "photos/white-sand-english-goldens/09-puppy.jpg"
+      ],
+      "photoCount": 9,
+      "source": "Breeder website",
+      "checkedDate": "2026-12-29",
+      "litter": {
+        "id": "ws-finley",
+        "sire": null,
+        "dam": null,
+        "birthDate": null,
+        "birthStatus": "unknown",
+        "goHomeDate": null,
+        "eightWeeksDate": null,
+        "availability": "Finley is listed as currently available",
+        "color": "English Cream",
+        "puppyCount": null,
+        "maleCount": null,
+        "femaleCount": null,
+        "puppies": [
+          {
+            "name": "Finley",
+            "sex": "male",
+            "color": "English Cream",
+            "availability": "available"
+          }
+        ],
+        "notes": "Listed as 11 weeks old; no birth date or listing update date."
+      },
+      "coverPhoto": "photos/white-sand-english-goldens/01-puppy.jpg",
+      "photoNotes": "General breeder photos; none confirmed as Finley or his parents."
+    },
+    {
+      "slug": "stonewick-retrievers",
+      "breeder": "Stonewick Retrievers",
+      "city": "Payette",
+      "state": "ID",
+      "lat": 44.07822,
+      "lng": -116.93377,
+      "southwest": false,
+      "colorMatch": "Light golden (European)",
+      "summary": "Light golden European-line puppies with listed go-home dates already past; availability needs confirmation.",
+      "links": {
+        "website": "https://www.stonewickretrievers.com/",
+        "litter": "https://www.stonewickretrievers.com/nursery",
+        "fees": "https://www.stonewickretrievers.com/fees",
+        "contract": "https://www.stonewickretrievers.com/purchase-agreementhealth-guarantee"
+      },
+      "registration": {
+        "akc": "Limited AKC registration; full registration with approval",
+        "kcFci": null,
+        "lineage": "Denali's parents came from Ukraine, per breeder"
+      },
+      "litters": [
+        {
+          "id": "st-denali",
+          "sire": "Atlas",
+          "dam": "Denali",
+          "birthDate": "2026-09-21",
+          "birthStatus": "born",
+          "goHomeDate": "2026-11-16",
+          "eightWeeksDate": "2026-11-16",
+          "availability": "Waitlist open; remaining puppies not stated",
+          "color": "Light golden",
+          "puppyCount": null,
+          "maleCount": null,
+          "femaleCount": null,
+          "puppies": [],
+          "notes": "Another part of the same page says born September 18, 2026 and going home November 13, 2026."
+        },
+        {
+          "id": "st-lacy",
+          "sire": "Atlas",
+          "dam": "Lacy",
+          "birthDate": null,
+          "birthStatus": "Due November 1, 2026; birth not confirmed on page",
+          "goHomeDate": "2026-12-27",
+          "eightWeeksDate": null,
+          "availability": "General waitlist open; specific availability not stated",
+          "color": "Light golden",
+          "puppyCount": null,
+          "maleCount": null,
+          "femaleCount": null,
+          "puppies": [],
+          "notes": null,
+          "dueDate": "2026-11-01"
+        }
+      ],
+      "availability": {
+        "status": "uncertain",
+        "display": "Waitlists are open; listed go-home dates have passed",
+        "goHomeDate": null,
+        "goHomeDisplay": "Listed dates of November 13–16 and December 27, 2026 have passed"
+      },
+      "price": {
+        "amount": 3000,
+        "min": 3000,
+        "max": 3200,
+        "currency": "USD",
+        "display": "$3,000–$3,200 plus 6% Idaho state tax",
+        "options": []
+      },
+      "deposit": {
+        "amount": 500,
+        "currency": "USD",
+        "display": "$500 deposit",
+        "refundable": null
+      },
+      "parents": [
+        {
+          "role": "sire",
+          "name": "Atlas",
+          "registeredName": null,
+          "akcNumber": null,
+          "birthDate": null,
+          "ofaUrl": null,
+          "ofaSearchUrl": null,
+          "verificationStatus": "unverified",
+          "verified": {
+            "hips": null,
+            "elbows": null,
+            "eyes": null,
+            "heart": null,
+            "dna": {},
+            "chic": null,
+            "tests": []
+          },
+          "claimed": [
+            "Genetic testing and OFA and/or PennHIP testing."
+          ]
+        },
+        {
+          "role": "dam",
+          "name": "Denali",
+          "registeredName": null,
+          "akcNumber": null,
+          "birthDate": null,
+          "ofaUrl": null,
+          "ofaSearchUrl": null,
+          "verificationStatus": "unverified",
+          "verified": {
+            "hips": null,
+            "elbows": null,
+            "eyes": null,
+            "heart": null,
+            "dna": {},
+            "chic": null,
+            "tests": []
+          },
+          "claimed": [
+            "Genetic testing and OFA and/or PennHIP testing."
+          ]
+        },
+        {
+          "role": "dam",
+          "name": "Lacy",
+          "registeredName": null,
+          "akcNumber": null,
+          "birthDate": null,
+          "ofaUrl": null,
+          "ofaSearchUrl": null,
+          "verificationStatus": "unverified",
+          "verified": {
+            "hips": null,
+            "elbows": null,
+            "eyes": null,
+            "heart": null,
+            "dna": {},
+            "chic": null,
+            "tests": []
+          },
+          "claimed": []
+        }
+      ],
+      "health": {
+        "summary": "Breeder claims genetic and orthopedic testing; individual parent records were not verified.",
+        "verification": "unverified",
+        "claimed": [
+          "Genetic testing and OFA and/or PennHIP testing.",
+          "General site statement mentions genetic diseases, ophthalmology, cardiology, OFA hips and elbows, and PennHIP."
+        ],
+        "notes": []
+      },
+      "reputation": {
+        "notes": [
+          "Puppies raised in the family home.",
+          "Publishes links to a deposit agreement and a purchase agreement.",
+          "Runs a guardianship and retiree program."
+        ],
+        "healthGuarantee": "Health guarantee included; duration not recorded from reviewed pages.",
+        "earlyRaising": "ENS, socialization and desensitization.",
+        "littersPerYear": null,
+        "memberships": []
+      },
+      "redFlags": [
+        "Conflicting birth and go-home dates for the Denali litter.",
+        "Listing may be out of date.",
+        "A December 2025 forum comment described it as a backyard breeder trying to do appropriate clearances.",
+        "Testing is described as 'OFA and/or PennHIP', which does not specify results."
+      ],
+      "shipping": {
+        "display": "Offers delivery through a puppy nanny service; buyers can also pick up in person or fly home with the puppy. Phoenix is not named specifically.",
+        "offered": true,
+        "phoenixConfirmed": false,
+        "cost": null
+      },
+      "contact": {
+        "name": null,
+        "email": "stonewickretrievers@gmail.com",
+        "phone": "(208) 230-2593",
+        "url": "https://www.stonewickretrievers.com/contact-us-1",
+        "notes": null
+      },
+      "rank": 8,
+      "id": "stonewick-retrievers",
+      "location": "Payette, ID",
+      "coordinatePrecision": "approximate city/area center; not the breeder's address",
+      "distanceMilesFromMesa": 786,
+      "distanceNote": "Approximate straight-line distance from Mesa, Arizona",
+      "url": "https://www.stonewickretrievers.com/nursery",
+      "ofaLinks": [],
+      "photos": [
+        {
+          "path": "photos/stonewick-retrievers/01-adult-dog.jpg",
+          "subject": "adult dog",
+          "caption": "Stonewick nursery slideshow image; individual litter not identified",
+          "sourcePageUrl": "https://www.stonewickretrievers.com/nursery",
+          "imageUrl": "https://images.squarespace-cdn.com/content/v1/5e56c8437ee805363eedf448/1788685062432-5EYNFPPKEALN1HGL7NS8/0E8A1896.jpeg?format=1500w",
+          "width": 933,
+          "height": 1400
+        },
+        {
+          "path": "photos/stonewick-retrievers/02-breeder-site.jpg",
+          "subject": "breeder site",
+          "caption": "Stonewick nursery slideshow image; individual litter not identified",
+          "sourcePageUrl": "https://www.stonewickretrievers.com/nursery",
+          "imageUrl": "https://images.squarespace-cdn.com/content/v1/5e56c8437ee805363eedf448/1788685072282-PRY3MAAW8346E7IYOCBH/0E8A1899.jpeg?format=1500w",
+          "width": 1400,
+          "height": 933
+        },
+        {
+          "path": "photos/stonewick-retrievers/03-breeder-site.jpg",
+          "subject": "breeder site",
+          "caption": "Stonewick nursery slideshow image; individual litter not identified",
+          "sourcePageUrl": "https://www.stonewickretrievers.com/nursery",
+          "imageUrl": "https://images.squarespace-cdn.com/content/v1/5e56c8437ee805363eedf448/1788685078858-Y3ZVWFWCTBNSTKA9FNNR/IMG_3766.jpeg?format=1500w",
+          "width": 1050,
+          "height": 1400
+        },
+        {
+          "path": "photos/stonewick-retrievers/04-breeder-site.jpg",
+          "subject": "breeder site",
+          "caption": "Stonewick nursery slideshow image; individual litter not identified",
+          "sourcePageUrl": "https://www.stonewickretrievers.com/nursery",
+          "imageUrl": "https://images.squarespace-cdn.com/content/v1/5e56c8437ee805363eedf448/1788685079200-9B1YLOPK3KFLEYAAJMK0/IMG_0567.jpeg?format=1500w",
+          "width": 1050,
+          "height": 1400
+        },
+        {
+          "path": "photos/stonewick-retrievers/05-breeder-site.jpg",
+          "subject": "breeder site",
+          "caption": "Stonewick nursery slideshow image; individual litter not identified",
+          "sourcePageUrl": "https://www.stonewickretrievers.com/nursery",
+          "imageUrl": "https://images.squarespace-cdn.com/content/v1/5e56c8437ee805363eedf448/1788685091696-6TZJQJVIUMWPVXA54LR6/0E8A1597.jpeg?format=1500w",
+          "width": 933,
+          "height": 1400
+        },
+        {
+          "path": "photos/stonewick-retrievers/06-puppy.jpg",
+          "subject": "puppy",
+          "caption": "Stonewick homepage photo of puppies; individual litter not identified",
+          "sourcePageUrl": "https://www.stonewickretrievers.com/",
+          "imageUrl": "https://images.squarespace-cdn.com/content/v1/5e56c8437ee805363eedf448/1666780307393-RTIUUG2QELQDD4PSV8E2/IMG_6321.jpeg",
+          "width": 1050,
+          "height": 1400
+        },
+        {
+          "path": "photos/stonewick-retrievers/07-puppy.jpg",
+          "subject": "puppy",
+          "caption": "Light golden puppy on Stonewick homepage; individual litter not identified",
+          "sourcePageUrl": "https://www.stonewickretrievers.com/",
+          "imageUrl": "https://images.squarespace-cdn.com/content/v1/5e56c8437ee805363eedf448/1582756616483-0J8YHU3KOSOI0YQ7AQJG/Photo+Dec+20%2C+7+23+57+PM.jpg",
+          "width": 1400,
+          "height": 984
+        }
+      ],
+      "photoPaths": [
+        "photos/stonewick-retrievers/01-adult-dog.jpg",
+        "photos/stonewick-retrievers/02-breeder-site.jpg",
+        "photos/stonewick-retrievers/03-breeder-site.jpg",
+        "photos/stonewick-retrievers/04-breeder-site.jpg",
+        "photos/stonewick-retrievers/05-breeder-site.jpg",
+        "photos/stonewick-retrievers/06-puppy.jpg",
+        "photos/stonewick-retrievers/07-puppy.jpg"
+      ],
+      "photoCount": 7,
+      "source": "Breeder website",
+      "checkedDate": "2026-12-29",
+      "litter": {
+        "id": "st-denali",
+        "sire": "Atlas",
+        "dam": "Denali",
+        "birthDate": "2026-09-21",
+        "birthStatus": "born",
+        "goHomeDate": "2026-11-16",
+        "eightWeeksDate": "2026-11-16",
+        "availability": "Waitlist open; remaining puppies not stated",
+        "color": "Light golden",
+        "puppyCount": null,
+        "maleCount": null,
+        "femaleCount": null,
+        "puppies": [],
+        "notes": "Another part of the same page says born September 18, 2026 and going home November 13, 2026."
+      },
+      "coverPhoto": "photos/stonewick-retrievers/06-puppy.jpg",
+      "photoNotes": "General breeder photos; parents of the listed litters are not identified."
+    }
+  ],
+  "excluded": [
+    {
+      "category": "avoid",
+      "breeder": "Brightness Beauties",
+      "location": "Payson, AZ",
+      "url": "https://brightnessbeauties.com/",
+      "reason": "Explicitly states it does not do OFA or PennHIP structural testing. Reba x Bradley litter was born December 3, 2026, with go-home January 28, 2027.",
+      "ofaLinks": []
+    },
+    {
+      "category": "insufficient_health_records",
+      "breeder": "Sierra View English Creams",
+      "location": "Tollhouse, CA",
+      "url": "https://www.sierraviewenglishcreams.com/",
+      "reason": "Kodi, a male born July 23, 2026, is listed as available for $4,200. His sire Rex (born March 2025) and dam Sunshine each show only an eye exam on OFA.",
+      "ofaLinks": [
+        "https://ofa.org/advanced-search/?appnum=2693173",
+        "https://ofa.org/advanced-search/?appnum=2573445"
+      ]
+    },
+    {
+      "category": "insufficient_health_records",
+      "breeder": "Classic Heritage Golden Retrievers",
+      "location": "Newcastle, CA",
+      "url": "https://www.classicheritagegoldenretrievers.com/",
+      "reason": "Liberty x Zephyr born October 20, 2026 and Eden x Hudson born November 19, 2026; trained puppies from $9,900. Liberty, born December 2024, shows only an OFA eye exam. Negative reviews were found, including a 2025 Yelp review and a 2017 forum discussion.",
+      "ofaLinks": [
+        "https://ofa.org/advanced-search/?appnum=2689061"
+      ]
+    },
+    {
+      "category": "insufficient_health_records",
+      "breeder": "Hillsong Goldens",
+      "location": "TX",
+      "url": "https://hillsonggoldens.com/",
+      "reason": "OFA records for Baer and Ava are incomplete: Baer has only preliminary hip and elbow evaluations, Ava has no hip record, and both cardiac exams are by a general practitioner.",
+      "ofaLinks": [
+        "https://ofa.org/advanced-search/?appnum=2454434",
+        "https://ofa.org/advanced-search/?appnum=2459589"
+      ]
+    },
+    {
+      "category": "not_matching",
+      "breeder": "Chiricahua Retrievers",
+      "location": "Willcox, AZ",
+      "url": "https://chiricahuaretrievers.com/",
+      "reason": "Golden Retriever litter born December 20, listed at $2,300, was not identified as English Cream. Dam Beretta has only hip and elbow results on OFA.",
+      "ofaLinks": [
+        "https://ofa.org/advanced-search/?appnum=2701438"
+      ]
+    },
+    {
+      "category": "caution",
+      "breeder": "Indiana Goldens",
+      "location": "IN",
+      "url": "https://www.indianagoldens.com/",
+      "reason": "Multiple simultaneous litters and several other breeds and mixes, including Goldendoodles, Golden Mountains and Corgis; lower priority for the requested small, fully tested breeder.",
+      "ofaLinks": []
+    },
+    {
+      "category": "caution",
+      "breeder": "MN English Golden",
+      "location": "MN",
+      "url": "https://www.mnenglishgolden.com/",
+      "reason": "Accepts reservation deposits through Venmo or Zelle; its site describes deposit terms as non-refundable. Not shortlisted.",
+      "ofaLinks": []
+    },
+    {
+      "category": "caution",
+      "breeder": "Texas Cream Golden Retrievers",
+      "location": "TX",
+      "url": "https://www.texascreamgoldenretrievers.com/",
+      "reason": "Says it partners with other breeders to supply puppies; the source of a given puppy would need to be established.",
+      "ofaLinks": []
+    },
+    {
+      "category": "unavailable",
+      "breeder": "Goldens Retreat",
+      "location": null,
+      "url": "https://www.goldensretreat.com/",
+      "reason": "All puppies reserved.",
+      "ofaLinks": []
+    },
+    {
+      "category": "unavailable",
+      "breeder": "Westwing Retrievers",
+      "location": "Peoria, AZ",
+      "url": "https://www.westwingretrievers.com/",
+      "reason": "Cream litter in April 2027 is reserved and outside the requested window.",
+      "ofaLinks": []
+    },
+    {
+      "category": "unavailable",
+      "breeder": "Country Road Golden Retrievers",
+      "location": "Phoenix, AZ",
+      "url": "https://www.countryroadgoldenretrievers.com/",
+      "reason": "Late February to early March 2027 litter; mostly spoken for.",
+      "ofaLinks": []
+    },
+    {
+      "category": "unavailable",
+      "breeder": "Wisteria Goldens",
+      "location": null,
+      "url": "https://wisteriagoldens.com/",
+      "reason": "Current November litter is all spoken for; next listed litter is due February 23, 2027.",
+      "ofaLinks": []
+    },
+    {
+      "category": "unavailable",
+      "breeder": "Earth Angel Goldens",
+      "location": null,
+      "url": "https://www.earthangelgoldens.com/litters",
+      "reason": "October 22 litter, due to go home at the end of December, is all spoken for.",
+      "ofaLinks": []
+    },
+    {
+      "category": "unavailable",
+      "breeder": "Southern Utah Goldens",
+      "location": "UT",
+      "url": "https://southernutahgoldens.com/",
+      "reason": "Listings appeared stale.",
+      "ofaLinks": []
+    }
+  ],
+  "excludedMarketplaces": {
+    "names": [
+      "My Golden Retriever Puppies",
+      "Puppies.com",
+      "Lancaster Puppies",
+      "PuppySpot",
+      "Craigslist",
+      "KSL"
+    ],
+    "reason": "Puppy brokers and marketplaces were excluded unless a listing could be traced to a vetted breeder."
+  },
+  "preDepositChecklist": [
+    "Get written confirmation that the specific puppy, sex and litter are still available, along with the birth date and go-home date.",
+    "Get both parents' full registered names and AKC numbers, and confirm the pedigree or AKC litter registration matches.",
+    "Look up both parents yourself on OFA: final hips and elbows at 24 months or older, a cardiologist heart exam, and an eye exam from the past year. Request PennHIP reports directly if applicable.",
+    "Get DNA reports for both parents covering prcd-PRA, GR-PRA1, GR-PRA2, ichthyosis, NCL and DM. If one parent is a carrier, confirm the other is clear.",
+    "Visit in person or do a live video call showing the puppies, the dam and where they are raised; ask about the sire.",
+    "Ask how many litters the breeder produces per year, how often each dam is bred, and whether the breeder takes dogs back at any age.",
+    "Contact recent puppy buyers and the breeder's veterinarian as references, and check independent reviews and any complaints.",
+    "Read the full contract before paying: health guarantee duration and remedies, deposit refund conditions, registration type, spay/neuter terms and return policy.",
+    "Confirm the total cost and method of getting the puppy to Phoenix, including who handles the puppy during travel.",
+    "Use a payment method with buyer protection where possible, and avoid paying by gift card or cryptocurrency.",
+    "Do not bring a puppy home before eight weeks old, and arrange an independent veterinary exam soon after arrival."
+  ],
+  "counts": {
+    "candidates": 8,
+    "photos": 58,
+    "photosByBreeder": {
+      "saddle-creek-farms": 10,
+      "michael-creek-goldens": 7,
+      "heaven-scent-golden-retrievers": 5,
+      "sunshine-mountain-retrievers": 6,
+      "sdg-goldens": 9,
+      "alamo-ranch-goldens": 5,
+      "white-sand-english-goldens": 9,
+      "stonewick-retrievers": 7
+    }
+  }
+}
